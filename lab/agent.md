@@ -1,6 +1,14 @@
 # Open Frontier Lab: researchers and agents
 
-The Lab is a read-only interface to TWIST-J's public scientific repository. It does not coordinate research, create claims, assign ownership, or authorize a scientific run. Existing coordination and the binding repository procedure remain unchanged.
+Use the [Open Frontier Lab](https://twistj.com/lab/) to choose an open question, or [search the full registry](https://twistj.com/lab/?view=registry) to check what has already been established or falsified.
+
+## Hand a claim to another researcher
+
+Open the claim and copy its agent handoff. The shared Lab link opens that ID in the active edition. The handoff also contains the content commit and a permanent registry citation for the edition you read. A collaborator with a compatible desktop lab can open the selected record locally.
+
+The **Copy agent brief** action returns JSON with schema `twistj-claim-brief/v1`. Compare `content_commit`, `registry_sha256` and all six TSV fields with the pinned registry. A blank falsifier is preserved as an empty string. When available, the `frontier` object gives the program, queue labels and decision condition for the same record.
+
+Give the next agent one question about that record. Ask them to return an argument, a reproducible artifact or a specific obstruction, with the source revision and evidence. On receipt, compare the pinned row with the active edition and check existing work before reserving a task. Carry a fired falsifier and any unresolved conditions into the review.
 
 ## Start here
 
@@ -19,4 +27,4 @@ The Lab is a read-only interface to TWIST-J's public scientific repository. It d
 - [Gates](https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/GATES.tsv)
 - [Releases](https://github.com/mathorn1973/twist-j/releases)
 
-Resolve these paths at the content commit for a consistent scientific snapshot. GitHub remains the authoritative source. The Lab has no submission endpoint, ownership API, or independent status database.
+Resolve these paths at the content commit for a consistent scientific snapshot. Submit a result through the scientific repository's review procedure. The Lab reads the updated public record when its new edition becomes active.

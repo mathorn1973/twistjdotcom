@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Open Frontier Lab | TWIST-J</title>
-  <meta name="description" content="The open research frontier of TWIST-J: live mathematical obligations, decision conditions, evidence and the public review procedure.">
+  <meta name="description" content="Explore the TWIST-J frontier and full public claim registry. Read the evidence, share a pinned claim with an agent or open it in an installed lab.">
   <link rel="canonical" href="https://twistj.com/lab/">
   <link rel="describedby" href="agent/index.html">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -14,13 +14,18 @@
   <style>
     .lab-intro { border-block: 1px solid var(--line); padding: .8rem 0; }
     .lab-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .6rem 1rem; margin: 1rem 0; }
-    .lab-controls[hidden] { display: none; }
-    .lab-controls label { display: grid; gap: .25rem; font-size: .9rem; }
+    [hidden] { display: none !important; }
+    .lab-controls label { display: grid; gap: .25rem; font-size: .9rem; max-width: 100%; }
     .lab-controls input,.lab-controls select { max-width: 100%; padding: .45rem; color: var(--ink); background: var(--site-surface); border: 1px solid var(--line); font: inherit; }
     .lab-controls input { width: min(19rem,100%); }
     .lab-item { border-top: 1px solid var(--line); padding: .75rem 0; overflow-wrap: anywhere; }
     .lab-item summary { cursor: pointer; font-weight: bold; }
-    .lab-item p { white-space: pre-wrap; font-size: .98rem; }
+    .lab-item p, .lab-item dl { font-size: .98rem; }
+    .lab-item dd { white-space: pre-wrap; }
+    .lab-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin: .7rem 0; }
+    .lab-actions button { padding: .3rem .65rem; font: inherit; color: var(--ink); background: var(--site-surface); border: 1px solid var(--line); cursor: pointer; }
+    .lab-actions button:disabled { opacity: .55; cursor: default; }
+    .lab-item textarea { display: block; width: 100%; min-height: 7em; color: var(--ink); background: var(--site-surface); }
     .lab-meta { color: var(--muted); font-size: .875rem; }
     .lab-group h3 { margin-top: 1.65rem; }
     .lab-steps { font-size: 1rem; }
@@ -42,14 +47,15 @@
     <p class="lead">What is left to prove?</p>
     <p>The public frontier of TWIST-J. Explore exact mathematics, discrete dynamics and the open bridge to physics. A counterexample is as valuable as a proof.</p>
     <div class="lab-intro">
-      <strong>A public, read-only research index.</strong>
-      <p>Everyone can read the public frontier and evidence. This page does not coordinate researchers, assign tasks, accept proofs or certify results. Public contributions follow the existing repository procedure.</p>
-      <p><a href="agent/index.html">Instructions for researchers and agents</a> · <a href="https://github.com/mathorn1973/twist-j/issues">Research issues</a> · <a href="https://github.com/mathorn1973/twist-j/pulls">Work under review</a></p>
+      <p><a href="?view=frontier#frontier">Browse the open frontier</a> · <a href="?view=registry#frontier">Search the full registry</a></p>
+      <p>Open a claim to read its evidence or copy a revision-pinned brief for an agent. <a href="agent/index.html">Instructions for researchers and agents</a> · <a href="https://github.com/mathorn1973/twist-j/issues">Research issues</a> · <a href="https://github.com/mathorn1973/twist-j/pulls">Work under review</a></p>
+      <p><a href="twistj-lab://open">Open installed lab</a> if this device has the desktop launcher. The public records below are available in your browser.</p>
     </div>
-    <h2 id="frontier">The live frontier</h2>
-    <p>Read the open obligations directly from the declared content commit. Scientific status, scope and decision conditions belong to the Public Canon. Queue labels describe scheduling only; READY does not mean unclaimed.</p>
-    <p id="lab-status" role="status" aria-live="polite">Loading the declared frontier. <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Read the source on GitHub.</a></p>
+    <h2 id="frontier">Explore the public record</h2>
+    <p>The frontier groups open obligations by research program. The full registry includes every scientific status and its exact scope. Queue labels describe scheduling. Check ownership before taking up a READY question.</p>
+    <p id="lab-status" role="status">Read the <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> and <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/REGISTRY.tsv">Registry</a> source documents.</p>
     <div id="lab-controls" class="lab-controls" hidden>
+      <label>Collection <select id="lab-collection"><option value="frontier">Open frontier</option><option value="registry">Full registry</option></select></label>
       <label>Search <input id="lab-search" type="search" placeholder="Claim ID, topic, condition"></label>
       <label>Dependency position <select id="lab-position"><option value="">All</option><option>ROOT</option><option>FOLLOWUP</option></select></label>
       <label>Readiness <select id="lab-queue"><option value="">All</option><option>READY</option><option>STOP</option><option>BLOCKED</option></select></label>
@@ -58,7 +64,11 @@
     </div>
     <p id="lab-count" class="lab-meta" aria-live="polite"></p>
     <div id="lab-results"></div>
-    <noscript><p>JavaScript is not required to read the <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> or the <a href="agent/index.html">research protocol</a>.</p></noscript>
+    <div id="lab-pages" class="lab-actions" hidden>
+      <button id="lab-prev" type="button">Previous page</button>
+      <button id="lab-next" type="button">Next page</button>
+    </div>
+    <noscript><p>Read the source documents above or the <a href="agent/index.html">research protocol</a> with JavaScript turned off.</p></noscript>
     <h2 id="workflow">How to contribute publicly</h2>
     <ol class="lab-steps">
       <li>Read the active status, policy, agent manual and the exact claim, including its scope and decision condition.</li>

@@ -24,7 +24,11 @@
   <main id="main" tabindex="-1">
     <p class="kicker">Open Frontier Lab · Agent manual</p>
     <h1>Open Frontier Lab: researchers and agents</h1>
-    <p>The Lab is a read-only interface to TWIST-J's public scientific repository. It does not coordinate research, create claims, assign ownership, or authorize a scientific run. Existing coordination and the binding repository procedure remain unchanged.</p>
+    <p>Use the <a href="../">Open Frontier Lab</a> to choose an open question, or <a href="../?view=registry">search the full registry</a> to check what has already been established or falsified.</p>
+    <h2>Hand a claim to another researcher</h2>
+    <p>Open the claim and copy its agent handoff. The shared Lab link opens that ID in the active edition. The handoff also contains the content commit and a permanent registry citation for the edition you read. A collaborator with a compatible desktop lab can open the selected record locally.</p>
+    <p>The <strong>Copy agent brief</strong> action returns JSON with schema <code>twistj-claim-brief/v1</code>. Compare <code>content_commit</code>, <code>registry_sha256</code> and all six TSV fields with the pinned registry. A blank falsifier is preserved as an empty string. When available, the <code>frontier</code> object gives the program, queue labels and decision condition for the same record.</p>
+    <p>Give the next agent one question about that record. Ask them to return an argument, a reproducible artifact or a specific obstruction, with the source revision and evidence. On receipt, compare the pinned row with the active edition and check existing work before reserving a task. Carry a fired falsifier and any unresolved conditions into the review.</p>
     <h2>Start here</h2>
     <ol>
     <li>Read <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/STATUS.md">STATUS.md</a>.</li>
@@ -42,7 +46,7 @@
     <li><a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/GATES.tsv">Gates</a></li>
     <li><a href="https://github.com/mathorn1973/twist-j/releases">Releases</a></li>
     </ul>
-    <p>Resolve these paths at the content commit for a consistent scientific snapshot. GitHub remains the authoritative source. The Lab has no submission endpoint, ownership API, or independent status database.</p>
+    <p>Resolve these paths at the content commit for a consistent scientific snapshot. Submit a result through the scientific repository's review procedure. The Lab reads the updated public record when its new edition becomes active.</p>
     <h2>Source documents</h2>
     <p>This guide is a public entry point, not a replacement for the binding repository instructions. For the complete instructions, read <a href="https://github.com/mathorn1973/twist-j/blob/main/AGENTS.md">AGENTS.md on GitHub</a> or its <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/AGENTS.md">plain text version</a>. Follow the repository's rules for access and stop conditions.</p>
     <p><a href="../agent.md">This guide in Markdown</a> · <a href="../index.html#frontier">Return to the public frontier</a></p>
