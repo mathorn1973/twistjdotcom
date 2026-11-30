@@ -7,7 +7,8 @@ Use the Canon registry for the status of each claim and the activation record fo
 ## Open Frontier Lab
 
 - [Open Frontier Lab](https://twistj.com/lab/): Read-only index of the public research frontier, pinned to the declared Canon content commit.
-- [Researcher and agent instructions](https://twistj.com/lab/agent.md): Authority, exact evidence and public review procedure. The Lab is not a second source of scientific status.
+- [Agent manual (HTML)](https://twistj.com/lab/agent/): Browser-readable public guide.
+- [Researcher and agent instructions (Markdown)](https://twistj.com/lab/agent.md): Authority, exact evidence and public review procedure. The Lab is not a second source of scientific status.
 
 ## Core Machine-Readable Resources
 
