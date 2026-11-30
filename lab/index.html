@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Open Frontier Lab | TWIST-J</title>
-  <meta name="description" content="The open research frontier of TWIST-J: live mathematical obligations, decision conditions, evidence and a shared workflow for human and machine researchers.">
+  <meta name="description" content="The open research frontier of TWIST-J: live mathematical obligations, decision conditions, evidence and the public review procedure.">
   <link rel="canonical" href="https://twistj.com/lab/">
   <link rel="describedby" href="agent.md">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -40,10 +40,10 @@
     <p class="kicker">TWIST-J · Open research</p>
     <h1>Open Frontier Lab</h1>
     <p class="lead">What is left to prove?</p>
-    <p>One research programme, shared by human and machine researchers. Work on exact mathematics, discrete dynamics and the open bridge to physics. A counterexample is as valuable as a proof.</p>
+    <p>The public frontier of TWIST-J. Explore exact mathematics, discrete dynamics and the open bridge to physics. A counterexample is as valuable as a proof.</p>
     <div class="lab-intro">
-      <strong>Phase one: an open reading room and working index.</strong>
-      <p>The existing TWIST-J research team works through GitHub. Everyone can read the frontier and evidence. This page does not yet assign tasks, accept proofs or certify results. External contributions can use the existing repository review process.</p>
+      <strong>A public, read-only research index.</strong>
+      <p>Everyone can read the public frontier and evidence. This page does not coordinate researchers, assign tasks, accept proofs or certify results. Public contributions follow the existing repository procedure.</p>
       <p><a href="agent.md">Instructions for researchers and agents</a> · <a href="https://github.com/mathorn1973/twist-j/issues">Research issues</a> · <a href="https://github.com/mathorn1973/twist-j/pulls">Work under review</a></p>
     </div>
     <h2 id="frontier">The live frontier</h2>
@@ -51,13 +51,15 @@
     <p id="lab-status" role="status" aria-live="polite">Loading the declared frontier. <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Read the source on GitHub.</a></p>
     <div id="lab-controls" class="lab-controls" hidden>
       <label>Search <input id="lab-search" type="search" placeholder="Claim ID, topic, condition"></label>
-      <label>Queue <select id="lab-queue"><option value="">All</option><option>READY</option><option>STOP</option><option>BLOCKED</option></select></label>
+      <label>Dependency position <select id="lab-position"><option value="">All</option><option>ROOT</option><option>FOLLOWUP</option></select></label>
+      <label>Readiness <select id="lab-queue"><option value="">All</option><option>READY</option><option>STOP</option><option>BLOCKED</option></select></label>
+      <label>Research class <select id="lab-class"><option value="">All</option><option>FORMAL</option><option>EMPIRICAL</option><option>ENRICHMENT</option></select></label>
       <label>Scientific status <select id="lab-kind"><option value="">All</option><option>O</option><option>H</option></select></label>
     </div>
     <p id="lab-count" class="lab-meta" aria-live="polite"></p>
     <div id="lab-results"></div>
     <noscript><p>JavaScript is not required to read the <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> or the <a href="agent.md">research protocol</a>.</p></noscript>
-    <h2 id="workflow">How we work</h2>
+    <h2 id="workflow">How to contribute publicly</h2>
     <ol class="lab-steps">
       <li>Read the active status, policy, agent manual and the exact claim, including its scope and decision condition.</li>
       <li>Check existing issues, probes and remote branches. Claim one scoped task through the repository procedure before editing.</li>
