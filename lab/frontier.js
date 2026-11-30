@@ -27,7 +27,11 @@
   function parseFrontier(text) {
     let group = '', current = null, field = 'scope';
     const rows = [];
+    let total = null;
     for (const line of text.split(/\r?\n/)) {
+      const footer = /^Live total: (\d+)\.$/.exec(line);
+      if (footer) { if (total !== null) throw new Error('Duplicate total'); total = Number(footer[1]); current = null; continue; }
+      if (total !== null && line.trim()) throw new Error('Unexpected text after total');
       if (line.startsWith('## ')) { group = line.slice(3).replace(/\s*\(`[^\x60]+`\)$/, ''); current = null; continue; }
       const claim = /^- ([A-Z0-9][A-Z0-9_.-]*) \[([OH])\]:\s*(.*)$/.exec(line);
       if (claim) {
@@ -42,7 +46,7 @@
       else if (/^\s+/.test(line)) current[field] += ' ' + line.trim();
       else throw new Error('Unexpected frontier line');
     }
-    if (!rows.length || rows.some(r => !r.queue || !r.decision)) throw new Error('Incomplete frontier');
+    if (total !== rows.length || rows.some(r => !r.queue || !r.decision)) throw new Error('Incomplete frontier');
     return rows;
   }
   function render() {
