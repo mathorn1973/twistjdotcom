@@ -5,6 +5,8 @@
   const byId = id => document.getElementById(id);
   const status = byId('lab-status'), results = byId('lab-results'), count = byId('lab-count');
   const search = byId('lab-search'), queue = byId('lab-queue'), kind = byId('lab-kind');
+  const position = byId('lab-position'), researchClass = byId('lab-class');
+  const queueTokens = row => row.queue.split(';').map(s=>s.trim().replace(/\.$/,''));
   let entries = [], pin = '';
   function node(tag, text, cls) {
     const el = document.createElement(tag);
@@ -52,7 +54,7 @@
   function render() {
     const term = search.value.toLowerCase().trim();
     const filtered = entries.filter(r => (!kind.value || r.kind === kind.value) &&
-      (!queue.value || r.queue.split(';').map(s=>s.trim().replace(/\.$/,'')).includes(queue.value)) &&
+      [position, queue, researchClass].every(el => !el.value || queueTokens(r).includes(el.value)) &&
       (!term || [r.id,r.group,r.scope,r.queue,r.decision].join(' ').toLowerCase().includes(term)));
     count.textContent = filtered.length + ' of ' + entries.length + ' open entries';
     results.replaceChildren();
@@ -101,8 +103,14 @@
     status.replaceChildren(document.createTextNode(version+' · Frontier SHA-256 verified against its pinned manifest. '),
       link('Declared content commit',repo+'/commit/'+pin),document.createTextNode(' · '),link('Activation record',repo+'/blob/main/STATUS.md'));
     status.append(node('span',' This is a byte-integrity check, not a release or scientific verification.','lab-meta'));
+    for (const el of [position,queue,researchClass,kind]) {
+      for (const opt of el.options) {
+        const n = opt.value ? entries.filter(r => el === kind ? r.kind === opt.value : queueTokens(r).includes(opt.value)).length : entries.length;
+        opt.textContent = (opt.value || 'All') + ' (' + n + ')';
+      }
+    }
     byId('lab-controls').hidden = false;
-    for (const el of [search,queue,kind]) el.addEventListener(el===search?'input':'change',render);
+    for (const el of [search,position,queue,researchClass,kind]) el.addEventListener(el===search?'input':'change',render);
     render();
   }
   load().catch(() => {
