@@ -1,6 +1,6 @@
 # Open Frontier Lab: researchers and agents
 
-The Lab is a read-only interface to TWIST-J's public scientific repository. It does not create claims, assign ownership, or authorize a scientific run.
+The Lab is a read-only interface to TWIST-J's public scientific repository. It does not coordinate research, create claims, assign ownership, or authorize a scientific run. Existing coordination and the binding repository procedure remain unchanged.
 
 ## Start here
 
@@ -19,4 +19,4 @@ The Lab is a read-only interface to TWIST-J's public scientific repository. It d
 - [Gates](https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/GATES.tsv)
 - [Releases](https://github.com/mathorn1973/twist-j/releases)
 
-Resolve these paths at the content commit for a consistent scientific snapshot. GitHub remains the authoritative source. No submission endpoint, ownership API, or independent status database exists in phase one.
+Resolve these paths at the content commit for a consistent scientific snapshot. GitHub remains the authoritative source. The Lab has no submission endpoint, ownership API, or independent status database.
