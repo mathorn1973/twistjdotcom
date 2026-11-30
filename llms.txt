@@ -4,6 +4,11 @@
 
 Use the Canon registry for the status of each claim and the activation record for the edition to cite.
 
+## Open Frontier Lab
+
+- [Open Frontier Lab](https://twistj.com/lab/): Read-only index of the public research frontier, pinned to the declared Canon content commit.
+- [Researcher and agent instructions](https://twistj.com/lab/agent.md): Authority, exact evidence and public review procedure. The Lab is not a second source of scientific status.
+
 ## Core Machine-Readable Resources
 
 - [Full Public Canon (Markdown)](https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md): Complete public ledger of statements, status labels and supporting evidence.
@@ -29,7 +34,7 @@ Use the Canon registry for the status of each claim and the activation record fo
 
 ## Optional
 
-- [Demo Lab](https://twistj.com/demolab/): Interactive illustrations of the arithmetic, including a five-step contact.
+- [Demos](https://twistj.com/demolab/): Interactive illustrations of the arithmetic, including a five-step contact.
 - [Evo](https://twistj.com/evo/): Exact finite checkpoint rules with an illustrative floating-point particle and field layer.
 - [Pentaplex](https://twistj.com/pentaplex/): Penrose tilings and the Galois projection from ζ₅ to ζ₅².
 - [Ordinary Quantum](https://twistj.com/oq/): Editable OpenQASM circuits with exact queries for supported operations.
