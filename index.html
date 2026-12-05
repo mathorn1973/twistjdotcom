@@ -37,7 +37,7 @@
   "name": "TWIST-J",
   "url": "https://twistj.com/",
   "description": "TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.",
-  "dateModified": "2026-11-18",
+  "dateModified": "2026-12-05",
   "sameAs": [
     "https://orcid.org/0009-0008-5463-278X",
     "https://github.com/mathorn1973",
@@ -191,6 +191,9 @@
     "canon_source": "https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md",
     "canon_release": "https://github.com/mathorn1973/twist-j/releases",
     "agent_index": "https://twistj.com/llms.txt",
+    "open_frontier_lab": "https://twistj.com/lab/",
+    "lab_agent_instructions": "https://twistj.com/lab/agent.md",
+    "lab_agent_manual": "https://twistj.com/lab/agent/",
     "questions": "https://twistj.com/questions/",
     "manifest": "https://twistj.com/manifest/",
     "orcid": "https://orcid.org/0009-0008-5463-278X",
@@ -293,14 +296,21 @@
   <a class="skip" href="#main">Skip to text</a>
   <nav class="site-nav" id="top" aria-label="Site">
     <a href="index.html" aria-current="page">TWIST-J</a>
+    <a href="lab/index.html">Open Frontier Lab</a>
     <a href="questions/index.html">Questions</a>
     <a href="papers/index.html">Papers</a>
     <a href="canon/index.html">Canon</a>
+    <a href="demolab/index.html">Demos</a>
     <button class="theme-toggle" id="themeToggle" type="button" hidden>Theme: <span id="themeIcon">System</span></button>
   </nav>
   <main id="main" tabindex="-1">
     <h1>TWIST-J</h1>
     <p class="lead">How much of physics can be read from an exact rule on integers?</p>
+    <section aria-labelledby="frontier-lab" style="border-block:1px solid var(--line);padding:.5rem 0 1rem;margin:1.2rem 0">
+      <h2 id="frontier-lab" style="margin-top:.65rem"><a href="lab/index.html">Open Frontier Lab</a></h2>
+      <p>Choose an open question or look up any registered claim. Each record gives you the exact statement and evidence to take into your next research session.</p>
+      <p><a href="lab/index.html#frontier">Explore open questions</a> · <a href="lab/?view=registry">Search the full registry</a> · <a href="twistj-lab://open">Open installed lab</a> · <a href="#canon-v119">New in Canon v119</a></p>
+    </section>
     <p>Start with a fifth root of unity, <i>j</i> = exp(2π<i>i</i>/5). Add one to its square.</p>
     <p class="equation">
       <math aria-label="Capital J equals one plus lowercase j squared"><mi>J</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mi>j</mi><mn>2</mn></msup></math>
@@ -319,6 +329,8 @@
     <p>A physical model needs more. Which sites can interact? What survives the next interaction? What could an observer read twice? TWIST-J gives these questions separate mathematical statements, so each answer can be checked at its own scope.</p>
     <h2 id="reading">Where to start</h2>
     <dl>
+      <dt><a href="lab/index.html">Open Frontier Lab</a></dt>
+      <dd>Browse the current public open obligations, decision conditions and evidence.</dd>
       <dt><a href="questions/index.html">Research questions</a></dt>
       <dd>Follow a question from its strongest result to the next open step. Each answer links to its evidence in the Canon.</dd>
       <dt><a href="reading/contact/index.html">When does a contact leave a record?</a></dt>
@@ -330,6 +342,13 @@
       <dt><a href="canon/index.html">The public Canon</a></dt>
       <dd>Trace a claim to its statement, status and evidence. The <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> records the questions that remain open.</dd>
     </dl>
+    <h2 id="canon-v119">What Public Canon v119 establishes</h2>
+    <ul>
+      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L648">A two-transition observation horizon</a> [T]. On either synchronized sheet of <i>U</i>, at a shared known counter <i>n</i> ≥ 3, the first three readings of a fixed passive linear reader give every distinction it can ever make.</li>
+      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L649">Two primes with full norm-one generation</a> [T]. Among inert primes, those congruent to 2 or 3 modulo 5, the reduction of <i>J</i> generates the whole norm-one subgroup exactly at 2 and 3.</li>
+      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L647">A limit on reproducing guarded contacts with light</a> [T]. For the five-slot schedule (1–2, 3–4), then (2–3, 4–5), the specified coherent-state encoding gives an optimal worst-case trace-distance error of 15/16 for deterministic light-only channels over all integral preparations. The calibrated pair has a separate optimum above 1/4.</li>
+      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L650-L651">A signed intake and phase read in H3</a> [T, C]. Across the prepared fields, the receiver’s CORR word after the first collision stage distinguishes 15 intake and phase pairs in a fixed basis. The next one-edge read with a common neighbour word distinguishes at most six, and a blank neighbour attains six. The finite audit checks the baselines and controls across 60 fields.</li>
+    </ul>
     <h2 id="architecture">From arithmetic to a physical reading</h2>
     <p>The programme separately declares an autonomous state with an unbounded counter and a finite checkpoint in F<sub>5</sub><sup>6</sup>. One exact map <i>U</i> advances the state. The declared architecture has no fitted dimensionless parameter and uses electron mass as its single SI calibration anchor.</p>
     <p>The decoder starts with forward <i>U</i>-orbits and reads matter, then geometry, then clock. It is a typed partial interface whose outputs never feed back into the update. Its registered readings are dictionary entries. Any proposed family of readings must classify its alternatives, explain their overlaps and fix how to choose between them independently of the result it is meant to explain.</p>
@@ -339,7 +358,7 @@
   </main>
   <footer>
     <nav aria-label="Elsewhere in TWIST-J">
-      <a href="manifest/index.html">Manifest</a> · <a href="demolab/index.html">Demo Lab</a> · <a href="oq/index.html">Ordinary Quantum</a> · <a href="https://github.com/mathorn1973/twist-j">Research code</a> · <a href="llms.txt">Machine-readable index</a>
+      <a href="manifest/index.html">Manifest</a> · <a href="demolab/index.html">Demos</a> · <a href="oq/index.html">Ordinary Quantum</a> · <a href="https://github.com/mathorn1973/twist-j">Research code</a> · <a href="llms.txt">Machine-readable index</a>
     </nav>
     <p><a href="https://orcid.org/0009-0008-5463-278X">A. M. Thorn</a> · <a href="#top">Back to top</a></p>
   </footer>

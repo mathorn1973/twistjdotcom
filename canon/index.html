@@ -42,19 +42,29 @@
 <main>
 
     <h1>TWIST-J Public Canon</h1>
-    <p class="state">active</p>
-
     <p>The Canon is the committed public ledger of TWIST-J. It preserves exact mathematics,
        status labels, dependencies, evidence, falsifications, and open obligations.</p>
 
     <div class="notice">
-        The current Canon is the head of <code>main</code> in the
-        <a href="https://github.com/mathorn1973/twist-j">canonical repository</a>.
-        Version number, tag, content commit, checksum and byte count are stated in
-        <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">STATUS.md</a>
-        there. This page is a reading surface, not a competing authority, and it
-        carries no pins of its own.
+        The <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">current activation record</a>
+        gives the version, tag, content commit, checksum and byte count.
+        The <a href="https://github.com/mathorn1973/twist-j/releases/latest">latest release</a>
+        includes the activation manifest and checksums for download.
     </div>
+
+    <h2 id="public-canon-v119">Public Canon v119</h2>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">5 December 2026 release</a>
+       adds four theorems and one finite computation. This edition records 650 claims,
+       including two live hypotheses and 23 open obligations.
+       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L647-L651">Five new registry entries</a>
+       · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v119/reproduce">46 minimal reproductions</a>.</p>
+    <p>One theorem asks what a receiver can distinguish on fifteen prepared H3 fields.
+       After the first collision stage, the receiver’s CORR word identifies the signed intake
+       and one of five phase marks in a fixed basis.
+       A separate computation checks that all sixty fields in the baseline and control runs
+       rewind exactly after two ticks.
+       <a href="../lab/?claim=H3-SIGNED-CURRENT-PHASE-READ">Explore the theorem</a>
+       · <a href="../lab/?claim=H3-SIGNED-CURRENT-PHASE-CONTROLS">Inspect the controls</a>.</p>
 
     <h2>Read and verify</h2>
     <div class="links">

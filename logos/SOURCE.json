@@ -16,19 +16,19 @@
   "current": {
     "kind": "english-editorial-reading",
     "initial_translation_revision": "124",
-    "date": "2026-11-30",
+    "date": "2026-12-05",
     "canon": {
-      "tag": "canon-v118",
-      "activation_commit": "ea68c81e46f42bc478adcdd36bd6ddfedbfe23c4",
-      "tag_object": "bf5c0fdc36b79672c75ae00c2c1b9c5633219106",
-      "content_commit": "8eae9ad865a4c43adb2c564ee41a17d21c97b929",
-      "canon_sha256": "90a803672b13ec663d8f6d224bf54764e511469b43e85534f6dbc379dda0d17b",
-      "canon_bytes": 1651097
+      "tag": "canon-v119",
+      "activation_commit": "25a055708bdc3342d6ccd387dbb29b7a02bdfdea",
+      "tag_object": "3e5f4554fc4059da3a1fc51718c953736b5ad243",
+      "content_commit": "d54944337246a2360d710a6fb238ef98bc3e89c5",
+      "canon_sha256": "3e88ebe52bafbcb521285dbe8ce907ee3324975c1563791575d7aa5d89b77b3d",
+      "canon_bytes": 1668531
     },
     "markdown": "logos.md",
-    "markdown_sha256": "94bb8e671239de8b9bdbb68ecbd732d0562c001a39f148f2d50ed921ca481810",
+    "markdown_sha256": "8fc224c5f7ce823df9c5633ffa7d7631813b773c5af7a55398838227730006fe",
     "html": "index.html",
-    "html_sha256": "f6fe223f705e08920d097b83defb87669c383c83b37d6c9f102a761af5575b06",
+    "html_sha256": "a59e26f3805259121f0c2babe4d48e4901e80f6f6df6702987715c8ac7dcfdd1",
     "figures": {
       "fig-constructing-J.svg": "0e21b5bac24f6c7f77434f53725bffd460c309da8333ca6ae93f939a55407261",
       "fig-two-projections.svg": "6bcb78cf25429d84d752448428e20d474ddba90b763ba18ad90c3208dbda3dde",
