@@ -21,6 +21,14 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Canon Releases](https://github.com/mathorn1973/twist-j/releases): Tagged editions for reproducible citations.
 - [Kernel Identity Verifier](https://twistj.com/verify/kernel_identities.py): Python standard-library checks for the exact algebraic identities.
 
+## Public Canon v119 additions
+
+- [Passive linear observation of U](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L648) [T]. On either synchronized sheet at a shared known counter n ≥ 3, the first three readings of a fixed passive linear reader determine all future equality classes. The two-transition horizon is sharp.
+- [Inert norm-one generation](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L649) [T]. For inert primes p congruent to 2 or 3 modulo 5, the reduction of J generates the full absolute norm-one subgroup exactly at p = 2 and p = 3.
+- [Five-slot optical minimax](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L647) [T]. For the guarded schedule (1–2, 3–4), then (2–3, 4–5), and the specified coherent-state encoding, the deterministic light-only minimax trace-distance error is 15/16 on the unrestricted integral carrier. The prescribed account-45 pair at squared gain 1/10 has a separate optimum above 1/4.
+- [H3 signed intake and marked phase](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L650) [T]. The receiver’s CORR word after the first collision stage distinguishes 15 signed-intake and fixed-basis phase pairs across the prepared H3 fields. Its scalar account is 20 + 5I for intake I. The next one-edge read has a sharp six-output limit with a common fixed neighbour word.
+- [H3 finite controls](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L651) [C]. Two implementations check 60 fields, 240 poststage cuts and 60 two-tick rewinds, including deletion and material reversal controls.
+
 ## Main Documentation & Theory
 
 - [Program Overview](https://twistj.com/): The algebraic axiom, discrete state space, exact update U and one-way observation decoder.
@@ -31,7 +39,7 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [RH at Augmentation](https://twistj.com/reading/rh/#augmentace): The scalar Möbius coefficients and the signed estimate still required for a derivation.
 - [Papers](https://twistj.com/papers/): Deposited work with edition DOIs, full articles, source files and reader guides.
 - [Twist Numbers](https://twistj.com/papers/twist-numbers/): Exact arithmetic in ℤ[j] and the integer J step.
-- [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical reading of Public Canon v118, with citations to its evidence.
+- [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical editorial reading with evidence citations. The [Logos source record](https://twistj.com/logos/SOURCE.json) identifies its Canon edition.
 - [Logos](https://twistj.com/logos/): Web edition of the interpretation.
 
 ## Optional
