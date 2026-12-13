@@ -40,7 +40,7 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Papers](https://twistj.com/papers/): Deposited work with edition DOIs, full articles, source files and reader guides.
 - [Twist Numbers](https://twistj.com/papers/twist-numbers/): Exact arithmetic in ℤ[j] and the integer J step.
 - [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical editorial reading with evidence citations. The [Logos source record](https://twistj.com/logos/SOURCE.json) identifies its Canon edition.
-- [Logos](https://twistj.com/logos/): Web edition of the interpretation.
+- [Logos](https://twistj.com/logos/): English reading of Public Canon v120. [Current on a prepared H3 lattice](https://twistj.com/logos/#event-and-measurement-which-way-does-the-current-flow) and [magnetic spectra on four sites](https://twistj.com/logos/#light-two-magnetic-modes-on-four-sites).
 
 ## Optional
 
