@@ -21,13 +21,14 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Canon Releases](https://github.com/mathorn1973/twist-j/releases): Tagged editions for reproducible citations.
 - [Kernel Identity Verifier](https://twistj.com/verify/kernel_identities.py): Python standard-library checks for the exact algebraic identities.
 
-## Public Canon v119 additions
+## Public Canon v121 additions
 
-- [Passive linear observation of U](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L648) [T]. On either synchronized sheet at a shared known counter n ≥ 3, the first three readings of a fixed passive linear reader determine all future equality classes. The two-transition horizon is sharp.
-- [Inert norm-one generation](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L649) [T]. For inert primes p congruent to 2 or 3 modulo 5, the reduction of J generates the full absolute norm-one subgroup exactly at p = 2 and p = 3.
-- [Five-slot optical minimax](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L647) [T]. For the guarded schedule (1–2, 3–4), then (2–3, 4–5), and the specified coherent-state encoding, the deterministic light-only minimax trace-distance error is 15/16 on the unrestricted integral carrier. The prescribed account-45 pair at squared gain 1/10 has a separate optimum above 1/4.
-- [H3 signed intake and marked phase](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L650) [T]. The receiver’s CORR word after the first collision stage distinguishes 15 signed-intake and fixed-basis phase pairs across the prepared H3 fields. Its scalar account is 20 + 5I for intake I. The next one-edge read has a sharp six-output limit with a common fixed neighbour word.
-- [H3 finite controls](https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L651) [C]. Two implementations check 60 fields, 240 poststage cuts and 60 two-tick rewinds, including deletion and material reversal controls.
+These four results concern the supplied H3 model at L1. The [release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v121) records 658 claims, including 25 live hypotheses and open obligations.
+
+- [The first collision](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656) [C]. For one occupied H3 site (16u,0,8v,0) with signed odd u,v on an even torus of height at least six, a collision occurs exactly when |u|=|v|. Both words reach the matched neighbour in tick 1. For equal magnitudes the first active B is B2 there in tick 11.
+- [A temporary record and a turn](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L657) [C]. On the 4 by 12 and 12 by 12 preparations with initial bit zero and u=v=9 and u=v=1 respectively, the first balance clears at 12. A different pair with nonzero sum holds at cuts 917 through 925 and clears at 926. The first transverse transfer occurs at 3113. The comparison ends at tick 3131.
+- [Two graphs, one active history](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L658) [T]. For the same single-site (16u,0,8v,0) with signed odd u,v of equal magnitude and the same initial bit, the 12 by 24 and 16 by 18 tori have graph diameters 18 and 17. One fixed site bijection matches all words, the bit, nonzero transfers and active collisions for all time. Unused adjacencies, dimensions and distance data are excluded.
+- [What a zero sum leaves out](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L659) [T]. On general 2 by 2 H3 boards at Q=120, equal initial readings of the bit, global accounts and sitewise r0, CLK, r2+CORR and each word's norm, cost and residue modulo two can give different next r0 and CLK at a fixed address. The sums stay zero.
 
 ## Main Documentation & Theory
 
@@ -40,7 +41,7 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Papers](https://twistj.com/papers/): Deposited work with edition DOIs, full articles, source files and reader guides.
 - [Twist Numbers](https://twistj.com/papers/twist-numbers/): Exact arithmetic in ℤ[j] and the integer J step.
 - [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical editorial reading with evidence citations. The [Logos source record](https://twistj.com/logos/SOURCE.json) identifies its Canon edition.
-- [Logos](https://twistj.com/logos/): English reading of Public Canon v120. [Current on a prepared H3 lattice](https://twistj.com/logos/#event-and-measurement-which-way-does-the-current-flow) and [magnetic spectra on four sites](https://twistj.com/logos/#light-two-magnetic-modes-on-four-sites).
+- [Logos](https://twistj.com/logos/): Non-canonical English reading of Public Canon v121. [Two inputs at one site](https://twistj.com/logos/#event-and-measurement-one-site-two-inputs) and [the two periodic grids](https://twistj.com/canon/#metric).
 
 ## Optional
 

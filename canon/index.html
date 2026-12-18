@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TWIST-J Public Canon</title>
-    <meta name="description" content="The public TWIST-J Canon: an exact, versioned ledger of integer physics with status labels, dependencies, evidence and open obligations. The current Canon is the head of the canonical repository.">
+    <meta name="description" content="Explore Public Canon v121, its four H3 results and their evidence. Compare two periodic grids with different diameters and the same complete history of active interactions.">
     <meta name="author" content="A. M. Thorn">
     <meta property="og:title" content="TWIST-J Public Canon">
-    <meta property="og:description" content="The public TWIST-J Canon. Integer physics, exact arithmetic, explicit status labels, reproducible evidence.">
+    <meta property="og:description" content="Public Canon v121. A first H3 collision, a temporary record and two different grids with the same active history.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://twistj.com/canon/">
     <link rel="canonical" href="https://twistj.com/canon/">
@@ -17,11 +17,30 @@
     <link rel="stylesheet" href="../reading.css">
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">
+    <style>
+        #metric { margin: 1.5rem 0; border-block: 1px solid var(--line); padding-block: .8rem; }
+        #metric svg { display: block; width: min(100%, 34rem); height: auto; margin: .4rem auto; }
+        #metric text { text-anchor: middle; fill: var(--ink); font: 13px Georgia, serif; }
+        #metric .grid { fill: url(#sites); stroke: var(--line); stroke-width: .7; }
+        #metric .route { fill: none; stroke: var(--ink); stroke-width: 1.8; }
+        #metric .point { fill: var(--paper); stroke: var(--ink); stroke-width: 1.6; }
+        #metric label { display: inline-block; padding: .45rem .15rem; cursor: pointer; }
+        #metric input { width: 1.1rem; height: 1.1rem; accent-color: var(--link); vertical-align: middle; cursor: pointer; }
+        #metric input:not(:checked) ~ svg .route { display: none; }
+        @media (max-width: 32rem) { #metric text { font-size: 16px; } }
+        @media print {
+            #metric { break-inside: avoid; }
+            #metric label, #metric input { display: none; }
+            #metric .route { display: inline !important; }
+        }
+    </style>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "TWIST-J Public Canon",
+      "version": "121",
+      "dateModified": "2026-12-18",
       "author": {
         "@type": "Person",
         "name": "A. M. Thorn",
@@ -52,19 +71,80 @@
         includes the activation manifest and checksums for download.
     </div>
 
-    <h2 id="public-canon-v119">Public Canon v119</h2>
-    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">5 December 2026 release</a>
-       adds four theorems and one finite computation. This edition records 650 claims,
-       including two live hypotheses and 23 open obligations.
-       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v119/canon/REGISTRY.tsv#L647-L651">Five new registry entries</a>
-       · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v119/reproduce">46 minimal reproductions</a>.</p>
-    <p>One theorem asks what a receiver can distinguish on fifteen prepared H3 fields.
-       After the first collision stage, the receiver’s CORR word identifies the signed intake
-       and one of five phase marks in a fixed basis.
-       A separate computation checks that all sixty fields in the baseline and control runs
-       rewind exactly after two ticks.
-       <a href="../lab/?claim=H3-SIGNED-CURRENT-PHASE-READ">Explore the theorem</a>
-       · <a href="../lab/?claim=H3-SIGNED-CURRENT-PHASE-CONTROLS">Inspect the controls</a>.</p>
+    <h2 id="public-canon-v121">Public Canon v121</h2>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v121">18 December 2026 release</a>
+       adds two computations and two theorems about the H3 integer model at L1.
+       The registry holds 658 claims, including two live hypotheses and 23 open obligations.
+       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656-L659">Four new entries and their falsifiers</a>
+       · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v121/reproduce">46 minimal reproductions</a>.</p>
+
+    <h3>How much of a grid can an observer recover?</h3>
+    <p>Prepare one site with (16<i>u</i>, 0, 8<i>v</i>, 0) for signed odd integers of equal magnitude.
+       All other sites start empty. On an even periodic grid the H3 rule keeps every occupied site
+       within five edges of the starting point, after both transport and collision, for all time.
+       <a href="../lab/?claim=H3-ONE-SEED-METRIC-AMBIGUITY">Metric ambiguity [T]</a>.</p>
+    <figure id="metric">
+        <figcaption>Opposite edges wrap around. Each dot is a site, and the ring marks the starting point. Both diamonds enclose the 61 sites within five steps. Some may stay empty.</figcaption>
+        <input type="checkbox" id="metric-paths" checked aria-controls="metric-boards">
+        <label for="metric-paths">Show paths to the farthest sites</label>
+        <svg id="metric-boards" viewBox="0 0 344 298" role="img" aria-labelledby="metric-title metric-desc">
+            <title id="metric-title">Identical five-step neighbourhoods on two different tori</title>
+            <desc id="metric-desc">Each torus has 288 sites. On the first, the farthest site is six horizontal steps and twelve vertical steps away. On the second it is eight horizontal steps and nine vertical steps away. The marked paths measure graph distance. All activity stays within the two five-step diamonds.</desc>
+            <defs>
+                <pattern id="sites" width="10" height="10" x="-5" y="-5" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r="1.1" fill="var(--line)"/>
+                </pattern>
+                <pattern id="near" width="10" height="10" x="-5" y="-5" patternUnits="userSpaceOnUse">
+                    <circle cx="5" cy="5" r="2" fill="var(--link)"/>
+                </pattern>
+                <g id="ball">
+                    <path d="M0 -55 55 0 0 55 -55 0Z" fill="var(--site-soft)" stroke="var(--link)" stroke-width=".9"/>
+                    <path d="M0 -55 55 0 0 55 -55 0Z" fill="url(#near)"/>
+                </g>
+            </defs>
+            <text x="72" y="15">12 × 24</text>
+            <text x="252" y="15">16 × 18</text>
+            <g transform="translate(77 150)">
+                <rect class="grid" x="-65" y="-125" width="120" height="240"/>
+                <use href="#ball"/>
+                <path class="route" d="M0 0H-60V-120m-3 -3h6v6h-6Z"/>
+                <circle class="point" r="3.7"/>
+            </g>
+            <g transform="translate(257 150)">
+                <rect class="grid" x="-85" y="-95" width="160" height="180"/>
+                <use href="#ball"/>
+                <path class="route" d="M0 0H-80V-90m-3 -3h6v6h-6Z"/>
+                <circle class="point" r="3.7"/>
+            </g>
+            <text x="72" y="287">6 + 12 = 18</text>
+            <text x="252" y="287">8 + 9 = 17</text>
+        </svg>
+        <p class="references">Both grids have 288 sites. The farthest site is 18 steps away on the left and 17 on the right. Every occupied site stays within five steps.</p>
+    </figure>
+    <p>A single correspondence of sites matches the two diamonds and pairs the remaining blank sites.
+       Given the same inputs and initial pairing bit, it identifies every word, the bit, every
+       nonzero transfer with its endpoints and every active collision with its branch, forever.
+       Without unused edges, dimensions or a source of distances, that history cannot distinguish the two graphs.
+       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/CANON.md?plain=1#L19355-L19412">Proof of the bound and the counterexample</a>.</p>
+
+    <h3>What happens inside the grid?</h3>
+    <p><a href="../lab/?claim=H3-ONE-SEED-MEETING">First meeting [C]</a>.
+       Allow the signed odd inputs to have different magnitudes. At even heights of at least six
+       the words arrive together at the paired neighbour in tick 1. A collision occurs exactly
+       when the magnitudes match, first at that neighbour in tick 11.
+       At heights two and four this family has no collision.</p>
+    <p><a href="../lab/?claim=H3-ONE-SEED-TRANSVERSE">Temporary record and transverse transfer [C]</a>.
+       In two specified 3,131-tick runs the first opposite pair clears at 12.
+       A different pair with nonzero sum holds at cuts 917 through 925 and clears at 926.
+       A collision at the origin in tick 3,112 supplies the first transfer out of the column at 3,113.</p>
+    <p><a href="../lab/?claim=H3-BALANCED-PAIR-PROJECTION">Loss of information [T]</a>.
+       Two general 2 × 2 preparations with <i>Q</i> = 120 agree on the specified reading at every address.
+       One tick later, r<sub>0</sub> and CLK differ at a fixed address although r<sub>2</sub> + CORR
+       stays zero. The example makes no claim that the one-site preparation reaches either state.</p>
+    <p><a href="../logos/index.html#event-and-measurement-one-site-two-inputs">Read the example in Logos</a>
+       · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/probes/P-H3-ONE-SEED-MEETING-1/RESULT.md">Reproduce the two runs</a>
+       · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/CHANGELOG.md?plain=1#L3-L34">Changes in v121 and v120</a>
+       · <a id="public-canon-v119" href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">v119 release</a>.</p>
 
     <h2>Read and verify</h2>
     <div class="links">
