@@ -49,6 +49,20 @@ def verify(canon_dir, reading):
         for claim in match[2].split(", "):
             if labels.get(claim) != match[1]:
                 raise ValueError(f"Reading labels {claim} [{match[1]}]; current registry gives {labels.get(claim)}")
+    # Every standalone [T...] theorem tag outside the status legend must cite at least one [T] registry row.
+    for line_no, line in enumerate(reading.splitlines(), 1):
+        if line.startswith("- [T] theorem:") or line.startswith("Marks in this section: [T] "):
+            continue
+        for match in re.finditer(r"\[([^\]]+)\](?!\()", line):
+            tag = match.group(1)
+            if not (re.match(r"^T(?:$|[\s,;:])", tag) or re.search(r";\s*T(?:$|[\s,;:])", tag)):
+                continue
+            cited = [cid for cid in re.findall(CLAIM_ID, tag) if cid in labels]
+            if not any(labels[cid] == "T" for cid in cited):
+                raise ValueError(
+                    f"logos.md line {line_no}: [{tag}] claims [T] without a registered [T] claim_id; "
+                    "attach a matching registry row or relabel to [candidate-T]"
+                )
     expected = Counter((row["claim_id"], row["status"]) for row in registry if row["status"] in {"H", "O"})
     frontier = (canon_dir / "canon/FRONTIER.md").read_text("utf-8")
     for label, actual in [

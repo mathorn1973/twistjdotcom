@@ -24,13 +24,13 @@ V121 starts with the words 16 and 8 at a single H3 site on a periodic grid with 
 
 The bracketed labels identify the status and scope of a claim. First-person checks and unnumbered proofs or computations preserved from the historical translation describe its own evidence. New editorial notes cite the pinned registry when they report a registered result.
 
-- [T] theorem: proved, either directly from the axiom or in a precisely specified model.
+- [T] theorem: proved in the public Canon and cited by its registry row (`[T, <row id>]`).
 - [D] dictionary: the Canon has agreed how to read a given piece of mathematics as physics. An agreement is not a proof.
 - [C] computation: verified on finitely many cases.
 - [H] hypothesis: a claim that a concrete measurement or computation can bring down.
 - [O] open: we know exactly what has to be decided, and it is not decided.
 - [F] marks a claim falsified within its stated scope.
-- [candidate-T] and [candidate-C]: a proof, or a finite computation, outside the Canon, in the working project or in a draft PR. Only inclusion in the public Canon gives them a status, not a review and not agreeing computations.
+- [candidate-T] and [candidate-C]: a proof (including inline examples, elementary background facts or working notes without a registry row of their own) or a finite computation outside the Canon. Only inclusion in the public Canon gives them a registered status, not a review and not agreeing computations.
 - [reading]: an interpretation outside the Canon. It has at most the strength of a hypothesis.
 
 Beware of the word model. Many theorems hold in a model that someone specified from outside. A theorem about the model is not yet a theorem about the world.
@@ -60,17 +60,17 @@ The stroboscope sees points, not motion. And it sees them only when it flashes. 
 
 ### The arrow and the golden ratio inside out
 
-Values in the model are arrows in the plane. Multiplying by the number j turns an arrow by a fifth of the circle; five turns are the whole circle. The number J is something else: take an arrow, turn a copy of it by two fifths and add the two. Out comes a shorter arrow, 1/φ of the original length, turned by a fifth. φ is the golden ratio, so J is the golden ratio inside out, the ratio of a pentagon's side to its diagonal. [T]
+Values in the model are arrows in the plane. Multiplying by the number j turns an arrow by a fifth of the circle; five turns are the whole circle. The number J is something else: take an arrow, turn a copy of it by two fifths and add the two. Out comes a shorter arrow, 1/φ of the original length, turned by a fifth. φ is the golden ratio, so J is the golden ratio inside out, the ratio of a pentagon's side to its diagonal. [T, J-PROJECTIONS]
 
 $$
 J = 1 + j^2 = \frac{j}{\varphi},\qquad j^5 = 1,\qquad J^5 = \varphi^{-5}.
 $$
 
-Multiplying by J turns and shrinks at the same time. After five steps the arrow points where it did at the start, only shorter. And now the essential part. You can walk the five points on the circle neighbour by neighbour, as a pentagon, or skipping one, as a pentagram. The same five points, two orders. In one reading J shortens the arrow, in the other it lengthens it, by a factor of φ. The model does not say which reading is ours. It turns in both; shrinking or stretching is a choice nobody has made for us. [T] This undecidability is the smallest possible bit. [reading] Hence the proposal to read gravity in the change of scale and electromagnetism in the turning. [D]
+Multiplying by J turns and shrinks at the same time. After five steps the arrow points where it did at the start, only shorter. And now the essential part. You can walk the five points on the circle neighbour by neighbour, as a pentagon, or skipping one, as a pentagram. The same five points, two orders. In one reading J shortens the arrow, in the other it lengthens it, by a factor of φ. The model does not say which reading is ours. It turns in both; shrinking or stretching is a choice nobody has made for us. [candidate-T] This undecidability is the smallest possible bit. [reading] Hence the proposal to read gravity in the change of scale and electromagnetism in the turning. [D]
 
 ### Touch
 
-Two neighbouring slots, each holding one arrow, x and y. They touch only when they are in step: the difference of their arrows must be divisible by two. That is decided by the state of both slots, not of one. If yes, the sum of the two arrows stays and the difference turns by two fifths. If not, both stand still. [T]
+Two neighbouring slots, each holding one arrow, x and y. They touch only when they are in step: the difference of their arrows must be divisible by two. That is decided by the state of both slots, not of one. If yes, the sum of the two arrows stays and the difference turns by two fifths. If not, both stand still. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 $$
 x' = \frac{J\,x + (2-J)\,y}{2},\qquad y' = \frac{(2-J)\,x + J\,y}{2},\qquad \left(x \equiv y \pmod 2\right) .
@@ -84,11 +84,11 @@ $$
 (x_n,\;y_n) = \left(1 + j^{2n},\; 1 - j^{2n}\right).
 $$
 
-After the first touch (J, 2 − J). After the fifth (2, 0) again, the neighbour is empty. [T] Almost everything that follows can be seen in this single example.
+After the first touch (J, 2 − J). After the fifth (2, 0) again, the neighbour is empty. [candidate-T] Almost everything that follows can be seen in this single example.
 
 ### Diagonal and twist
 
-The same in other words. Instead of x and y follow their sum s and their difference d. Then the touch is transparent. [T]
+The same in other words. Instead of x and y follow their sum s and their difference d. Then the touch is transparent. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 $$
 s' = s,\qquad d' = j^2\, d .
@@ -100,7 +100,7 @@ $$
 C = \frac12\begin{pmatrix} J & 2-J\\ 2-J & J\end{pmatrix},\qquad \operatorname{tr} C = J,\qquad \det C = j^2 .
 $$
 
-J is the trace of the touch, j² its determinant. But careful with that trace. Five touches are the identity, so the trace of five touches is 2, whereas the fifth power of the trace of one touch is φ⁻⁵. The trace does not multiply. [T]
+J is the trace of the touch, j² its determinant. But careful with that trace. Five touches are the identity, so the trace of five touches is 2, whereas the fifth power of the trace of one touch is φ⁻⁵. The trace does not multiply. [candidate-T]
 
 $$
 C^5 = I,\qquad \operatorname{tr}\left(C^5\right) = 2,\qquad \left(\operatorname{tr} C\right)^5 = \varphi^{-5}.
@@ -110,7 +110,7 @@ So the touch by itself never shrinks the pair as a whole. J sits in it only as t
 
 ### Energy
 
-The touch lengthens and shortens the individual arrows; from (2, 0) it makes (J, 2 − J). But it leaves the lengths of the sum and of the difference. The sum of the squared lengths of the two arrows therefore does not move, and it does not move separately for the sum and separately for the difference. [T]
+The touch lengthens and shortens the individual arrows; from (2, 0) it makes (J, 2 − J). But it leaves the lengths of the sum and of the difference. The sum of the squared lengths of the two arrows therefore does not move, and it does not move separately for the sum and separately for the difference. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 $$
 |x'|^2+|y'|^2 = |x|^2+|y|^2 = \frac{|s|^2+|d|^2}{2}.
@@ -128,21 +128,21 @@ $$
 \operatorname{Tr}|J|^2 = \varphi^{-2} + \varphi^{2} = 3,\qquad \operatorname{Tr}|2-J|^2 = (2+\varphi) + (3-\varphi) = 5,\qquad \operatorname{Tr}|2|^2 = 4 + 4 = 8 .
 $$
 
-Two accounts, one deposit. [T] The square root of five cancels in the sum of the two readings. The difference between the accounts is that bit from above: the first already knows which plane it stands in, the second need not know it, and that is why it comes out in integers. [reading] Which account measures energy and which predicts the frequency of hits cannot be chosen by which one we like better. The instrument and its physical reading must decide that. [O]
+Two accounts, one deposit. [candidate-T] The square root of five cancels in the sum of the two readings. The difference between the accounts is that bit from above: the first already knows which plane it stands in, the second need not know it, and that is why it comes out in integers. [reading] Which account measures energy and which predicts the frequency of hits cannot be chosen by which one we like better. The instrument and its physical reading must decide that. [O]
 
 ### Time
 
-The counter only counts. A clock needs something that returns. The smallest clock is a pair in touch: its difference turns by two fifths every tick and is back after five ticks. [T]
+The counter only counts. A clock needs something that returns. The smallest clock is a pair in touch: its difference turns by two fifths every tick and is back after five ticks. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 $$
 d_n = j^{2n} d_0,\qquad d_5 = d_0 .
 $$
 
-For the pair alone the tick and the position of the hand coincide. In a larger machine they no longer do. Take three slots (4, 0, 2) and for one tick the left touch and after it the right one. The state in which both differences are even returns every five ticks, the whole state only after 25. Five equal marks, five different phases. [T] Whoever sees only the mark has a clock with period five and knows nothing of the phase. The Canon also has a pair of states with the same accounts, the same sum and the same whole history of marks, and yet one returns after five ticks and the other after 25. [T] That is why the counter and the clock stay two things and time is not one number. It is a counter plus a hand.
+For the pair alone the tick and the position of the hand coincide. In a larger machine they no longer do. Take three slots (4, 0, 2) and for one tick the left touch and after it the right one. The state in which both differences are even returns every five ticks, the whole state only after 25. Five equal marks, five different phases. [candidate-T] Whoever sees only the mark has a clock with period five and knows nothing of the phase. The Canon also has a pair of states with the same accounts, the same sum and the same whole history of marks, and yet one returns after five ticks and the other after 25. [T, RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE] That is why the counter and the clock stay two things and time is not one number. It is a counter plus a hand.
 
 ### Chance
 
-The stroboscope a second time. The wheel turns exactly, two fifths per tick. Flash every fifth tick and you see a single position. Flash every second one and you see all five positions equally often. Flash irregularly, at ticks 5k² + 1, and you always see the same position. [T] The wheel did not change once. What changed is when you read it off.
+The stroboscope a second time. The wheel turns exactly, two fifths per tick. Flash every fifth tick and you see a single position. Flash every second one and you see all five positions equally often. Flash irregularly, at ticks 5k² + 1, and you always see the same position. [candidate-T] The wheel did not change once. What changed is when you read it off.
 
 $$
 5k^2 + 1 \equiv 1 \pmod 5 .
@@ -152,7 +152,7 @@ So frequency is not a property of the wheel. It is a property of the pair wheel 
 
 Bell's inequalities bound it. The hidden phase is a hidden variable, and the schedule of readouts, that is when and how the instrument reads, is its setting. When the outcome at one slot depends only on the phase and on the schedule there, and the schedule is chosen independently of the phase, experiments with Bell's inequalities refute such chance. The hypothesis must therefore be nonlocal, or it must tie the schedule to the phase. Which way to go is open. [O]
 
-And the model offers the first numbers right away: they are the two accounts from the example (2, 0). If the square of the length is read as a frequency, which is the Born rule and in the program a candidate for the passage between relation and event, the first account gives the shares (3−√5)/8 and (5+√5)/8, the second 3/8 and 5/8. [T for the numbers] The Canon so far has the Born rule only as a chosen dictionary in one chain of measurement, not derived. [D] Which of the accounts a real instrument writes, and what the readout leaves behind, is not derived. [O]
+And the model offers the first numbers right away: they are the two accounts from the example (2, 0). If the square of the length is read as a frequency, which is the Born rule and in the program a candidate for the passage between relation and event, the first account gives the shares (3−√5)/8 and (5+√5)/8, the second 3/8 and 5/8. [candidate-T for the numbers] The Canon so far has the Born rule only as a chosen dictionary in one chain of measurement, not derived. [D] Which of the accounts a real instrument writes, and what the readout leaves behind, is not derived. [O]
 
 ### Light
 
@@ -162,9 +162,9 @@ Every touch is a pure rotation. It never changes the length of the pair as a who
 
 A body is a process that holds together even when it moves as a whole. [reading] The smallest such process is a pair in touch. The sum stands, that is the centre of mass. The length of the difference stands, that is the bond. The phase of the difference runs, that is the internal clock. The energy of the bond is locked in the turning on the spot, that is rest energy: matter is energy that circles and goes nowhere.
 
-A lone pair does not let go: once an even difference, always an even difference. [T] A third slot can break it. On the triple (4, 0, 2) both differences are even. The left touch goes through and the right one right after it changes the parity of the middle slot, so the left difference stops being even. [T] It is the same triple as for the clock: both differences are even only every fifth tick, in between at least one bond is broken. So a bond is not a thing. It is a state of the neighbourhood.
+A lone pair does not let go: once an even difference, always an even difference. [T, RELATIVE-CONTACT-INTEGRAL-LAW] A third slot can break it. On the triple (4, 0, 2) both differences are even. The left touch goes through and the right one right after it changes the parity of the middle slot, so the left difference stops being even. [candidate-T] It is the same triple as for the clock: both differences are even only every fifth tick, in between at least one bond is broken. So a bond is not a thing. It is a state of the neighbourhood.
 
-And the price. A pair holds two slots, but a third slot does not always break it. It is decided at the moment of the touch, not before it. After the left touch the middle slot has a new arrow y'. The right touch goes through when the third slot is in step with it, that is congruent modulo 2. It leaves the bond only when it is congruent one floor deeper too, modulo 4; then it merely exchanges part of the budget with the pair. When it is congruent only modulo 2, it breaks the bond. [T]
+And the price. A pair holds two slots, but a third slot does not always break it. It is decided at the moment of the touch, not before it. After the left touch the middle slot has a new arrow y'. The right touch goes through when the third slot is in step with it, that is congruent modulo 2. It leaves the bond only when it is congruent one floor deeper too, modulo 4; then it merely exchanges part of the budget with the pair. When it is congruent only modulo 2, it breaks the bond. [candidate-T]
 
 $$
 x' - y'' \equiv J\cdot\frac{z - y'}{2} \pmod 2 .
@@ -172,7 +172,7 @@ $$
 
 On (4, 0, 2) it breaks. On (4, 0, 4) it breaks too, even though the third slot was congruent with the middle one modulo 4 before the touch; after the left touch it no longer is. On (8, 0, 0) it goes through and the bond holds. A slot with a bound pair may be shared only by one who is in step with it one floor deeper as well, and at the moment of touching. For matter we perhaps pay with space, more precisely with that extra floor. [reading]
 
-What can be measured: in another model, where the bound pair can also propagate, model W in the Canon, the mean velocity of its centre after a weak kick gives the response mass, in units of the model. [T in the given model]
+What can be measured: in another model, where the bound pair can also propagate, model W in the Canon, the mean velocity of its centre after a weak kick gives the response mass, in units of the model. [T, CONTACT-W-BOUND-PAIR-RESPONSE]
 
 $$
 \frac{\bar v}{\Delta P} \;\longrightarrow\; \frac{\sqrt{16\varphi+7}}{20},\qquad m = \frac{20}{\sqrt{16\varphi+7}} .
@@ -182,7 +182,7 @@ It becomes a number about nature once the decoder determines which real pair it 
 
 ### Space
 
-Three slots, two touches, left and right. Now the order matters, but only when the gates let through. Both orders pass both touches exactly when all three arrows are equal modulo 4. The proof is short: the first touch of each order wants agreement modulo 2, the second wants J times half the difference to be even, and J is a unit modulo 2, so the difference must be divisible by four. [T, proof in the text; no row of its own in the registry] The order can even decide the gate itself: on the triple (0, 2, 2 + J) the right touch goes through only if the left one ran before it. [T] On the triple (0, 1, 0) both gates stay closed and the difference of the orders is zero. On the triple (4, 0, 0) not:
+Three slots, two touches, left and right. Now the order matters, but only when the gates let through. Both orders pass both touches exactly when all three arrows are equal modulo 4. The proof is short: the first touch of each order wants agreement modulo 2, the second wants J times half the difference to be even, and J is a unit modulo 2, so the difference must be divisible by four. [candidate-T, proof in the text; no row of its own in the registry] The order can even decide the gate itself: on the triple (0, 2, 2 + J) the right touch goes through only if the left one ran before it. [candidate-T] On the triple (0, 1, 0) both gates stay closed and the difference of the orders is zero. On the triple (4, 0, 0) not:
 
 Left, then right:
 
@@ -196,9 +196,9 @@ $$
 (4,0,0) \to (4,0,0) \to (2J,\; 4-2J,\; 0)
 $$
 
-The third slot ends once with (1 − j²)², the other time with zero. The sum is 4 in both cases. The third slot can tell in which order the touches happened. A reader of the sum cannot. [T] The measuring device is part of the picture of the world here: what can be told apart depends on which slot reads.
+The third slot ends once with (1 − j²)², the other time with zero. The sum is 4 in both cases. The third slot can tell in which order the touches happened. A reader of the sum cannot. [candidate-T] The measuring device is part of the picture of the world here: what can be told apart depends on which slot reads.
 
-With open gates the difference of the two orders is linear and comes out exactly, with a plus sign; v is the triple of arrows: [T]
+With open gates the difference of the two orders is linear and comes out exactly, with a plus sign; v is the triple of arrows: [candidate-T]
 
 $$
 [C_{12},C_{23}]\,v = +\left(\frac{2-J}{2}\right)^2 (1,1,1)\times v .
@@ -216,13 +216,13 @@ $$
 Q(x) = \tfrac12 \operatorname{Tr}_{K/\mathbb Q}\left(x\bar x\right) = \frac{5\sum a_i^2 - \left(\sum a_i\right)^2}{2}.
 $$
 
-The half matters: the trace runs over all four embeddings. Besides its arrow every slot also has a mark: the residue r = x mod λ, where λ = 1 − j is the prime above five. It is one number from 0 to 4, the sum of the coordinates modulo five. And the touch never changes it. The rule gives x' − x = (1 − j²)(y − x)/2 and 1 − j² = λ(1 + j), so x' ≡ x mod λ, and likewise y' ≡ y. [T]
+The half matters: the trace runs over all four embeddings. Besides its arrow every slot also has a mark: the residue r = x mod λ, where λ = 1 − j is the prime above five. It is one number from 0 to 4, the sum of the coordinates modulo five. And the touch never changes it. The rule gives x' − x = (1 − j²)(y − x)/2 and 1 − j² = λ(1 + j), so x' ≡ x mod λ, and likewise y' ≡ y. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 $$
 x' - x = \lambda\,(1+j)\,\frac{y-x}{2},\qquad x' \equiv x \pmod{\lambda}.
 $$
 
-Because 1 + j is a unit, the change of an arrow can be any element of λZ[j], given a suitable neighbour. So the mark captures exactly everything that must stay the same on one arrow under every possible touch, and nothing more. In this exact arithmetic sense it is a local charge, and everything that flows is neutral. [T] Whether it has anything to do with electric charge is open. [O]
+Because 1 + j is a unit, the change of an arrow can be any element of λZ[j], given a suitable neighbour. So the mark captures exactly everything that must stay the same on one arrow under every possible touch, and nothing more. In this exact arithmetic sense it is a local charge, and everything that flows is neutral. [candidate-T] Whether it has anything to do with electric charge is open. [O]
 
 The mark governs the account too. From the coordinate formula follows Q(x) ≡ 2r² mod 5, and every mark has its own smallest possible account:
 
@@ -232,7 +232,7 @@ The mark governs the account too. From the coordinate formula follows Q(x) ≡ 2
 | ±1 | 2 | 2 | x = ±1 |
 | ±2 | 3 | 3 | x = ±(1 + j), also ±J |
 
-So only a slot with mark zero has an account that is a multiple of five. And from the account of a single slot one can read which quadratic class its nonzero mark belongs to: residue 2 means χ₅(r) = +1, residue 3 means χ₅(r) = −1. The account does not tell the mark r from −r. That is the Legendre bit, this time read from one slot. [T]
+So only a slot with mark zero has an account that is a multiple of five. And from the account of a single slot one can read which quadratic class its nonzero mark belongs to: residue 2 means χ₅(r) = +1, residue 3 means χ₅(r) = −1. The account does not tell the mark r from −r. That is the Legendre bit, this time read from one slot. [candidate-T]
 
 The five is exact as the size of a transfer too. Take any integer k and the pair (k + 1, k − 1). The difference is two, the gate opens every time and a single touch makes
 
@@ -240,23 +240,23 @@ $$
 (k+1,\;k-1)\longmapsto\left(k+j^2,\;k-j^2\right),\qquad \left(\Delta Q_1,\;\Delta Q_2\right)=(-5k,\;+5k).
 $$
 
-Every multiple of five can pass in a single touch. The pair (2, 0) makes the smallest nonzero transfer: from the accounts (8, 0) it makes (3, 5), and the first slot is left with exactly the minimum for its mark 2. [T]
+Every multiple of five can pass in a single touch. The pair (2, 0) makes the smallest nonzero transfer: from the accounts (8, 0) it makes (3, 5), and the first slot is left with exactly the minimum for its mark 2. [candidate-T]
 
-Six such contact slots have six constant marks. The original six-tuple of the kernel follows another rule and changes at the tick; the contact law is a narrower thing. [T, scope of the contact law]
+Six such contact slots have six constant marks. The original six-tuple of the kernel follows another rule and changes at the tick; the contact law is a narrower thing. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
-Briefly, for the picture: an empty slot can carry five units of account after a touch and still have charge zero. Its neighbour handed it part of its account. Both slots kept their marks. The two guards whether the touch happens. The five sets by how much the account can move. And precisely in how much went where, a record can remain. [T in the contact model]
+Briefly, for the picture: an empty slot can carry five units of account after a touch and still have charge zero. Its neighbour handed it part of its account. Both slots kept their marks. The two guards whether the touch happens. The five sets by how much the account can move. And precisely in how much went where, a record can remain. [candidate-T in the contact model]
 
 ### Record
 
 Go back to (4, 0, 0). Nobody needs to count flashes to tell later in which order the touches happened. The order is not in the counter. It is stored in a slot. Memory is a commutator that was left lying. A reader of the sum does not see it, because the sum is exactly what the touch protects. Only someone who looks at the slot where nothing should have been sees it. And that slot keeps its mark zero: a new record arises without its mark changing. That is why the account of a record is always a multiple of five.
 
-And a record is not free. The integer account gives the deposit (4, 0, 0) thirty-two units. After the order left, right they are split into 12, 5 and 15. After the order right, left into 12, 20 and 0. [T]
+And a record is not free. The integer account gives the deposit (4, 0, 0) thirty-two units. After the order left, right they are split into 12, 5 and 15. After the order right, left into 12, 20 and 0. [candidate-T]
 
 $$
 32 = 12 + 5 + 15,\qquad 32 = 12 + 20 + 0 .
 $$
 
-The record of the order on the third slot weighs 15 out of 32 and took them from the middle slot, which dropped from 20 to 5. The sum holds. But the fact that someone remembers cost moving almost half the deposit to the one who remembers. For memory we pay with energy. [reading] The Canon has the general price computed: in the contact alphabet every retained output costs at least four slots and 12 units of account. [T]
+The record of the order on the third slot weighs 15 out of 32 and took them from the middle slot, which dropped from 20 to 5. The sum holds. But the fact that someone remembers cost moving almost half the deposit to the one who remembers. For memory we pay with energy. [reading] The Canon has the general price computed: in the contact alphabet every retained output costs at least four slots and 12 units of account. [T, RELATIVE-CONTACT-FOUR-SLOT-MINIMUM, RELATIVE-CONTACT-RETAINED-BANK-CAPACITY]
 
 Here mathematics becomes physics. Everything before was accounts that we choose: which plane, which square, when to flash. This the machine wrote by itself. Zero, or nonzero on the third slot, without knowing the phase and without a schedule of readouts. It is the first datum in the whole text that an instrument can leave without our telling it how to read. So what to look at in an experiment: not the sum, which is conserved and blind. At the third one, who should have stayed empty and did not. [reading] Whether one can derive from such a record also which outcome is written and how often, that is whether this gets around at least part of the port, is open. [O]
 
@@ -264,9 +264,9 @@ Here mathematics becomes physics. Everything before was accounts that we choose:
 
 Three motions, one touch, one coin. Time is the hand of the pair plus the counter. Energy is the sum of squares, in two accounts. Light is the rotation of the difference. Matter is a pair that does not let go until someone breaks it. Space is the difference of two orders, seen by the third slot. The mark of a slot does not change, the account moves in fives. Memory is the third slot where that difference was left lying. For chance we pay with time, more precisely with the schedule of readouts. For matter perhaps with space, more precisely with the floor of agreement with the neighbours. For memory with energy. Whether that is the price of a bit, I do not know.
 
-An instrument that reads, writes and renews itself on one carrier the Canon has for two inputs since v108, and since v109 for any number of inputs fixed in advance. [T] The working core returns to readiness after every input, the records remain: two fresh archive banks per input remain untouched for the rest of the forward run. The result specifies the mathematical records and takes the reading schedule as input. The open physical questions concern a target-independent apparatus, the law of occurrence and the choice of physical units. [O] [Finite-horizon reuse](https://github.com/mathorn1973/twist-j/blob/canon-v118/canon/REGISTRY.tsv#L607) · [Physical apparatus](https://github.com/mathorn1973/twist-j/blob/canon-v118/canon/REGISTRY.tsv#L347).
+An instrument that reads, writes and renews itself on one carrier the Canon has for two inputs since v108, and since v109 for any number of inputs fixed in advance. [T, RELATIVE-CONTACT-COMMON-APPARATUS-OPEN, RELATIVE-CONTACT-FINITE-WORKBANK-REUSE] The working core returns to readiness after every input, the records remain: two fresh archive banks per input remain untouched for the rest of the forward run. The result specifies the mathematical records and takes the reading schedule as input. The open physical questions concern a target-independent apparatus, the law of occurrence and the choice of physical units. [O] [Finite-horizon reuse](https://github.com/mathorn1973/twist-j/blob/canon-v118/canon/REGISTRY.tsv#L607) · [Physical apparatus](https://github.com/mathorn1973/twist-j/blob/canon-v118/canon/REGISTRY.tsv#L347).
 
-Marks in this section: [T] proof in the given model, [D] physical reading, that is a dictionary with no claim to uniqueness, [H] hypothesis with a falsifier, [O] open, [reading] interpretation with no claim to proof. T and D rest on a registry row or on a proof right in the text; H and reading are not in the registry.
+Marks in this section: [T] theorem with its registry row in the given model, [candidate-T] proof or worked example without a registry row of its own, [D] physical reading, that is a dictionary with no claim to uniqueness, [H] hypothesis with a falsifier, [O] open, [reading] interpretation with no claim to proof. T and D rest on a registry row; candidate-T, H and reading have no row of their own in the registry.
 
 References for the v109 analysis, canon/REGISTRY.tsv: the contact law and the parity gate RELATIVE-CONTACT-INTEGRAL-LAW; the rhythm RELATIVE-CONTACT-RHYTHM-CLASSIFICATION; the hidden fivefold phase and the pair of states with periods five and 25 RELATIVE-CONTACT-RHYTHM-FIVEFOLD-PHASE; the response mass in model W CONTACT-W-BOUND-PAIR-RESPONSE; the price of a record RELATIVE-CONTACT-RETAINED-BANK-CAPACITY; the instrument for two inputs RELATIVE-CONTACT-COMMON-APPARATUS-OPEN and for k inputs RELATIVE-CONTACT-FINITE-WORKBANK-REUSE; all T. The accounts of the triple (4, 0, 0) are computed in the proof of the contact law, notes/C-J-INTEGRAL-RELATIVE-CONTACT-N/PROOF.md, section 7. The half-trace canon/CANON.md lines 13544 to 13562, the scope of the contact law lines 13616 to 13635; the Legendre bit from one slot is a proof in the text. The dictionary AXIOM-PROJECTION-DICTIONARY, the spatial reading on the pair a, c TIME-CUT-READING and the Born rule QDD-SELECTED-BORN are D. The three-point commutator formula and the modulo 4 criterion as a general theorem have no row of their own.
 
@@ -290,7 +290,7 @@ For θ = 144° J has angle 72° and length 2 · cos 72°. Since cos 72° = (√5
 
 ![Constructing J · the sum of two arrows on a dial with five positions](fig-constructing-J.svg)
 
-But J needs neither cosines nor square roots. Every number z = a + bj + cj² + dj³ with integers a, b, c, d is a quadruple (a, b, c, d). The step "multiply by J" is a purely integer table. [T, arithmetic of the axiom]
+But J needs neither cosines nor square roots. Every number z = a + bj + cj² + dj³ with integers a, b, c, d is a quadruple (a, b, c, d). The step "multiply by J" is a purely integer table. [T, J-STEP]
 
 $$
 (a,\, b,\, c,\, d) \;\mapsto\; (a - c + d,\; b - c,\; a,\; b - c + d)
@@ -298,9 +298,9 @@ $$
 
 Integers in, integers out. Length and angle are just two readings of the same step.
 
-The equation x⁵ = 1 is satisfied, besides one and j, by three more arrows: j², j³ and j⁴. Substitute them for j and you get four views of the same number. Mathematics calls them Galois embeddings. In those four views J has lengths 1/φ, φ, φ and 1/φ. Their product is 1, hence N(J) = 1. [T] In one view J shortens, in another it lengthens by the same ratio. That is exactly the shape of a Lorentz boost from the theory of relativity. [boost as reading: D, BOOST-COUNT-LADDER]
+The equation x⁵ = 1 is satisfied, besides one and j, by three more arrows: j², j³ and j⁴. Substitute them for j and you get four views of the same number. Mathematics calls them Galois embeddings. In those four views J has lengths 1/φ, φ, φ and 1/φ. Their product is 1, hence N(J) = 1. [T, J-UNIT] In one view J shortens, in another it lengthens by the same ratio. That is exactly the shape of a Lorentz boost from the theory of relativity. [boost as reading: D, BOOST-COUNT-LADDER]
 
-The two readings of J are not symmetric. The angle returns after five steps, so it does not remember how many times it went round the circle. The length never returns: after n steps it is (1/φ)ⁿ and you can read n off it. Hence J⁵ = φ⁻⁵: five steps bring the angle back to the start and shorten the length five times by the golden ratio. The angle forgets, the length remembers. [T]
+The two readings of J are not symmetric. The angle returns after five steps, so it does not remember how many times it went round the circle. The length never returns: after n steps it is (1/φ)ⁿ and you can read n off it. Hence J⁵ = φ⁻⁵: five steps bring the angle back to the start and shorten the length five times by the golden ratio. The angle forgets, the length remembers. [T, J-GOLDEN-BRIDGE]
 
 The Canon has a dictionary for this: length is gravity and scale, angle is electromagnetism and phase. [D, AXIOM-PROJECTION-DICTIONARY]
 
@@ -341,11 +341,11 @@ n   0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
 θ   0 1 1 0 1 0 0 1 1 0  0  1  0  1  1  0
 ```
 
-The rule for choosing the letter is i = (z₅ + 2θₙ) mod 5, where z₅ is the state of one register. [D, TIME-CUT-READING] The sequence is not periodic and no segment of it occurs three times in a row. [T, known theorem on Thue-Morse]
+The rule for choosing the letter is i = (z₅ + 2θₙ) mod 5, where z₅ is the state of one register. [D, TIME-CUT-READING] The sequence is not periodic and no segment of it occurs three times in a row. [candidate-T, known theorem on Thue-Morse]
 
 A short past fixes the phase. Whoever sees the last 5 · 2ᵏ⁻¹ bits knows the phase modulo 2ᵏ, even without an absolute clock. For k = 3, 20 bits suffice and the phase is known modulo 8. [T, U-FINITE-HISTORY-CLOCK-PHASE]
 
-A sixty-step clock inside J. You know counting modulo from the clock: 13 o'clock is 1 in the afternoon. The same works with the numbers a + bj + cj² + dj³. Modulo 2, J returns to the start after 15 steps. Modulo (1 − j), j behaves like 1, so J = 1 + j² behaves like 2. The powers of two modulo 5 go 2, 4, 3, 1 and return after 4 steps. Together J returns after the least common multiple of 15 and 4, after 60 steps. On the way it passes through a single cycle of all 60 classes that have an inverse. [T, algebra, recomputed] Inside the sixty hide smaller clocks of 3, 4 and 5 steps.
+A sixty-step clock inside J. You know counting modulo from the clock: 13 o'clock is 1 in the afternoon. The same works with the numbers a + bj + cj² + dj³. Modulo 2, J returns to the start after 15 steps. Modulo (1 − j), j behaves like 1, so J = 1 + j² behaves like 2. The powers of two modulo 5 go 2, 4, 3, 1 and return after 4 steps. Together J returns after the least common multiple of 15 and 4, after 60 steps. On the way it passes through a single cycle of all 60 classes that have an inverse. [candidate-T, algebra, recomputed] Inside the sixty hide smaller clocks of 3, 4 and 5 steps.
 
 Without a clock the world is a mirror. Whoever reads only the six registers and has no counter sees, on the steady sheet, a law that is back at the start after two steps: V²D = D. Every law of odd order, say a cycle of three, collapses for them into standing still. [candidate-T, cathedral build 1]
 
@@ -353,7 +353,7 @@ Without a clock the world is a mirror. Whoever reads only the six registers and 
 
 An honest coin costs a clock. A fixed reader with finite memory and no counter cannot manufacture independent coin tosses at all block lengths out of U. With access to the counter any sequence can be made. [T, U-FINITE-READER-INDEPENDENCE-OBSTRUCTION]
 
-The arrow of time. The step J can be exactly undone in integers, because N(J) = 1 and J has an integer inverse. [T] So the arrow does not sit in the irreversibility of the step. The working reading puts it in the length: (1/φ)ⁿ shrinks in one direction and never returns to any earlier value. [reading]
+The arrow of time. The step J can be exactly undone in integers, because N(J) = 1 and J has an integer inverse. [T, J-UNIT, J-STEP] So the arrow does not sit in the irreversibility of the step. The working reading puts it in the length: (1/φ)ⁿ shrinks in one direction and never returns to any earlier value. [reading]
 
 ## Energy
 
@@ -373,7 +373,7 @@ $$
 |x|^2 + |y|^2 = 2\,|s|^2 + 2\,|t|^2
 $$
 
-The contact does not move the midpoint s and the turn does not change the length of t. So the right-hand side does not change, and neither does the left. [T]
+The contact does not move the midpoint s and the turn does not change the length of t. So the right-hand side does not change, and neither does the left. [T, RELATIVE-CONTACT-INTEGRAL-LAW]
 
 ![A contact of two slots · the parallelogram law](fig-contact.svg)
 
@@ -383,7 +383,7 @@ $$
 q(z) = \frac{5\,(a^2 + b^2 + c^2 + d^2) - (a + b + c + d)^2}{2}
 $$
 
-It is half the sum of |z|² over all four views of z. For z ≠ 0 it is always positive. The smallest nonzero value is 2 and it is taken exactly by the numbers ±1, ±j, ±j², ±j³, ±j⁴. Those are the five vertices of the dial with both signs. [T, elementary, recomputed; formula from the proof of probe P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1]
+It is half the sum of |z|² over all four views of z. For z ≠ 0 it is always positive. The smallest nonzero value is 2 and it is taken exactly by the numbers ±1, ±j, ±j², ±j³, ±j⁴. Those are the five vertices of the dial with both signs. [candidate-T, elementary, recomputed; formula from the proof of probe P-RELATIVE-CONTACT-FOUR-SLOT-MINIMUM-1]
 
 Why not one? By the formula 2q = 5(a² + b² + c² + d²) − (a + b + c + d)². For q = 1 the square of the sum would have to leave remainder 3 on division by five. But squares leave only the remainders 0, 1 and 4. So there is nothing below two. Reading the two as a quantum of energy is interpretation. [reading]
 
@@ -505,7 +505,7 @@ Barrier and commutator. A bank can be closed by refusal. A contact goes through 
 
 The bank switch. The second session built an instrument on eight slots with account 23, in which the source of marks, the trigger and the bank selection are slots with accounts of their own and work under one fixed word of 40 contacts. The source is a five-position rotor (ρˢw, −ρˢw) with w = 1 + ρ. The mark is an agreement of residues: on division by two the source has the same residue as the selection slot 1 − ρ only in the phase s = 0, so the rule of contact acceptance itself recognises it. One contact C(w, 1 − ρ) = (1 + ρ², 1 − ρ²) moves the control slot into the memory family and opens the fresh selected bank. The commutator writes, four contacts close the access, and at the mark a short word switches the selection to the other bank. Within ten steps the first mark writes bank A and the second bank B, for every initial phase of the source. [candidate-C, complete enumeration, two sessions] The bank selection is therefore a physical state, as required by the occupancy, which cannot be read off the content of the bank. Limits: what is written is the occurrence of the mark, not the value of the clock; the archive turns inside the word; a third mark destroys both archives and derails the source and the selection. [C] The nine-position clock triple (0, 2, 0) opens the barrier by itself with one contact exactly in phase 0. The original mark (4, 0, 0) therefore cannot be used with one contact. [candidate-C and T, two sessions]
 
-A clock with a mark and two records. The second session joined the switch to the clock: 31 slots, account 82, one fixed word of 264 contacts. The mark is phase 0 of the nine-position part of the clock. An AND gate opens the reading only when there is both a mark and a set selection. It is a commutator of two conditional contacts, and when one condition is missing it cancels. Into the selected fresh set the five-position phase of the clock is then written as a single one among five pairs. From the position p of that one the phase of the whole clock is read as K = 9p (mod 45), one of the five values 0, 9, 18, 27 and 36. The first mark writes set A, the second B and the third is skipped, for all 45 initial phases. [candidate-C, complete enumeration, three implementations, two sessions] It is a stroboscope: the nine-position part blinks, the five-position part is the dial. The flashes come every nine steps, and so the second record is always the first shifted by one position and carries nothing new. [C; reading] A fourth mark adds a second one into A and the code stops being unique. The control holds, though, until the 16th mark, when it runs into a full set. [C] A permanent fuse does not exist in a finite reversible instrument: every orbit returns once to the preparation and erases the records. [T] The premise is finiteness. In a separate plenum field the Canon has a prepared record that holds at every later boundary, with a computational premise. [C, PLENUM-PREPARED-PERMANENT-RECORD] [Prepared plenum record](https://github.com/mathorn1973/twist-j/blob/canon-v116/canon/REGISTRY.tsv#L622).
+A clock with a mark and two records. The second session joined the switch to the clock: 31 slots, account 82, one fixed word of 264 contacts. The mark is phase 0 of the nine-position part of the clock. An AND gate opens the reading only when there is both a mark and a set selection. It is a commutator of two conditional contacts, and when one condition is missing it cancels. Into the selected fresh set the five-position phase of the clock is then written as a single one among five pairs. From the position p of that one the phase of the whole clock is read as K = 9p (mod 45), one of the five values 0, 9, 18, 27 and 36. The first mark writes set A, the second B and the third is skipped, for all 45 initial phases. [candidate-C, complete enumeration, three implementations, two sessions] It is a stroboscope: the nine-position part blinks, the five-position part is the dial. The flashes come every nine steps, and so the second record is always the first shifted by one position and carries nothing new. [C; reading] A fourth mark adds a second one into A and the code stops being unique. The control holds, though, until the 16th mark, when it runs into a full set. [C] A permanent fuse does not exist in a finite reversible instrument: every orbit returns once to the preparation and erases the records. [candidate-T] The premise is finiteness. In a separate plenum field the Canon has a prepared record that holds at every later boundary, with a computational premise. [C, PLENUM-PREPARED-PERMANENT-RECORD] [Prepared plenum record](https://github.com/mathorn1973/twist-j/blob/canon-v116/canon/REGISTRY.tsv#L622).
 
 A stopwatch with two stamps. On the same 31 slots with account 82 the nine-position triple became an independent source of arrivals and the dial is only the five-position pair. The fixed word has 535 contacts: a reading, a step of the source back, a second reading, two steps of the source forward and a tick of the dial. The first reading watches for source phase 0, the second for phase 1. Per circuit of nine steps two arrivals come, and the gaps between them alternate 1, 8, 1, 8. The initial phase of the source decides which gap comes first. The dial stamps both arrivals and the interval is the difference of the stamps modulo 5. It comes out 1, or 3, and so the gap 1, or 8, is read exactly. At the same dial phase the first record is the same and the second differs. Ten preparations give ten different pairs of records, so for the first time the second record carries a datum the first does not. [candidate-C, complete enumeration, three implementations, two sessions] The new information comes from the variable gap. A coprime period would not suffice, because with a fixed gap L the second record is always the first shifted by L. [C; reading]
 
@@ -515,7 +515,7 @@ Two independent inputs. The probe P-RELATIVE-CONTACT-INDEPENDENT-RELOAD-1 (PR #1
 
 Any number of inputs fixed in advance. V109 added three theorems on the work bank. A fixed word P_k of contacts and exchanges on 26 + 25k slots accepts all 10ᵏ sequences of k inputs from the same family, with one common preparation of 26 + 20k auxiliary slots. Every cycle writes two records, copies them into fresh archives and reverses the whole working core of 31 slots. That restores the same bank addresses, the prepared source and the clock. The archives alone decode the whole sequence of inputs, and a finished archive stays untouched to the end of the word. The total account is 68 + 74k. [T, RELATIVE-CONTACT-FINITE-WORKBANK-REUSE] A copy into a fresh bank is made by a fixed word of 60 contacts on two banks of ten slots each [T, RELATIVE-CONTACT-POSITIONAL-BANK-COPY], whereas on four slots no fixed word makes the same literal copy in the given code. [T, RELATIVE-CONTACT-FOUR-PLACE-COPY-OBSTRUCTION] The row explicitly does not assert one finite carrier with unlimited history, regeneration of occupied archives, an own schedule or a physical interpretation.
 
-Division by two. Two new notes (PR #1865 and #1867, unmerged) show that the contact gate itself divides by two. A contact with a zero port goes through exactly when the number is even. When it goes through, it divides it by two with the turn J and stores the half in the port. A row of zero ports thus writes the 2-adic depth of the number in unary, as the number of written ports. From the given source two contacts create the numerator 3n + 1, and fifteen contacts write the depth and the odd part. [candidate-T; candidate-C, checked by my code in another representation] With the four Galois maps every division shifts the code U_e to U_(2e). The depth thus also appears in the orientation of the result, and the output is the first port of the next source. The residual obstruction disappears for q = 3, exactly for the class q ≡ 3 (mod 5). [C; reading] But the three and the one are supplied by the source, so J does not select the rule 3n + 1. Every step costs at least 75 units of record account. A finite supply therefore gives a finite horizon, and the remaining ports of the source do not renew themselves. [T by the proof; reading]
+Division by two. Two new notes (PR #1865 and #1867, unmerged) show that the contact gate itself divides by two. A contact with a zero port goes through exactly when the number is even. When it goes through, it divides it by two with the turn J and stores the half in the port. A row of zero ports thus writes the 2-adic depth of the number in unary, as the number of written ports. From the given source two contacts create the numerator 3n + 1, and fifteen contacts write the depth and the odd part. [candidate-T; candidate-C, checked by my code in another representation] With the four Galois maps every division shifts the code U_e to U_(2e). The depth thus also appears in the orientation of the result, and the output is the first port of the next source. The residual obstruction disappears for q = 3, exactly for the class q ≡ 3 (mod 5). [C; reading] But the three and the one are supplied by the source, so J does not select the rule 3n + 1. Every step costs at least 75 units of record account. A finite supply therefore gives a finite horizon, and the remaining ports of the source do not renew themselves. [candidate-T by the proof; reading]
 
 Renewal of the source from a supply. The note in PR #1869 (unmerged) shows that the two remaining ports of the source can be renewed after division by native contacts, when the supply is delivered in advance. On the whole cylinder of inputs n₀ = 64h + 3 two steps with depths 1 and 4 run; for h = 0 this is the orbit 3 → 5 → 1. One fixed word with 85 contacts on 33 slots suffices. The four donors are fixed affine functions of h. After every pass they overwrite two occupied ports with the prepared source of the next step and keep the rest. Both archives of depths stay literally, and the whole state can be reversed. The supply grows quadratically with h, B(h) = 5422160h² + 555480h + 14368. For h = 0 the first pair of donors pays exactly 4535, the earlier necessary bound. [candidate-T by the proof; my symbolic computation confirmed it for all integer h, candidate-C on one architecture] Every finite sequence of depths given in advance is translated the same way. But the instrument does not choose that sequence; the word and the donors are computed for it in advance. [candidate-T by the proof; candidate-C, by my code on 13 sequences; reading] Earlier already, PR #1862 translated two Collatz steps for the odd inputs 1 to 15 into one finite word with 18280 contacts on 49 slots. [candidate-C, checked by my code]
 
@@ -658,7 +658,7 @@ The motion of a massive particle. The Fibonacci numbers F go 0, 1, 1, 2, 3, 5, 8
 
 The integer alternates: on an even step the energy is an integer, on an odd step the momentum. The mass m = 2 stays the same throughout. With the Dirac step this meets exactly. The walker's top speed is S₁/C₁ = 1/√5 and the edge of its band sits on the first golden rung when 5m²/4 = 1 + m². That holds exactly for m = 2, the coin the Canon calls electronic. [candidate-T, small universe build] Reading the numbers a + bφ as momentum space holds only inside one golden cell. [candidate-T, small universe build]
 
-Inertia. A unit is a number that has an inverse in the integers. For the golden ratio φ · (φ − 1) = 1, so φ is a unit. All units among the numbers a + bφ are ±φⁿ, so there is none between 1 and φ. [T, number theory] On the ladder of boosts there is therefore no smaller step than one golden step. Reading this as inertia is interpretation. [reading] The walker inside one cell nevertheless moves smoothly. [candidate-T, small universe build]
+Inertia. A unit is a number that has an inverse in the integers. For the golden ratio φ · (φ − 1) = 1, so φ is a unit. All units among the numbers a + bφ are ±φⁿ, so there is none between 1 and φ. [candidate-T, number theory] On the ladder of boosts there is therefore no smaller step than one golden step. Reading this as inertia is interpretation. [reading] The walker inside one cell nevertheless moves smoothly. [candidate-T, small universe build]
 
 Mass needs two. The mass of one body alone cannot be read; it is read only from two bodies under a common law. [reading] In the small model two equal masses give only an exchange. The prime obstruction to reflection needs two different kinds of particle. [candidate-T, small universe build]
 
@@ -668,9 +668,9 @@ The anchor. Integers have no units. To turn them into kilograms and metres, phys
 
 In the Dirac step with m = 0 the components do not mix and the determinant is 1. The zero-mass reading belongs to that model. [D, DIRAC-STEP; T, DIRAC-STEP-THEOREMS]
 
-Light is angle without length, pure phase from the dial with five positions. After five steps it returns exactly to its place, and so it cannot remember how many circuits it has made. It does not age. [T for j⁵ = 1; not ageing is a reading] Periodicity by itself does not prove zero proper time.
+Light is angle without length, pure phase from the dial with five positions. After five steps it returns exactly to its place, and so it cannot remember how many circuits it has made. It does not age. [candidate-T for j⁵ = 1; not ageing is a reading] Periodicity by itself does not prove zero proper time.
 
-A light cone with no integer points. In physics light lies on the cone E² = p². For the numbers a + bφ this corresponds to the product of both views, the norm a² + ab − b² = 0. It vanishes only for a = b = 0. Otherwise the ratio a/b would have to be (−1 ± √5)/2, and that is not a fraction. [T, elementary, recomputed] If we read a + bφ as momenta, light has not a single integer point on the cone. This constrains only this carrier, not all possible realisations of light. That the photon is a dial and not a point of the cone is interpretation. [reading] The massive walker with m = 2 does not exceed the speed 1/√5; light in the Dirac step goes at speed 1. [candidate-T, small universe build]
+A light cone with no integer points. In physics light lies on the cone E² = p². For the numbers a + bφ this corresponds to the product of both views, the norm a² + ab − b² = 0. It vanishes only for a = b = 0. Otherwise the ratio a/b would have to be (−1 ± √5)/2, and that is not a fraction. [candidate-T, elementary, recomputed] If we read a + bφ as momenta, light has not a single integer point on the cone. This constrains only this carrier, not all possible realisations of light. That the photon is a dial and not a point of the cone is interpretation. [reading] The massive walker with m = 2 does not exceed the speed 1/√5; light in the Dirac step goes at speed 1. [candidate-T, small universe build]
 
 The photon in the Canon. The registered time operator on D3 assigns each wave exp(i k · x) a value s(k) between 0 and 16/9. It vanishes exactly on the reciprocal lattice. [T, PHOTON-TEMPORAL-CHARACTERISTIC, conditional on D] The five-vector of the phase in the window is computed exactly. [T, PHOTON-WINDOW-COORDINATES] In the weighted scalar incidence model adopted in v113, the incidence and evolution descriptions have the same zero set over the entire selected periodic carrier, including both temporal frequency branches and their common apex. [D, PHOTON-INCIDENCE-SUPPORT, PHOTON-CONE-CONVERGENCE] Deriving a mathematically massless phase from the specified five-vector still requires a complete action, normalization and a theorem that connects the action to the claimed limit. [O, PHOTON-MASSLESS-PHASE] [Incidence, cone and phase](https://github.com/mathorn1973/twist-j/blob/canon-v118/canon/REGISTRY.tsv#L400-L402).
 

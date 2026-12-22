@@ -37,7 +37,7 @@
   "name": "TWIST-J",
   "url": "https://twistj.com/",
   "description": "TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-22",
   "sameAs": [
     "https://orcid.org/0009-0008-5463-278X",
     "https://github.com/mathorn1973",
@@ -80,6 +80,7 @@
     "uniquely_derived_from_J": false
   },
   "kernel": {
+    "claim_id": "J-STEP",
     "basis": [
       "1",
       "j",
@@ -119,7 +120,8 @@
     "step_rule": "(a,b,c,d) -> (a-c+d, b-c, a, b-c+d)",
     "cost_per_step": "4 additions, 0 multiplications",
     "label": "T",
-    "verifier": "https://twistj.com/verify/kernel_identities.py"
+    "verifier": "https://twistj.com/verify/kernel_identities.py",
+    "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L105"
   },
   "polar": {
     "modulus": "1/phi",
@@ -139,7 +141,9 @@
     "measure_split_label": "T",
     "cell_reading": "time is the clock tick; space is the three F_5 directions of ker Tr_4",
     "cell_reading_id": "KERNEL-CELL-DICTIONARY",
-    "cell_reading_label": "D"
+    "cell_reading_label": "D",
+    "measure_split_source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L190",
+    "cell_reading_source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L221"
   },
   "reading": {
     "statements": [
@@ -152,7 +156,12 @@
       "AXIOM-PROJECTION-DICTIONARY",
       "FORCE-AS-CURVATURE"
     ],
-    "label": "D"
+    "label": "D",
+    "dictionary_sources": {
+      "TIME-CUT-READING": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L304",
+      "AXIOM-PROJECTION-DICTIONARY": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L101",
+      "FORCE-AS-CURVATURE": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L215"
+    }
   },
   "decoder": {
     "kind": "typed partial interface",
@@ -210,81 +219,99 @@
     {
       "id": "HYPERCHARGE-LAW",
       "label": "T",
-      "claim": "Y_F = (B - L) + 2 T_3^R gives all seven standard model hypercharges exactly in Q"
+      "claim": "Y_F = (B - L) + 2 T_3^R gives all seven standard model hypercharges exactly in Q",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L166"
     },
     {
       "id": "WEINBERG-TREE",
       "label": "T",
-      "claim": "the tree value sin^2 theta_W = 3/13 = deg_f/(V + 1) exactly"
+      "claim": "the tree value sin^2 theta_W = 3/13 = deg_f/(V + 1) exactly",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L165"
     },
     {
       "id": "WEINBERG-FORM",
       "label": "D",
-      "claim": "the committed form sin^2 theta_W = 3/13 + 1/(32 pi^2 phi^4); the measured comparison stays fenced"
+      "claim": "the committed form sin^2 theta_W = 3/13 + 1/(32 pi^2 phi^4); the measured comparison stays fenced",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L167"
     },
     {
       "id": "MU-EXCHANGE-IDENTITY",
       "label": "T",
-      "claim": "delta mu_tau + 240 delta mu_mu = 0 exactly in Q"
+      "claim": "delta mu_tau + 240 delta mu_mu = 0 exactly in Q",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L161"
     },
     {
       "id": "ALPHA-FORM",
       "label": "D",
-      "claim": "the committed form alpha = 5 S/((8 pi)^2 sqrt(s)) with S = (1 + X/5)^-5 and X = 1/(32 pi^2 phi^4)"
+      "claim": "the committed form alpha = 5 S/((8 pi)^2 sqrt(s)) with S = (1 + X/5)^-5 and X = 1/(32 pi^2 phi^4)",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L174"
     },
     {
       "id": "ALPHA-VALUE-DIGITS",
       "label": "C",
-      "claim": "the value of the committed form enclosed by exact integer interval arithmetic; the sub ppb CODATA window is a fenced measured witness and moves no status"
+      "claim": "the value of the committed form enclosed by exact integer interval arithmetic; the sub ppb CODATA window is a fenced measured witness and moves no status",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L175"
     },
     {
       "id": "COSMOLOGY-REGISTER",
       "label": "D",
-      "claim": "the committed form w = -14/15 is a target and consistency witness, not a density-character selector; Omega_b = pi^2/200 remains scoped to the delimited homogeneous regime"
+      "claim": "the committed observable-list forms include w = -14/15 and Omega_b = pi^2/200 with measured comparisons fenced, not a density-character selector; the flat-wCDM constant-w empirical reading w_DE(a) = -14/15 is falsified in DE-W-CONSTANT [F], while typed homogeneous density-character selection remains open in DE-CONFORMAL-WEIGHT [O]",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L182"
+    },
+    {
+      "id": "DE-W-CONSTANT",
+      "label": "F",
+      "claim": "the flat-wCDM constant-w empirical reading w_DE(a) = -14/15 (equivalently rho_DE proportional to a^(-1/5)) is falsified at its preregistered 322/125 bar by DESI DR2 + CMB (|z| = 365/108); this fires only that empirical constant-w reading, not COSMOLOGY-REGISTER [D] or the open formal selection obligation DE-CONFORMAL-WEIGHT [O]",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L363"
     },
     {
       "id": "DE-TRACE-DENSITY-UNDERDETERMINATION",
       "label": "T",
-      "claim": "FRW continuity alone does not select a unique rational dark-energy density character"
+      "claim": "FRW continuity alone does not select a unique rational dark-energy density character",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L158"
     },
     {
       "id": "DE-CONFORMAL-WEIGHT",
       "label": "O",
-      "claim": "typed homogeneous selection of the dark-energy density character remains open"
+      "claim": "typed homogeneous selection of the dark-energy density character remains open",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L234"
     },
     {
       "id": "NS-TILT",
       "label": "H",
       "claim": "the scalar tilt read as n_s - 1 = -5 alpha",
-      "falsifier": "fails against CMB-S4"
+      "falsifier": "fails against CMB-S4",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L233"
     },
     {
       "id": "PHOTON-KAPPA-LEMMA",
       "label": "F",
-      "claim": "the frozen universal occupancy proposition is false on the declared L4 carrier; roughening remains undecided, and no Coulomb, continuum, propagator or physical-photon conclusion follows from this result"
+      "claim": "the frozen universal occupancy proposition is false on the declared L4 carrier; roughening remains undecided, and no Coulomb, continuum, propagator or physical-photon conclusion follows from this result",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L323"
     },
     {
       "id": "QUANT-SUBSTRATE",
       "label": "O",
-      "claim": "the Larmor gate and the Schwinger physical-realization gate on the archimedean wall stay open"
+      "claim": "the Larmor gate and the Schwinger physical-realization gate on the archimedean wall stay open",
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L225"
     },
     {
       "id": "H3-FINITE-REFERENCED-RECORD",
       "label": "C",
       "claim": "On six specified H3 histories the archive is stationary at both stages of ticks 4 through 13. At tick 14 the signed inputs have equal archive accounts 163 and distinct reader outputs 1/6 and -1/2. No permanent record, native trace circuit or physical interpretation is claimed.",
-      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/CANON.md?plain=1#L18741-L18785"
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L626"
     },
     {
       "id": "PHOTON-CONE-CONVERGENCE",
       "label": "D",
       "claim": "For the registered weighted scalar action and projection, the incidence and temporal characteristic sets agree on the entire selected periodic carrier, including both frequency branches and the common apex.",
-      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L401-L402"
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L401"
     },
     {
       "id": "PHOTON-MASSLESS-PHASE",
       "label": "O",
       "claim": "Establishing a mathematically massless phase from the registered five-vector and a frozen action and theorem chain remains open.",
-      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L401-L402"
+      "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L402"
     },
     {
       "id": "H3-ONE-SEED-MEETING",
@@ -311,7 +338,22 @@
       "source": "https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L659"
     }
   ],
-  "claims_note": "every id resolves in canon/REGISTRY.tsv on the repository head; no claim here is stronger than its row"
+  "claims_note": "every id resolves in canon/REGISTRY.tsv on the active Canon release; no claim here is stronger than its row",
+  "canon_release": {
+    "canon": "Public Canon v121",
+    "tag": "canon-v121",
+    "content_commit": "bb1eaa6932ec9164834e75cdb65c23945010d1c8",
+    "total_claims": 658,
+    "status_counts": {
+      "T": 497,
+      "D": 62,
+      "C": 55,
+      "H": 2,
+      "O": 23,
+      "F": 19
+    },
+    "live_total": 25
+  }
 }
   </script>
   <link rel="stylesheet" href="site-nav.css">
@@ -349,7 +391,7 @@
         <mtext>(0, −1, 1, −1)</mtext>
       </math>
     </p>
-    <p>Each step uses four additions or subtractions and can be undone exactly. <a href="papers/twist-numbers/guide/index.html?example=inverse#experiment-title">Try the inverse</a> · <a href="core/index.html">Kernel, matrix and inverse</a> · <a href="verify/kernel_identities.py">Exact Python verifier</a>.</p>
+    <p>Each step uses four additions or subtractions and can be undone exactly (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L105">Integer step</a> [T] · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L99">Unit norm</a> [T]). <a href="papers/twist-numbers/guide/index.html?example=inverse#experiment-title">Try the inverse</a> · <a href="core/index.html">Kernel, matrix and inverse</a> · <a href="verify/kernel_identities.py">Exact Python verifier</a>.</p>
     <p>A physical model needs more. Which sites can interact? What survives the next interaction? What could an observer read twice? TWIST-J gives these questions separate mathematical statements, so each answer can be checked at its own scope.</p>
     <h2 id="reading">Where to start</h2>
     <dl>
@@ -366,6 +408,24 @@
       <dt><a href="canon/index.html">The public Canon</a></dt>
       <dd>Trace a claim to its statement, status and evidence. The <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> records the questions that remain open.</dd>
     </dl>
+    <h2 id="ledger">What is proved, chosen, open and falsified</h2>
+    <p>In <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/STATUS.md">Public Canon v121</a>, the registry records 658 claims (including 55 finite computations [C], such as <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L626">H3-FINITE-REFERENCED-RECORD</a> [C]). Every summary preserves its registered label:</p>
+    <table>
+      <caption>Registry status totals and one linked example per category</caption>
+      <thead>
+        <tr>
+          <th scope="col">Category</th>
+          <th scope="col">Count</th>
+          <th scope="col">Example from the registry</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Proved [T]</th><td>497</td><td><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L105">J-STEP</a> [T]: multiplication by <i>J</i> acts on &#x2124;<sup>4</sup> by four additions and has an exact integer inverse.</td></tr>
+        <tr><th scope="row">Dictionary [D]</th><td>62</td><td><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L182">COSMOLOGY-REGISTER</a> [D]: commits observable-list forms including <i>w</i> = &#x2212;14/15 and &#x03A9;<sub>b</sub> = &#x03C0;<sup>2</sup>/200 with measured comparisons fenced, without selecting a dark-energy density exponent.</td></tr>
+        <tr><th scope="row">Open [O, H]</th><td>25 (23 [O], 2 [H])</td><td><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L234">DE-CONFORMAL-WEIGHT</a> [O]: asks whether an explicit registered source and typed homogeneous dictionary uniquely select &#x0394;<sub>DE</sub> without assuming <i>w</i> = &#x2212;14/15.</td></tr>
+        <tr><th scope="row">Falsified [F]</th><td>19</td><td><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L363">DE-W-CONSTANT</a> [F]: the flat-<i>w</i>CDM constant-<i>w</i> empirical reading <i>w</i><sub>DE</sub>(<i>a</i>) = &#x2212;14/15 failed against DESI DR2 + CMB (|<i>z</i>| = 365/108 &#x2265; 322/125).</td></tr>
+      </tbody>
+    </table>
     <h2 id="canon-v121">What Public Canon v121 establishes</h2>
     <p>Can a complete history of interactions reveal the shape of the grid? In the H3 model, each site holds four words. A tick first transfers words between neighbours, then tests for a collision at each site. The grid and its pairing rule are supplied.</p>
     <ul>
@@ -377,11 +437,11 @@
     <p><a href="canon/index.html#metric">Compare the two grids</a> · <a href="logos/index.html#event-and-measurement-one-site-two-inputs">Read the argument in Logos</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v121">Release and checksums</a></p>
     <p class="references">Earlier results · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v120">v120 currents and spectra</a> · <a id="canon-v119" href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">v119 observation and readout</a></p>
     <h2 id="architecture">From arithmetic to a physical reading</h2>
-    <p>The programme separately declares an autonomous state with an unbounded counter and a finite checkpoint in F<sub>5</sub><sup>6</sup>. One exact map <i>U</i> advances the state. The declared architecture has no fitted dimensionless parameter and uses electron mass as its single SI calibration anchor.</p>
-    <p>The decoder starts with forward <i>U</i>-orbits and reads matter, then geometry, then clock. It is a typed partial interface whose outputs never feed back into the update. Its registered readings are dictionary entries. Any proposed family of readings must classify its alternatives, explain their overlaps and fix how to choose between them independently of the result it is meant to explain.</p>
+    <p>The programme separately declares an autonomous state with an unbounded counter and a finite checkpoint in F<sub>5</sub><sup>6</sup>. One exact map <i>U</i> advances the state. The declared architecture has no fitted dimensionless parameter and uses electron mass as its single SI calibration anchor (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L224">SI scale obligation</a> [O]).</p>
+    <p>The decoder starts with forward <i>U</i>-orbits and reads matter, then geometry, then clock (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L203">Decoder split</a> [D]). It is a typed partial interface whose outputs never feed back into the update. Its registered readings are dictionary entries. Any proposed family of readings must classify its alternatives, explain their overlaps and fix how to choose between them independently of the result it is meant to explain.</p>
     <h2 id="open">How far does the argument go?</h2>
-    <p>In the specified weighted scalar model, two readings give exactly the same characteristic set across the periodic domain, including both frequency branches and their common apex [D]. It remains open whether a mathematically massless phase follows from the specified five-component vector [O]. <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L401-L402">The two registry entries</a>.</p>
-    <p>The frozen photon-window route failed at its universal occupancy lemma [F]. Roughening remains undecided. <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md">Full Canon in Markdown</a> · <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">Current Canon status</a>.</p>
+    <p>In the specified weighted scalar model, two readings give exactly the same characteristic set across the periodic domain, including both frequency branches and their common apex (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L401">Cone agreement</a> [D]). It remains open whether a mathematically massless phase follows from the specified five-component vector (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L402">Massless-phase obligation</a> [O]).</p>
+    <p>The frozen photon-window route failed at its universal occupancy lemma (<a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L323">Occupancy counterexample</a> [F] · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L262">Falsified photon-window route</a> [F]). Roughening remains undecided. <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md">Full Canon in Markdown</a> · <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">Current Canon status</a>.</p>
   </main>
   <footer>
     <nav aria-label="Elsewhere in TWIST-J">

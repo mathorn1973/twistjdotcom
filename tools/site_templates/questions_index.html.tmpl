@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Seven TWIST-J research questions, with exact results, open problems and references to the Public Canon.">
+  <link rel="canonical" href="https://twistj.com/questions/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../reading.css">
+  <link rel="stylesheet" href="../site-nav.css">
+  <script src="../reading.js"></script>
+  <title>Research questions · TWIST-J</title>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <nav class="site-nav" id="top" aria-label="Site">
+    <a href="../index.html">TWIST-J</a>
+    <a href="index.html" aria-current="page">Questions</a>
+    <a href="../papers/index.html">Papers</a>
+    <a href="../canon/index.html">Canon</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <h1>Research questions</h1>
+    <p>For each question, read the result, the step still open and the passage that supports it. The evidence links refer to <a href="https://github.com/mathorn1973/twist-j/blob/{{CANON_TAG}}/STATUS.md">{{CANON_TITLE}}</a>. The <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">current Frontier</a> lists every open obligation and what would settle it.</p>
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#kernel">What follows from multiplying by J?</a></li>
+        <li><a href="#contact">When can two integer sites interact reversibly?</a></li>
+        <li><a href="#record">How long does an exact record last?</a></li>
+        <li><a href="#measurement">What would make an algebraic readout a measurement?</a></li>
+        <li><a href="#photon">What has been established about light?</a></li>
+        <li><a href="#dark-energy">Does continuity fix the density of dark energy?</a></li>
+        <li><a href="#numbers">Can prime directions explain Möbius cancellation?</a></li>
+      </ul>
+    </nav>
+
+    <section aria-labelledby="kernel">
+      <h2 id="kernel">What follows from multiplying by J?</h2>
+      <p><strong>Theorem [T].</strong> For <i>j</i> = exp(2π<i>i</i>/5) and <i>J</i> = 1 + <i>j</i>², multiplication by <i>J</i> acts on four integer coefficients. In the principal complex embedding it turns by 72° and scales distances by the reciprocal of the golden ratio. The Canon separately assigns the two projections physical readings as electromagnetic phase and gravitational scale <strong>[D]</strong>. <a href="{{REG_SPAN:J-PROJECTIONS..J-STEP}}">Algebraic identities and projection dictionary</a>.</p>
+      <p><strong>Open [O].</strong> Choosing a clock requires another step. Do the allowed reading rules force the proposed two-state clock to alternate in one particular way, and is its readout minimal? The Canon calls the proposed alternator β₁. Deriving it would require showing why the other permitted choices are excluded. <a href="{{REG_URL:MINIMAL-READ-DERIVATION}}">Clock selection and its acceptance conditions</a>.</p>
+      <p><a href="../pentaplex/index.html?scheme=polar#wrap">Try the polar view in Pentaplex</a>. Zoom into the patch, then press <kbd>C</kbd> or use the ◐ palette control. The tiles stay put while their colours change. The first palette uses angle and radius from the other projection of the tile data, built by sending <i>j</i> to <i>j</i>². This is a floating-point illustration of a second view of the same data. The exact 72° turn and scale of <i>J</i> come from the algebra above.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">When can two integer sites interact reversibly?</h2>
+      <p><strong>Theorem [T].</strong> In the specified model, two sites carry values in ℤ[<i>j</i>], where <i>j</i> is a primitive fifth root of unity. A contact preserves their sum and multiplies their difference by <i>j</i>². The two new values belong to ℤ[<i>j</i>] exactly when the original difference is divisible by 2 in that ring. With all other pairs left fixed, the map is reversible and five applications restore the pair. <a href="https://github.com/mathorn1973/twist-j/blob/{{CANON_TAG}}/canon/CANON.md?plain=1#L14611-L14718">Contact rule and proof</a>.</p>
+      <p><strong>Open [O].</strong> The theorem treats a single pair. A separate problem asks whether one reversible update can produce a specified quadratic readout in a finite-field model with a two-state register. It must work on every reachable state, even after the memory is occupied. Its allowed gates and controls must be fixed independently of the desired output. <a href="{{REG_URL:QUADRATIC-MEMORY-NATIVE-CONTACT}}">Native contact with memory</a>.</p>
+      <p><a href="../demolab/index.html#contact-cycle">Try the five-step contact</a>. Apply the rule five times to (2, 0) and watch the original values return while the sum stays fixed. Then try the refused pair (1, 0). <a href="../reading/contact/index.html#contact">Work out the first step by hand</a>.</p>
+    </section>
+
+    <section aria-labelledby="record">
+      <h2 id="record">How long does an exact record last?</h2>
+      <p><strong>Finite computation [C].</strong> In six prepared histories of the H3 lattice rule, a fixed trace reader returns 0, +1 or −1 for the three preparations at both stages of cuts 4 through 13. At cut 14, both signed cases have archive account 163, while the reader returns 1/6 and −1/2. The exact signed labels have expired and the reference remains fixed. <a href="https://github.com/mathorn1973/twist-j/blob/{{CANON_TAG}}/canon/CANON.md?plain=1#L18741-L18785">Preparations, readout and its stopping point</a>.</p>
+      <p><strong>Two more runs [C].</strong> With two input words at one H3 site, the first opposite pair clears at tick 12 in both 3,131-tick runs. A different pair with a nonzero sum stays fixed from ticks 917 through 925 and clears at 926. The first transverse transfer occurs at tick 3,113. <a href="{{REG_SPAN:H3-ONE-SEED-MEETING..H3-ONE-SEED-TRANSVERSE}}">Inputs, times and limits</a>.</p>
+      <p><strong>Open [O].</strong> The physical apparatus question includes how an apparatus prepares and renews its ready state and what counts as the complete post-state record. The finite hold establishes retention for the specified inputs and time interval. <a href="{{REG_URL:QDD-INSTRUMENT-CLASS-COMPLETENESS}}">Complete apparatus class and record equality</a>.</p>
+      <h3 id="metric">Could a complete record reveal the grid?</h3>
+      <p><strong>Theorem [T].</strong> Start a 12 × 24 torus and a 16 × 18 torus with (16, 0, 8, 0) at the origin, zeros elsewhere and the same pairing bit. One fixed correspondence matches every word and bit, the endpoints of every nonzero transfer and the branch of every active collision forever. The graph diameters differ. The observer has no list of unused edges, dimensions or distances. <a href="../canon/index.html#metric">Compare the grids</a> · <a href="{{REG_URL:H3-ONE-SEED-METRIC-AMBIGUITY}}">Statement and falsifier</a>.</p>
+    </section>
+
+    <section aria-labelledby="measurement">
+      <h2 id="measurement">What would make an algebraic readout a measurement?</h2>
+      <p><strong>Theorem [T] and dictionary [D].</strong> The direct and factored quadratic records agree field by field on all 15,625 checkpoints of the specified finite decoder carrier. Exactly 25 checkpoints carry the zero-support tag. A separate selected instrument adopts an ordered Born law for its declared source and controls. <a href="{{REG_URL:QDD-ALGEBRAIC-FACTORIZATION}}">Record factorization</a> · <a href="{{REG_URL:QDD-SELECTED-BORN}}">Selected Born law</a>.</p>
+      <p><strong>Observation limit [T].</strong> Suppose a reader keeps r<sub>0</sub>, CLK and r<sub>2</sub> + CORR at every address, plus each word’s norm, cost and residue modulo two, the bit and the global accounts. Two general 2 × 2 H3 preparations agree on all of this, yet one tick later the addressed r<sub>0</sub> and CLK differ. Both sums stay zero. <a href="{{REG_URL:H3-BALANCED-PAIR-PROJECTION}}">The two preparations</a>.</p>
+      <p><strong>Open [O].</strong> A complete physical apparatus must justify what counts as a realized event and a complete post-state record independently of the target outcome, classify the admissible apparatuses, and supply the specified sampling law. The selected Born dictionary fixes a law for its chosen model. <a href="{{REG_URL:QDD-INSTRUMENT-APPARATUS}}">Physical apparatus obligation</a> · <a href="{{REG_SPAN:QDD-TERMINAL-EVENT-SEMANTICS..QDD-INSTRUMENT-CLASS-COMPLETENESS}}">Event and class conditions</a>.</p>
+      <p><a href="../oq/index.html#measurement">Compare two readouts in Ordinary Quantum</a>. Set Relative phase to None or Sign flip, then try Measure directly and Apply H and measure. The direct readout assigns probability 1/2 to outcome 0 for either sign. After the Hadamard change of basis, that probability is 1 for the plus sign and 0 for the minus sign. This is an ordinary quantum circuit example of what a readout can distinguish. The quadratic records and the selected apparatus in the Canon are separate constructions. <a href="../logos/index.html#event-and-measurement">Read the working discussion of event and measurement in Logos</a>.</p>
+    </section>
+
+    <section aria-labelledby="photon">
+      <h2 id="photon">What has been established about light?</h2>
+      <p><strong>Dictionary [D].</strong> In the selected weighted scalar incidence model, the incidence and evolution readings have the same zero set throughout the registered periodic carrier, including both frequency branches and their common apex. <a href="{{REG_URL:PHOTON-CONE-CONVERGENCE}}">Global cone agreement and its scope</a>.</p>
+      <p><strong>Finite computation [C].</strong> At fixed spatial size 4 × 1 × 1, the two normalized magnetic spectra have three positive transfer ratios at π/2 and two at π. Both also have weight at zero, which contributes only at equal time. <a href="{{REG_URL:PHOTON-FOUR-SITE-VACUUM-SPECTRA}}">Spectral bounds and checks</a>.</p>
+      <p><strong>Open [O].</strong> Can the specified five-component window produce a mathematically massless phase? This needs a complete action, normalization and a checked theorem connecting that action to the claimed limit. <a href="{{REG_URL:PHOTON-MASSLESS-PHASE}}">Massless-phase obligation</a>.</p>
+      <h3 id="photon-window">An earlier route that failed</h3>
+      <p><strong>Falsified [F].</strong> An admitted worldline violates the universal filling bound required by the earlier photon-window proof. That counterexample defeats the compound route at its first necessary condition. The later roughening step was never reached. <a href="{{REG_URL:PHOTON-KAPPA-LEMMA}}">Filling-bound counterexample</a> · <a href="{{REG_URL:PHOTON-WINDOW-PROOF}}">Falsified route</a>.</p>
+    </section>
+
+    <section aria-labelledby="dark-energy">
+      <h2 id="dark-energy">Does continuity fix the density of dark energy?</h2>
+      <p><strong>Theorem [T].</strong> Within the homogeneous, constant-coefficient model over the rationals, the continuity relation <i>q</i> = 3(1 + <i>w</i>) permits both (<i>q</i>, <i>w</i>) = (0, −1) and (1/5, −14/15). Continuity alone leaves the density exponent <i>q</i> undetermined. <a href="{{REG_URL:DE-TRACE-DENSITY-UNDERDETERMINATION}}">Underdetermination theorem</a>.</p>
+      <p><strong>Falsified [F].</strong> As an empirical constant-<i>w</i> statement in flat <i>w</i>CDM, the reading <i>w</i><sub>DE</sub>(<i>a</i>) = −14/15 (equivalently ρ<sub>DE</sub> ∝ <i>a</i><sup>−1/5</sup>) failed its preregistered 322/125 threshold against the DESI DR2 + CMB headline fit (|<i>z</i>| = 365/108). That result falsifies the constant-<i>w</i> empirical reading while leaving the committed form on the observable list as a fenced dictionary entry <strong>[D]</strong>. <a href="{{REG_URL:DE-W-CONSTANT}}">Falsified constant-w reading</a> · <a href="{{REG_URL:COSMOLOGY-REGISTER}}">Cosmology register scope</a>.</p>
+      <p><strong>Open [O].</strong> Distinct from that falsified constant-<i>w</i> fit, it remains open whether an explicitly registered source and a complete typed homogeneous dictionary uniquely select a dark-energy density exponent Δ<sub>DE</sub> in dρ<sub>DE</sub>/dχ = −Δ<sub>DE</sub>ρ<sub>DE</sub>. Any closure must derive Δ<sub>DE</sub> from registered structure and is rejected as circular if it assumes <i>w</i> = −14/15 or uses the cosmology register to choose the dictionary. <a href="{{REG_URL:DE-CONFORMAL-WEIGHT}}">Density selection obligation</a>.</p>
+    </section>
+    <section aria-labelledby="numbers">
+      <h2 id="numbers">Can prime directions explain Möbius cancellation?</h2>
+      <p><strong>Theorem [T].</strong> The integral rapidity lift retains two conjugate directions at each split prime. Setting each X<sub>p</sub> to 1 recovers the ordinary Möbius function exactly. At the split prime 11, the three terms in 2 − X<sub>11</sub> − X<sub>11</sub><sup>−1</sup> cancel at augmentation, giving μ(121) = 0. <a href="{{REG_URL:J-IDEAL-RAPIDITY-CHARACTER-LIFT}}">Integral rapidity lift</a>.</p>
+      <p><strong>Open [O].</strong> Can the full lift give a direct bound of order N<sup>1/2+ε</sup> for the summatory Möbius function for every ε &gt; 0, with uniform control as N grows? This asks for a specific TWIST-J derivation of an RH-strength estimate. <a href="{{REG_URL:TRIVIAL-RAPIDITY-EVALUATION-BRIDGE}}">Evaluation bridge and its acceptance conditions</a>. <a href="../reading/rh/index.html#augmentace">Follow the augmentation X<sub>p</sub> → 1</a>.</p>
+    </section>
+  </main>
+  <footer><a href="#top">Back to top</a> · <a href="../canon/index.html">Read the Canon</a></footer>
+</body>
+</html>

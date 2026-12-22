@@ -16,7 +16,7 @@
   "current": {
     "kind": "english-editorial-reading",
     "initial_translation_revision": "124",
-    "date": "2026-12-18",
+    "date": "2026-12-22",
     "canon": {
       "tag": "canon-v121",
       "activation_commit": "fa807cea2a5ebf4053099dbc54c0878595465a00",
@@ -26,9 +26,9 @@
       "canon_bytes": 1690035
     },
     "markdown": "logos.md",
-    "markdown_sha256": "4f00baeede0139362bc89fe35316189ba16742413eb25039b8cd948ee9e92fcc",
+    "markdown_sha256": "eca445bd1ad7ec9a882f850b3f024301cccca7eb49dfd14683642ee0754fec1a",
     "html": "index.html",
-    "html_sha256": "afef91b9e63c6b155c442b7b1a1790b04851ab7a94909204778986edeb151719",
+    "html_sha256": "b429cd92dd812739f985585712f57d6cdce994966b1277ab2af3a2ac79eb19ba",
     "figures": {
       "fig-constructing-J.svg": "0e21b5bac24f6c7f77434f53725bffd460c309da8333ca6ae93f939a55407261",
       "fig-two-projections.svg": "6bcb78cf25429d84d752448428e20d474ddba90b763ba18ad90c3208dbda3dde",
