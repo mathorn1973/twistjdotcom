@@ -23,7 +23,7 @@ Use the Canon registry for the status of each claim and the activation record fo
 
 ## Public Canon v121 additions
 
-These four results concern the supplied H3 model at L1. The [release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v121) records 658 claims, including 25 live hypotheses and open obligations.
+These four results concern the supplied H3 model at L1. The [release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v121) records 658 claims (497 T, 62 D, 55 C, 2 H, 23 O, 19 F), including 25 live hypotheses and open obligations.
 
 - [The first collision](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656) [C]. For one occupied H3 site (16u,0,8v,0) with signed odd u,v on an even torus of height at least six, a collision occurs exactly when |u|=|v|. Both words reach the matched neighbour in tick 1. For equal magnitudes the first active B is B2 there in tick 11.
 - [A temporary record and a turn](https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L657) [C]. On the 4 by 12 and 12 by 12 preparations with initial bit zero and u=v=9 and u=v=1 respectively, the first balance clears at 12. A different pair with nonzero sum holds at cuts 917 through 925 and clears at 926. The first transverse transfer occurs at 3113. The comparison ends at tick 3131.

@@ -1,0 +1,57 @@
+name: Verify site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout twistjdotcom
+        uses: actions/checkout@v4
+        with:
+          path: site
+          persist-credentials: false
+
+      - name: Checkout twist-j authority
+        uses: actions/checkout@v4
+        with:
+          repository: mathorn1973/twist-j
+          ref: main
+          fetch-depth: 0
+          path: twist-j
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run verify/*.py
+        run: |
+          cd site
+          shopt -s nullglob
+          scripts=(verify/*.py)
+          test "${#scripts[@]}" -gt 0
+          for script in "${scripts[@]}"; do
+            echo "Running $script"
+            TWISTJ_CANON_REPO="$GITHUB_WORKSPACE/twist-j" python3 -B "$script"
+          done
+
+      - name: Check Canon-generated pages against STATUS.md and REGISTRY.tsv
+        run: |
+          cd site
+          python3 -B tools/build_site_canon.py --canon-repo "$GITHUB_WORKSPACE/twist-j" --check
+
+      - name: Check Logos edition pin, labels and provenance
+        run: |
+          cd site
+          python3 -B tools/logos/canon_update.py --canon-repo "$GITHUB_WORKSPACE/twist-j"
+          python3 -B tools/logos/check_frontier.py "$GITHUB_WORKSPACE/twist-j" --check-site

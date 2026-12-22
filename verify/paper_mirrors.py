@@ -28,6 +28,7 @@ def main():
     if not papers:
         raise ValueError("The paper manifest is empty")
     files_checked = 0
+    index_html = (SITE / "papers/index.html").read_text("utf-8")
     for paper in papers:
         landing = SITE / paper["url"].lstrip("/")
         for entry in paper["files"]:
@@ -52,6 +53,16 @@ def main():
                     or citation.get("citation_publication_date", "").replace("/", "-")
                     != paper["publication_date"]):
                 raise ValueError(f"{landing.name}: citation differs from the manifest")
+
+        orcid_url = paper["author"]["orcid"]
+        for label, needle in (
+            ("edition_doi", paper["edition_doi"]),
+            ("series_doi", paper["series_doi"]),
+            ("publication_date", f'datetime="{paper["publication_date"]}"'),
+            ("orcid", orcid_url),
+        ):
+            if needle not in index_html:
+                raise ValueError(f"papers/index.html is missing {label} ({needle}) for {landing.name}")
     print(f"Verified {files_checked} deposited files and {len(papers)} reading editions.")
 
 
