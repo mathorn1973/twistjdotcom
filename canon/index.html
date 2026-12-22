@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TWIST-J Public Canon</title>
-    <meta name="description" content="Explore Public Canon v121, its four H3 results and their evidence. Compare two periodic grids with different diameters and the same complete history of active interactions.">
+    <meta name="description" content="Public Canon v122 compares the proton mass formula with CODATA 2022 and explains why the constant dark-energy reading failed its test.">
     <meta name="author" content="A. M. Thorn">
     <meta property="og:title" content="TWIST-J Public Canon">
-    <meta property="og:description" content="Public Canon v121. A first H3 collision, a temporary record and two different grids with the same active history.">
+    <meta property="og:description" content="Public Canon v122. The proton mass ratio, the failed constant dark-energy reading and the questions that remain open.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://twistj.com/canon/">
     <link rel="canonical" href="https://twistj.com/canon/">
@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">
     <style>
+        #mass-ratio td { text-align: right; white-space: nowrap; }
         #metric { margin: 1.5rem 0; border-block: 1px solid var(--line); padding-block: .8rem; }
         #metric svg { display: block; width: min(100%, 34rem); height: auto; margin: .4rem auto; }
         #metric text { text-anchor: middle; fill: var(--ink); font: 13px Georgia, serif; }
@@ -39,8 +40,8 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "TWIST-J Public Canon",
-      "version": "121",
-      "dateModified": "2026-12-18",
+      "version": "122",
+      "dateModified": "2026-12-22",
       "author": {
         "@type": "Person",
         "name": "A. M. Thorn",
@@ -71,12 +72,31 @@
         includes the activation manifest and checksums for download.
     </div>
 
+    <h2 id="public-canon-v122">Public Canon v122</h2>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v122">22 December 2026 release</a> compares a mass formula with a measurement and records where a cosmological reading failed its test. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv">658 claim statuses</a> remain unchanged, including 23 open obligations and two live hypotheses.</p>
+
+    <h3 id="proton">How close is the proton mass formula?</h3>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L162">mass ladder [D]</a> assigns the proton the value 6π⁵(1 + α²/3) in units of the electron mass. Using the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L174-L175">registered expression for α and its numerical bounds</a> gives the comparison below.</p>
+    <table id="mass-ratio">
+        <caption>Proton-to-electron mass ratio, <i>m</i><sub>p</sub>/<i>m</i><sub>e</sub></caption>
+        <tbody>
+            <tr><th scope="row">Formula</th><td>≈ 1836.150700637</td></tr>
+            <tr><th scope="row"><a href="https://physics.nist.gov/cuu/pdf/all.pdf#page=3">CODATA 2022</a></th><td>1836.152673426</td></tr>
+            <tr><th scope="row">Standard uncertainty of the measurement</th><td>0.000000032</td></tr>
+            <tr><th scope="row">Formula minus measured value</th><td>≈ −0.001972789</td></tr>
+        </tbody>
+    </table>
+    <p>The formula falls about 1.074 parts per million below the measured value. Dividing the signed difference in the table by the measurement’s standard uncertainty gives about −61,650. The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CANON.md?plain=1#L24627-L24658">comparison in section 7</a> assigns no uncertainty to the formula and sets no decision threshold. A separate question asks whether <a href="../questions/index.html#proton">quantum chromodynamics can account for the formal residual [O]</a>.</p>
+
+    <h3 id="dark-energy">What failed the dark-energy test?</h3>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L182">cosmology register [D]</a> contains the form <i>w</i> = −14/15. Treating this value as constant throughout cosmic expansion made a testable claim. The specified flat <i>w</i>CDM fit to DESI DR2 and cosmic microwave background data gives |<i>z</i>| = 365/108, above the fixed threshold of 322/125. That <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L363">constant reading failed [F]</a>.</p>
+    <p>Sections 5, 7 and 13 now point to this earlier result. The test leaves models with varying <i>w</i> outside its scope. The <a href="../questions/index.html#dark-energy">source of the density exponent [O]</a> is still unknown. The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L233">scalar tilt [H]</a> retains its separate CMB-S4 test.</p>
+    <p class="references"><a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CHANGELOG.md?plain=1#L3-L15">v122 changes</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CANON.md?plain=1#L29907-L29948">Exact test in section 13</a> · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v122/reproduce">46 minimal reproductions</a> · <a href="../logos/index.html#comparisons-with-measurements">Both comparisons in Logos</a></p>
+
     <h2 id="public-canon-v121">Public Canon v121</h2>
     <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v121">18 December 2026 release</a>
-       adds two computations and two theorems about the H3 integer model at L1.
-       The registry holds 658 claims, including two live hypotheses and 23 open obligations.
-       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656-L659">Four new entries and their falsifiers</a>
-       · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v121/reproduce">46 minimal reproductions</a>.</p>
+       added two computations and two theorems about the H3 integer model at L1.
+       <a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656-L659">Four H3 entries and their falsifiers</a>.</p>
 
     <h3>How much of a grid can an observer recover?</h3>
     <p>Prepare one site with (16<i>u</i>, 0, 8<i>v</i>, 0) for signed odd integers of equal magnitude.

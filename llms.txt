@@ -21,7 +21,15 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Canon Releases](https://github.com/mathorn1973/twist-j/releases): Tagged editions for reproducible citations.
 - [Kernel Identity Verifier](https://twistj.com/verify/kernel_identities.py): Python standard-library checks for the exact algebraic identities.
 
-## Public Canon v121 additions
+## Public Canon v122
+
+The [22 December 2026 release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v122) preserves all 658 claim statuses, 28 gates and 46 minimal reproductions. The registry has 497 theorems [T], 62 dictionary entries [D], 55 computational results [C], 2 hypotheses [H], 23 open obligations [O] and 19 falsified claims [F]. The [25 live entries](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/FRONTIER.md) are unchanged.
+
+- [Proton-to-electron mass ratio](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CANON.md?plain=1#L24627-L24658). The [mass formula](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L162) [D] gives approximately 1836.150700637. The [CODATA 2022 value](https://physics.nist.gov/cuu/pdf/all.pdf#page=3) is 1836.152673426 with standard uncertainty 0.000000032. The difference is about −1.074 ppm, or about −61,650 standard uncertainties of the measurement alone. This comparison has no decision threshold. The [formal QCD residual](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L242) [O] is a separate open problem.
+- [Dark energy](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CANON.md?plain=1#L29907-L29948). The [cosmology register](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L182) [D] retains w = −14/15. Its [constant empirical reading](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L363) [F] failed the frozen flat-wCDM test on DESI DR2 + CMB data. The witness 365/108 exceeds the fixed threshold 322/125. The [density exponent](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L234) [O] remains open. The [scalar tilt](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L233) [H] retains its CMB-S4 test.
+- [Release changes](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CHANGELOG.md?plain=1#L3-L15) · [Verification of the 288 checks](https://github.com/mathorn1973/twist-j/blob/canon-v122/reproduce/status-separation/EXPECTED.txt) · [Reader](https://twistj.com/canon/#public-canon-v122) · [Logos discussion](https://twistj.com/logos/#comparisons-with-measurements).
+
+## Earlier H3 results in Public Canon v121
 
 These four results concern the supplied H3 model at L1. The [release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v121) records 658 claims, including 25 live hypotheses and open obligations.
 
@@ -35,13 +43,13 @@ These four results concern the supplied H3 model at L1. The [release](https://gi
 - [Program Overview](https://twistj.com/): The algebraic axiom, discrete state space, exact update U and one-way observation decoder.
 - [The Kernel](https://twistj.com/core/): Exact identities, the 4 × 4 multiplication matrix M_J and the forward and inverse integer steps.
 - [Public Canon](https://twistj.com/canon/): Web reader for the active ledger and its sources.
-- [Research Questions](https://twistj.com/questions/): Results paired with open obligations and edition-specific citations.
+- [Research Questions](https://twistj.com/questions/) pairs results with open obligations, including the [proton residual](https://twistj.com/questions/#proton) and [dark energy](https://twistj.com/questions/#dark-energy).
 - [Contact and Records](https://twistj.com/reading/contact/): A worked two-site theorem and a finite H3 archive computation.
 - [RH at Augmentation](https://twistj.com/reading/rh/#augmentace): The scalar Möbius coefficients and the signed estimate still required for a derivation.
 - [Papers](https://twistj.com/papers/): Deposited work with edition DOIs, full articles, source files and reader guides.
 - [Twist Numbers](https://twistj.com/papers/twist-numbers/): Exact arithmetic in ℤ[j] and the integer J step.
 - [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical editorial reading with evidence citations. The [Logos source record](https://twistj.com/logos/SOURCE.json) identifies its Canon edition.
-- [Logos](https://twistj.com/logos/): Non-canonical English reading of Public Canon v121. [Two inputs at one site](https://twistj.com/logos/#event-and-measurement-one-site-two-inputs) and [the two periodic grids](https://twistj.com/canon/#metric).
+- [Logos](https://twistj.com/logos/): Non-canonical English reading of Public Canon v122. [Two inputs at one site](https://twistj.com/logos/#event-and-measurement-one-site-two-inputs) and [the two periodic grids](https://twistj.com/canon/#metric).
 
 ## Optional
 
