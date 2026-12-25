@@ -21,7 +21,16 @@ Use the Canon registry for the status of each claim and the activation record fo
 - [Canon Releases](https://github.com/mathorn1973/twist-j/releases): Tagged editions for reproducible citations.
 - [Kernel Identity Verifier](https://twistj.com/verify/kernel_identities.py): Python standard-library checks for the exact algebraic identities.
 
-## Public Canon v122
+## Public Canon v123
+
+The [25 December 2026 release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v123) adds three L1 theorems. The registry has 661 claims, including 500 theorems [T], 62 dictionary entries [D], 55 computational results [C], 2 hypotheses [H], 23 open obligations [O] and 19 falsified claims [F]. The [25 live entries](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/FRONTIER.md) and 28 gates are unchanged.
+
+- [H3-C-CONTACT-CURRENT-IMAGE](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L661) [T]. A single oriented H3 contact C gives every scalar head gain in 5ℤ and no others. For any integer k, the ordered pair (k+1, k−1) gives 5k before B. The minimum total stock for nonzero gain is 8.
+- [H3-JOINT-COLLISION-STOCK](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L662) [T]. An active B1 or B2 requires at least 10 units. Both a nonzero scalar C gain and an active B on the same orbit require at least 14, attained at one site in one tick. All three minima count every rail at every site, with no prescribed linear sums, on finite tori with both sides even and at least two, for either initial matching bit. [Proof and examples](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L19129-L19206).
+- [COIN-INTEGRAL-READ-CONDITIONAL](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L660) [T]. Among β₁ and β₃ only β₁ admits a common full-rank, finitely generated lattice over ℤ[z,z⁻¹] stable under the shift and the one-rung beat. The lattice premise remains a hypothesis. [COIN-MINIMAL-READ and MINIMAL-READ-DERIVATION](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L321-L322) remain [D] and [O] respectively. [Proof and controls](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L27482-L27528).
+- [Release changes](https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CHANGELOG.md?plain=1#L3-L20) · [293 status separation checks](https://github.com/mathorn1973/twist-j/blob/canon-v123/reproduce/status-separation/EXPECTED.txt) · [55 minimal reproductions](https://github.com/mathorn1973/twist-j/tree/canon-v123/reproduce) · [Reader](https://twistj.com/canon/#public-canon-v123) · [Checksums](https://github.com/mathorn1973/twist-j/releases/download/canon-v123/SHA256SUMS).
+
+## Measurement comparisons in Public Canon v122
 
 The [22 December 2026 release](https://github.com/mathorn1973/twist-j/releases/tag/canon-v122) preserves all 658 claim statuses, 28 gates and 46 minimal reproductions. The registry has 497 theorems [T], 62 dictionary entries [D], 55 computational results [C], 2 hypotheses [H], 23 open obligations [O] and 19 falsified claims [F]. The [25 live entries](https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/FRONTIER.md) are unchanged.
 
@@ -49,7 +58,7 @@ These four results concern the supplied H3 model at L1. The [release](https://gi
 - [Papers](https://twistj.com/papers/): Deposited work with edition DOIs, full articles, source files and reader guides.
 - [Twist Numbers](https://twistj.com/papers/twist-numbers/): Exact arithmetic in ℤ[j] and the integer J step.
 - [Logos (Markdown)](https://twistj.com/logos/logos.md): Non-canonical editorial reading with evidence citations. The [Logos source record](https://twistj.com/logos/SOURCE.json) identifies its Canon edition.
-- [Logos](https://twistj.com/logos/): Non-canonical English reading of Public Canon v122. [Two inputs at one site](https://twistj.com/logos/#event-and-measurement-one-site-two-inputs) and [the two periodic grids](https://twistj.com/canon/#metric).
+- [Logos](https://twistj.com/logos/): Non-canonical English reading of Public Canon v123. [Why fourteen?](https://twistj.com/logos/#event-and-measurement-why-fourteen) · [One rung or three?](https://twistj.com/logos/#time-one-rung-or-three) · [Two inputs at one site](https://twistj.com/logos/#event-and-measurement-one-site-two-inputs) · [The two periodic grids](https://twistj.com/canon/#metric).
 
 ## Optional
 

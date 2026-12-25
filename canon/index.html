@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TWIST-J Public Canon</title>
-    <meta name="description" content="Public Canon v122 compares the proton mass formula with CODATA 2022 and explains why the constant dark-energy reading failed its test.">
+    <meta name="description" content="Public Canon v123 gives the minimum stock for H3 transport and collision and tests two clock rules on a common integral lattice.">
     <meta name="author" content="A. M. Thorn">
     <meta property="og:title" content="TWIST-J Public Canon">
-    <meta property="og:description" content="Public Canon v122. The proton mass ratio, the failed constant dark-energy reading and the questions that remain open.">
+    <meta property="og:description" content="Public Canon v123. Why H3 needs 14 units for transport and collision on one orbit, and what the lattice test tells us about the clock.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://twistj.com/canon/">
     <link rel="canonical" href="https://twistj.com/canon/">
@@ -18,6 +18,9 @@
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">
     <style>
+        #h3-minima td, #h3-minima thead th:last-child { text-align: right; white-space: nowrap; }
+        #h3-example { margin-block: 1rem; border-inline-start: 1px solid var(--line); padding-inline-start: 1rem; }
+        #h3-example summary { color: var(--link); cursor: pointer; }
         #mass-ratio td { text-align: right; white-space: nowrap; }
         #metric { margin: 1.5rem 0; border-block: 1px solid var(--line); padding-block: .8rem; }
         #metric svg { display: block; width: min(100%, 34rem); height: auto; margin: .4rem auto; }
@@ -40,8 +43,8 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "TWIST-J Public Canon",
-      "version": "122",
-      "dateModified": "2026-12-22",
+      "version": "123",
+      "dateModified": "2026-12-25",
       "author": {
         "@type": "Person",
         "name": "A. M. Thorn",
@@ -71,6 +74,34 @@
         The <a href="https://github.com/mathorn1973/twist-j/releases/latest">latest release</a>
         includes the activation manifest and checksums for download.
     </div>
+
+    <h2 id="public-canon-v123">Public Canon v123</h2>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v123">25 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L660-L662">three theorems [T]</a> about the integer dynamics at L1. The registry now holds 661 claims, including 500 theorems. All 23 open obligations and two live hypotheses remain in the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/FRONTIER.md">Frontier</a>.</p>
+
+    <h3 id="h3-stock">Can a smaller stock suffice if we wait?</h3>
+    <p>Each site on the H3 grid holds four words. Add their integer costs across the whole grid to obtain the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L18580-L18610">conserved stock <i>Q</i></a>. In each tick, paired neighbours first make contact (C). Each site then tests its four words for a collision (B). Measure a transfer by the change in the receiving word’s cost across C, before B acts.</p>
+    <p>Take the ordered pair (2, 0). The receiving end gains 5. The pair (0, −2) gives −5. In general, (<i>k</i>&nbsp;+&nbsp;1, <i>k</i>&nbsp;−&nbsp;1) gives 5<i>k</i> for every integer <i>k</i>. The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L19129-L19153">proof&nbsp;[T]</a> rules out every other gain.</p>
+    <table id="h3-minima">
+        <caption>Least total stock <i>Q</i> across all four channels at every site</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col">Minimum <i>Q</i></th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Nonzero scalar transfer in C</th><td>8</td></tr>
+            <tr><th scope="row">Active collision B1 or B2</th><td>10</td></tr>
+            <tr><th scope="row">Both on one orbit, even at different times</th><td>14</td></tr>
+        </tbody>
+    </table>
+    <p>Below 14, an active collision forces each word to cost at most 3. That bound holds both forwards and backwards in time. Two words then cost at most 6, short of the 8 needed for a nonzero transfer. At 14, <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L19155-L19206">one tick suffices [T]</a>. The same site gains 5 and undergoes B1.</p>
+    <details id="h3-example">
+        <summary>Check the example at <i>Q</i> = 14</summary>
+        <p>Choose a vertical pair of neighbours matched for this tick. Put (1 − <i>j</i>³, 1 + <i>j</i>³) on their r₀ channel, in that order. At the second site put <i>J</i> on CLK and −<i>J</i> on CORR. Set every other word to zero.</p>
+        <p>The pair costs 5 + 3. The two extra words cost 3 each, giving 5 + 3 + 3 + 3 = 14. Contact changes the pair to (0, 2), so the second word’s cost rises from 3 to 8. The extra words stay put. The four words at that site are now (2, 0, <i>J</i>, −<i>J</i>), which triggers B1. <a href="../lab/?claim=H3-JOINT-COLLISION-STOCK">Inspect the claim and its falsifier in the Lab</a>.</p>
+    </details>
+    <p>These minima hold on any finite periodic grid with both sides even and at least two, for either initial pairing bit and with no prescribed linear sums. A word can change at zero scalar gain. The bounds leave <a href="../questions/index.html#record">the lifetime of a record</a> undecided.</p>
+
+    <h3 id="integral-lattice">Which clock rule preserves an integral lattice?</h3>
+    <p>Ask whether the shift and a beat of one rung can both preserve the same full-rank, finitely generated lattice over ℤ[<i>z</i>, <i>z</i>⁻¹]. Of the two registered alternator rules, β₁ and β₃, <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L27482-L27528">only β₁ passes [T]</a>. Change the beat to three rungs, or allow division by two in the coefficients, and both pass.</p>
+    <p>The <a href="../lab/?claim=COIN-INTEGRAL-READ-CONDITIONAL">one-rung lattice requirement</a> is an extra assumption. The dictionary adopts <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L321">β₁ by minimum read [D]</a>. Whether the decoder <a href="../questions/index.html#kernel">forces this choice [O]</a> remains open.</p>
+    <p class="references"><a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CHANGELOG.md?plain=1#L3-L20">v123 changes</a> · <a href="https://github.com/mathorn1973/twist-j/tree/canon-v123/reproduce">55 minimal reproductions</a> · <a href="../logos/index.html#event-and-measurement-why-fourteen">The H3 example in Logos</a> · <a href="../logos/index.html#time-one-rung-or-three">The lattice test in Logos</a></p>
 
     <h2 id="public-canon-v122">Public Canon v122</h2>
     <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v122">22 December 2026 release</a> compares a mass formula with a measurement and records where a cosmological reading failed its test. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv">658 claim statuses</a> remain unchanged, including 23 open obligations and two live hypotheses.</p>
