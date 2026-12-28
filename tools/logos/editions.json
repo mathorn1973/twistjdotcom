@@ -1,13 +1,13 @@
 {
   "current": {
-    "date": "2026-12-25",
+    "date": "2026-12-29",
     "canon": {
-      "tag": "canon-v123",
-      "activation_commit": "545f01dee570ff2747713859353031a0b5f6ddc7",
-      "tag_object": "0fdf5223e31c6644152ca9a645d63dca3dbcf8b1",
-      "content_commit": "9c3134a160746045b5f27aa0af87d39d88fed770",
-      "canon_sha256": "22598d25ec4256fcc7d7661223e7c7ed3085e00ff1d2257992b59318dd763a79",
-      "canon_bytes": 1697345
+      "tag": "canon-v124",
+      "activation_commit": "903e0cb442eb27ae71e6ae2595d8b1aec93ced36",
+      "tag_object": "825d6b041399a6137d1996a92ce7bcff5b9b2618",
+      "content_commit": "791a77d5a6b9f595cf25f15c92d0e42297d7c903",
+      "canon_sha256": "042cfb6df79347212e97ff968187adfaf77da1e67b59eb7ae2682294d8bfb480",
+      "canon_bytes": 1706227
     },
     "required_sections": [
       "event-and-measurement",

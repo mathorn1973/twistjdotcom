@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TWIST-J Public Canon</title>
-    <meta name="description" content="Public Canon v123 gives the minimum stock for H3 transport and collision and tests two clock rules on a common integral lattice.">
+    <meta name="description" content="Public Canon v124 gives sharp H3 bounds of 64, 80 and 176. Compare two fields with the same totals and zero or twenty transfers in ten ticks.">
     <meta name="author" content="A. M. Thorn">
     <meta property="og:title" content="TWIST-J Public Canon">
-    <meta property="og:description" content="Public Canon v123. Why H3 needs 14 units for transport and collision on one orbit, and what the lattice test tells us about the clock.">
+    <meta property="og:description" content="Public Canon v124. Same totals, different events. Change the H3 input and follow the first tick, then see why the joint minimum is 176.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://twistj.com/canon/">
     <link rel="canonical" href="https://twistj.com/canon/">
@@ -18,6 +18,30 @@
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">
     <style>
+        #h3-pair { margin: 1.25rem 0; padding-block: .65rem 1rem; border-block: 1px solid var(--line); }
+        #h3-pair label { display: inline-block; padding: .5rem .15rem; color: var(--link); cursor: pointer; }
+        #h3-swap { width: 1.05rem; height: 1.05rem; vertical-align: middle; accent-color: var(--link); cursor: pointer; }
+        #h3-swap:checked ~ * .original, #h3-swap:not(:checked) ~ * .substituted { display: none; }
+        #h3-costs { margin-block: .5rem .8rem; }
+        #h3-costs caption { color: var(--muted); font-size: .97rem; }
+        #h3-costs td, #h3-costs thead th:not(:first-child), #h3-bounds td, #h3-bounds thead th:not(:first-child) { text-align: right; white-space: nowrap; }
+        #h3-costs th:nth-child(2), #h3-costs th:nth-child(3) { width: 30%; }
+        #h3-costs td, #h3-costs th { vertical-align: middle; }
+        #h3-costs .cost { display: grid; grid-template-columns: 1fr 1.5em; align-items: center; }
+        #h3-costs .cost::before { content: ""; height: .42em; background: linear-gradient(to right, var(--link) var(--amount), var(--line) var(--amount)); }
+        #h3-costs tfoot th, #h3-costs tfoot td { border-bottom: 0; }
+        #h3-outcome { margin-bottom: .35rem; }
+        #h3-reduction { margin-block: 1rem; border-inline-start: 1px solid var(--line); padding-inline-start: 1rem; }
+        #h3-reduction summary { color: var(--link); cursor: pointer; }
+        @media (max-width: 25rem) {
+            #h3-costs { font-size: .94rem; }
+            #h3-costs .cost { grid-template-columns: 1fr 1em; }
+        }
+        @media print {
+            #h3-pair { break-inside: avoid; }
+            #h3-swap, #h3-pair label { display: none; }
+            #h3-costs .cost::before { background: none; }
+        }
         #h3-minima td, #h3-minima thead th:last-child { text-align: right; white-space: nowrap; }
         #h3-example { margin-block: 1rem; border-inline-start: 1px solid var(--line); padding-inline-start: 1rem; }
         #h3-example summary { color: var(--link); cursor: pointer; }
@@ -43,8 +67,8 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "TWIST-J Public Canon",
-      "version": "123",
-      "dateModified": "2026-12-25",
+      "version": "124",
+      "dateModified": "2026-12-29",
       "author": {
         "@type": "Person",
         "name": "A. M. Thorn",
@@ -75,8 +99,60 @@
         includes the activation manifest and checksums for download.
     </div>
 
+    <h2 id="public-canon-v124">Public Canon v124</h2>
+    <p>Can two fields agree on the two linear sums and the quadratic total and still differ on whether a scalar transfer ever occurs? In H3 they can. The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v124">29 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L663-L665">three theorems [T]</a> about this integer model at L1. The registry now holds 664 claims, including 503 theorems. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/FRONTIER.md">25 live questions</a> remain open.</p>
+
+    <h3 id="h3-exchange">Same totals, zero transfers or twenty</h3>
+    <p>Take a periodic grid with two columns and four rows. Use only the first column of the r₀ channel. The initial pairing bit is zero, so rows 0 and 1 meet, as do rows 2 and 3. Each pair has a tail and a head. We count a transfer when the head’s integer cost changes during contact C, before the collision rule B runs.</p>
+    <p>Let <i>j</i> be a primitive fifth root of unity. Write the four words as (<i>a</i>, <i>b</i>, −<i>a</i>, −<i>b</i>), with <i>a</i> = 1 + <i>j</i>⁴ and <i>b</i> = 1 − <i>j</i>⁴. Now replace <i>j</i> by <i>j</i>² in the input alone. The law stays fixed. Since <i>j</i>⁵ = 1, the exponent in both words changes from 4 to 3.</p>
+    <figure id="h3-pair">
+        <input type="checkbox" id="h3-swap" aria-controls="h3-costs h3-outcome" checked>
+        <label for="h3-swap">Replace <i>j</i> by <i>j</i>² in the input</label>
+        <table id="h3-costs">
+            <caption>First tick · scalar costs on r₀</caption>
+            <thead><tr><th scope="col">Row</th><th scope="col">Before C</th><th scope="col">After C</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">0</th><td><span class="cost" style="--amount:37.5%">3</span></td><td><span class="original"><span class="cost" style="--amount:37.5%">3</span></span><span class="substituted"><span class="cost" style="--amount:100%">8</span></span></td><td><span class="original">0</span><span class="substituted">+5</span></td></tr>
+                <tr><th scope="row">1</th><td><span class="cost" style="--amount:62.5%">5</span></td><td><span class="original"><span class="cost" style="--amount:62.5%">5</span></span><span class="substituted"><span class="cost" style="--amount:0%">0</span></span></td><td><span class="original">0</span><span class="substituted">−5</span></td></tr>
+                <tr><th scope="row">2</th><td><span class="cost" style="--amount:37.5%">3</span></td><td><span class="original"><span class="cost" style="--amount:37.5%">3</span></span><span class="substituted"><span class="cost" style="--amount:100%">8</span></span></td><td><span class="original">0</span><span class="substituted">+5</span></td></tr>
+                <tr><th scope="row">3</th><td><span class="cost" style="--amount:62.5%">5</span></td><td><span class="original"><span class="cost" style="--amount:62.5%">5</span></span><span class="substituted"><span class="cost" style="--amount:0%">0</span></span></td><td><span class="original">0</span><span class="substituted">−5</span></td></tr>
+            </tbody>
+            <tfoot><tr><th scope="row">Total</th><td>16</td><td>16</td><td>0</td></tr></tfoot>
+        </table>
+        <p id="h3-outcome" role="status" aria-atomic="true"><span class="original"><strong>Original field.</strong> Both heads keep their cost of 5. No transfer occurs in ten ticks.</span><span class="substituted"><strong>Changed input.</strong> Each head loses 5. Two transfers per tick give twenty in ten ticks.</span></p>
+        <figcaption>Rows 1 and 3 are the heads on the first tick. The heads alternate every tick. Each field returns to its own starting point after ten ticks.</figcaption>
+    </figure>
+    <p>Both fields have zero linear sums and the same quadratic total <i>Q</i><sub>h</sub> = 8. The scalar stock <i>Q</i> counts this 8 twice, once in each real embedding, giving the 16 in the table. Even the initial costs agree word for word. <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L19319-L19351">The ten-tick proof [T]</a> follows the alternating pairs.</p>
+
+    <h3 id="h3-invariant">How can one field cost both 14 and 176?</h3>
+    <p>There are two ways to count the stock in the same field. Write its quadratic total as <i>Q</i><sub>h</sub> = <i>a</i> + <i>bφ</i>, where φ = (1 + √5)/2. The scalar stock, the sum over the two real embeddings, is <i>Q</i> = 2<i>a</i> + <i>b</i>. Keep the second coefficient <i>D</i> = <i>b</i> as well and form</p>
+    <p class="equation"><math aria-label="M equals Q squared minus five D squared"><mi>M</mi><mo>=</mo><msup><mi>Q</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><msup><mi>D</mi><mn>2</mn></msup></math></p>
+    <p>Multiplying every word by φ can change <i>Q</i> while leaving <i>M</i> fixed. The middle columns give the <a href="#h3-stock">scalar minima from v123</a> and the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L19262-L19317">new invariant minima [T]</a>. The last column gives one way to attain each pair of minima.</p>
+    <table id="h3-bounds">
+        <caption>Least whole-field stock for events on one orbit</caption>
+        <thead><tr><th scope="col">Event</th><th scope="col"><i>Q</i></th><th scope="col"><i>M</i></th><th scope="col">(<i>Q</i>, <i>D</i>)</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Nonzero transfer in C</th><td>8</td><td>64</td><td>(8, 0)</td></tr>
+            <tr><th scope="row">Active collision B1 or B2</th><td>10</td><td>80</td><td>(10, −2)</td></tr>
+            <tr><th scope="row">Both on one orbit</th><td>14</td><td>176</td><td>(14, −2)</td></tr>
+        </tbody>
+    </table>
+    <p>In the <a href="#h3-example">one-tick example</a>, <i>Q</i> = 14 and <i>D</i> = −2, giving 14² − 5 × (−2)² = 176. The minima hold on every finite H3 grid with even sides of at least two, for either initial bit, counting all words without fixing the linear sums. <i>M</i> has no assigned physical mass interpretation.</p>
+    <details id="h3-reduction">
+        <summary>Why can no smaller <i>M</i> work for both events?</summary>
+        <p>Choose the power of φ that makes <i>Q</i> smallest. Neither adjacent power can do better. Their scalar stocks are (3<i>Q</i> + 5<i>D</i>)/2 and (3<i>Q</i> − 5<i>D</i>)/2, so 5|<i>D</i>| ≤ <i>Q</i>.</p>
+        <p>There is a catch. Scaling can erase a scalar transfer. What survives at the contact is a nonzero centre and a nonzero half-difference. On an orbit with a collision, even this weaker condition still requires <i>Q</i> ≥ 14.</p>
+        <p>At 14 the inequality gives |<i>D</i>| ≤ 2, hence <i>M</i> ≥ 176. From 15 upwards, <i>M</i> ≥ 4<i>Q</i>²/5 ≥ 180. <a href="../lab/?claim=H3-INVARIANT-STOCK-MINIMA">Read the exact scope and falsifier</a>.</p>
+    </details>
+
+    <h3 id="h3-multipliers">Which multipliers preserve the tick?</h3>
+    <p>Multiply every matter word (r₀, r₂) by <i>c</i> and every radiation word (CLK, CORR) by <i>c′</i> in ℤ[<i>j</i>]. Leave the pairing bit alone. When is the result the same whether you multiply before the tick or after it?</p>
+    <p>Apart from setting both factors to zero, the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L19208-L19260">criterion [T]</a> is exact. Each factor must be nonzero modulo two. Multiply each by its complex conjugate. The two products must agree. Every active collision then keeps its site, tick and branch. This <a href="../lab/?claim=H3-SECTOR-MULTIPLIER-CLASSIFICATION">classification</a> covers constant factors on these two sectors.</p>
+    <p>Return to the substitution <i>j</i> → <i>j</i>² in the input. A <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L19353-L19399">second example</a> tests collisions. One field returns after 16 ticks without a collision. After this substitution, the first tick already gives B2. Both fields have <i>Q</i> = 20 and <i>M</i> = 380, but the signed quantity <i>D</i> changes from −2 to +2. This example rules out deciding collision from <i>Q</i> and <i>M</i> alone. <a href="../lab/?claim=H3-EMBEDDING-EXCHANGE-OCCURRENCE">Inspect the two examples in the Lab</a>.</p>
+    <p class="references"><a href="../logos/index.html#event-and-measurement-same-totals-different-events">Read the argument in Logos</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CHANGELOG.md?plain=1#L3-L18">v124 changes</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/probes/P-H3-MULTIPLIER-NORM-STOCK-1/RESULT.md">Proof review and replay</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/reproduce/status-separation/EXPECTED.txt?plain=1#L298-L306">300 status checks</a> · <a href="https://github.com/mathorn1973/twist-j/releases/download/canon-v124/SHA256SUMS">Checksums</a></p>
+
     <h2 id="public-canon-v123">Public Canon v123</h2>
-    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v123">25 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L660-L662">three theorems [T]</a> about the integer dynamics at L1. The registry now holds 661 claims, including 500 theorems. All 23 open obligations and two live hypotheses remain in the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/FRONTIER.md">Frontier</a>.</p>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v123">25 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/REGISTRY.tsv?plain=1#L660-L662">three theorems [T]</a> about the integer dynamics at L1. The registry then held 661 claims, including 500 theorems. All 23 open obligations and two live hypotheses remain in the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/FRONTIER.md">Frontier</a>.</p>
 
     <h3 id="h3-stock">Can a smaller stock suffice if we wait?</h3>
     <p>Each site on the H3 grid holds four words. Add their integer costs across the whole grid to obtain the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v123/canon/CANON.md?plain=1#L18580-L18610">conserved stock <i>Q</i></a>. In each tick, paired neighbours first make contact (C). Each site then tests its four words for a collision (B). Measure a transfer by the change in the receiving word’s cost across C, before B acts.</p>
