@@ -31,6 +31,10 @@ Do not introduce a framework or dependency just to edit static content.
 - `CNAME`, `.nojekyll`, canonical URLs, navigation, asset paths and deployment settings
   must remain consistent with the requested site change. Update `sitemap.xml`,
   `robots.txt`, page metadata and `llms.txt` when the change affects them.
+- Every page opens with the menu of the home page, in the same order. One local
+  link may follow it, then the theme button if the page loads `reading.js`. Its
+  style lives in `site-nav.css`. Change it on all pages, in `404.html` and in
+  `tools/logos/pipeline.py` together.
 
 Preserve the affected page's design and language unless a redesign or
 translation is requested. For visual changes check the result at desktop

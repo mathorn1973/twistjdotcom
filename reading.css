@@ -8,14 +8,6 @@
   --link: var(--site-link);
   --visited: var(--site-visited);
 }
-.theme-toggle {
-  font: inherit;
-  color: inherit;
-  background: transparent;
-  border: 1px solid var(--line);
-  padding: .2rem .45rem;
-  cursor: pointer;
-}
 * { box-sizing: border-box; }
 html { background: var(--paper); color: var(--ink); }
 body {
@@ -72,7 +64,7 @@ footer p { margin: .15rem 0; }
 @media print {
   :root, :root[data-reading-theme], :root:not([data-reading-theme="light"]) { --ink: black; --paper: white; --muted: #333; --line: #888; --link: black; --visited: black; }
   body { max-width: none; padding: 0; font-size: 11pt; }
-  .skip, .theme-toggle { display: none; }
+  .skip { display: none; }
   h1, h2, h3, caption { break-after: avoid; }
   table, .equation { break-inside: avoid; }
 }

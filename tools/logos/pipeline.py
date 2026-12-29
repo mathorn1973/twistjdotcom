@@ -770,10 +770,14 @@ def render_html(title, note, body_md, figs, lang="en", rev="", edition=None):
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">"""
         nav = """
-    <nav id="top" class="site-nav" aria-label="Main navigation">
+    <nav id="top" class="site-nav" aria-label="Site">
         <a href="../index.html">TWIST-J</a>
+        <a href="../lab/index.html">Open Frontier Lab</a>
         <a href="../questions/index.html">Questions</a>
-        <a href="../canon/index.html">Public Canon</a>
+        <a href="../papers/index.html">Papers</a>
+        <a href="../canon/index.html">Canon</a>
+        <a href="../demolab/index.html">Demos</a>
+        <button class="theme-toggle" id="themeToggle" type="button" hidden>Theme: <span id="themeIcon">System</span></button>
     </nav>"""
         body_class = ' class="logos-reader"'
         html_class = ' class="reader-page"'
@@ -787,7 +791,7 @@ def render_html(title, note, body_md, figs, lang="en", rev="", edition=None):
         head, jsonld, byline, version, foot, other = edition_metadata(edition, title)
         note_class += " logos-edition-note"
         if other:
-            nav = nav.replace("    </nav>", "        " + other + "\n    </nav>")
+            nav = nav.replace("        <button", "        " + other + "\n        <button")
     page = (tpl.replace("{{LANG}}", S["lang"]).replace("{{HEAD}}", head).replace("{{JSONLD}}", jsonld)
             .replace("{{EYEBROW}}", S["eyebrow"]).replace("{{BYLINE}}", byline).replace("{{VERSION}}", version)
             .replace("{{FOOT}}", foot).replace("{{KATEX}}", S["katex"])
