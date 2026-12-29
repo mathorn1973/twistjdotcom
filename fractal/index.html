@@ -2,9 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mandelbrot · Fractal Explorer — twistj.com</title>
 <meta name="description" content="TWIST-J Demos: a Float64, finite-iteration Mandelbrot escape-time illustration. Not Canon evidence.">
+<link rel="canonical" href="https://twistj.com/fractal/">
+<meta property="og:title" content="Mandelbrot · Fractal Explorer | TWIST-J">
+<meta property="og:description" content="TWIST-J Demos: a Float64, finite-iteration Mandelbrot escape-time illustration. Not Canon evidence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://twistj.com/fractal/">
+<meta property="og:site_name" content="TWIST-J">
+<meta property="og:image" content="https://twistj.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TWIST-J, J = 1 + j squared">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -491,7 +502,7 @@
   }
 })();
 </script>
-<div class="app">
+<main class="app">
   <header>
     <div>
       <h1>Mandelbrot · Fractal</h1>
@@ -506,7 +517,7 @@
   </header>
   <div class="canvas-wrap" id="wrap">
     <div class="loading" id="loading">Computing escape times…</div>
-    <canvas id="cv"></canvas>
+    <canvas id="cv" role="img" aria-label="Mandelbrot or Julia set, drawn by escape time"></canvas>
     <div class="controls">
       <button id="zin"  title="Zoom in (+)">+</button>
       <button id="zout" title="Zoom out (−)">−</button>
@@ -522,9 +533,9 @@
     </div>
     <div class="juliabar" id="juliabar">
       <label>c<sub>Re</sub> <input type="text" id="jRe" inputmode="decimal" value="-0.8" spellcheck="false"></label>
-      <input type="range" id="jReS" class="jslider" min="-2" max="1" step="0.0005" value="-0.8">
+      <input type="range" id="jReS" class="jslider" aria-label="Real part of c" min="-2" max="1" step="0.0005" value="-0.8">
       <label>c<sub>Im</sub> <input type="text" id="jIm" inputmode="decimal" value="0.156" spellcheck="false"></label>
-      <input type="range" id="jImS" class="jslider" min="-1.5" max="1.5" step="0.0005" value="0.156">
+      <input type="range" id="jImS" class="jslider" aria-label="Imaginary part of c" min="-1.5" max="1.5" step="0.0005" value="0.156">
       <span class="jhint" id="jhint">fixed c &nbsp;·&nbsp; pixel = z₀</span>
     </div>
   </div>
@@ -533,7 +544,7 @@
     <span>drag · pan &nbsp;·&nbsp; scroll · zoom &nbsp;·&nbsp; <kbd>C</kbd> · colors &nbsp;·&nbsp; <kbd>D</kbd> · demo &nbsp;·&nbsp; <kbd>F</kbd> · fullscreen &nbsp;·&nbsp; <kbd>H</kbd> · UI &nbsp;·&nbsp; <kbd>S</kbd> · share</span>
     <span class="count" id="cnt">…</span>
   </footer>
-</div>
+</main>
 
 <!-- Schumann riff audio engine (shared with /jam/) -->
 <script src="audio.js"></script>

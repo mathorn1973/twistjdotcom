@@ -2,9 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>TWIST-J | A Finite Rule with Unbounded Evolution</title>
 <meta name="description" content="TWIST-J Demos visualization: exact finite F5^6 checkpoint logic inside an illustrative floating-point particle, field, and rendering layer. Not Canon evidence." />
+<link rel="canonical" href="https://twistj.com/evo/">
+<meta property="og:title" content="TWIST-J | A Finite Rule with Unbounded Evolution">
+<meta property="og:description" content="TWIST-J Demos visualization: exact finite F5^6 checkpoint logic inside an illustrative floating-point particle, field, and rendering layer. Not Canon evidence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://twistj.com/evo/">
+<meta property="og:site_name" content="TWIST-J">
+<meta property="og:image" content="https://twistj.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TWIST-J, J = 1 + j squared">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../site-nav.css">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -13,25 +24,26 @@
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
     height:100vh; height:100dvh; overflow:hidden;
     display:flex; flex-direction:column;
-    overscroll-behavior:none; touch-action:none;
+    overscroll-behavior:none;
   }
   .top{
     height:44px; display:flex; align-items:baseline; gap:18px;
     padding:10px 16px; border-bottom:1px solid #141418; background:#06060a;
   }
   .top .t{ color:#a7b5c5; font: 1rem Georgia, "Times New Roman", serif; }
-  .top .scope{ margin-left:auto; color:#5a5a64; letter-spacing:1.4px; font-size:9px; white-space:nowrap; }
+  .top .scope{ margin-left:auto; color:#a0a0aa; letter-spacing:1.4px; font-size:11px; white-space:nowrap; }
+  main{ display:contents; }
   .wrap{ position:relative; flex:1; width:100%; min-height:0; }
   .top, .site-nav { flex:none; }
   @media(max-width:700px){
     .top{ height:54px; flex-direction:column; align-items:flex-start; justify-content:center; gap:2px; padding:7px 12px; }
     .top .t{ letter-spacing:2px; font-size:10px; }
-    .top .scope{ margin-left:0; font-size:8px; letter-spacing:1px; }
+    .top .scope{ margin-left:0; font-size:10px; letter-spacing:1px; }
   }
   canvas{ width:100%; height:100%; display:block; cursor:crosshair; touch-action:none; }
   .hud{
     position:absolute; top:14px; right:14px;
-    font-size:11px; text-align:right; color:#4a4a4a; pointer-events:none;
+    font-size:11px; text-align:right; color:#9a9a9a; pointer-events:none;
   }
   .hud .v{ color:#00d2ff; }
   .panel{
@@ -59,7 +71,7 @@
   }
   .credit{
     position:absolute; bottom:8px; right:14px;
-    font-size:9px; color:#4a4a56; pointer-events:auto;
+    font-size:11px; color:#a0a0aa; pointer-events:auto;
     letter-spacing:1px; text-decoration:none;
     padding:4px 8px; border:1px solid #1a1a24;
     border-radius:4px; background:rgba(6,6,10,0.7);
@@ -71,10 +83,10 @@
     background:rgba(6,6,10,0.78); border-radius:6px;
   }
   .row.disabled{ opacity:0.35; }
-  label{ width:130px; font-size:10px; color:#666; }
-  label small{ color:#555; font-size:9px; }
-  button small{ color:#777; font-size:9px; }
-  .tog small{ color:#666; }
+  label{ width:130px; font-size:11px; color:#9a9a9a; }
+  label small{ color:#8c8c8c; font-size:10px; }
+  button small{ color:#8c8c8c; font-size:10px; }
+  .tog small{ color:#8c8c8c; }
   input[type=range]{ width:210px; }
   .tog{
     display:flex; flex-wrap:wrap; gap:10px; align-items:center;
@@ -86,6 +98,8 @@
     cursor:pointer; user-select:none;
   }
   .tog input{ cursor:pointer; }
+  .help-btn{ margin-left:6px; padding:0; border:0; background:none; }
+  button:focus-visible, input:focus-visible, a:focus-visible{ outline:2px solid #00d2ff; outline-offset:2px; }
   button{
     pointer-events:auto; background:#0b0b12; color:#9a9a9a;
     border:1px solid #1e1e28; padding:6px 10px; border-radius:6px;
@@ -112,7 +126,7 @@
     position:absolute; bottom:52px; right:14px;
     padding:10px 16px; border-radius:8px;
     background:rgba(6,6,10,0.8); border:1px solid #1e1e28;
-    color:#666; font-size:11px; letter-spacing:2px;
+    color:#9a9a9a; font-size:11px; letter-spacing:2px;
     pointer-events:auto; cursor:pointer;
     touch-action:none; user-select:none;
     -webkit-tap-highlight-color:transparent;
@@ -146,10 +160,11 @@
   .ui-hidden .invert-hud{ display:none !important; }
   .ui-hidden .audio-btn{ display:none !important; }
   .audio-btn{
+    padding:0;
     position:absolute; bottom:8px; left:14px;
     width:32px; height:32px; border-radius:6px;
     background:rgba(6,6,10,0.8); border:1px solid #1e1e28;
-    color:#555; font-size:16px; line-height:32px; text-align:center;
+    color:#9a9a9a; font-size:16px; line-height:32px; text-align:center;
     pointer-events:auto; cursor:pointer; z-index:5;
     user-select:none; transition: color 0.2s, border-color 0.2s;
   }
@@ -194,11 +209,11 @@
     display:flex !important;
     position:absolute; top:36px; left:50%;
     transform:translateX(-50%);
-    gap:16px; color:#555; font-size:11px; letter-spacing:2px;
+    gap:16px; color:#9a9a9a; font-size:11px; letter-spacing:2px;
     pointer-events:none; z-index:4;
   }
   .game-locked #gameLockedHud .gl-time{ color:#00d2ff; }
-  .game-locked #gameLockedHud .gl-fill{ color:#555; }
+  .game-locked #gameLockedHud .gl-fill{ color:#9a9a9a; }
   .game-locked #gameLockedHud .gl-status{ color:#0a0; }
 
   /* UI hidden overrides game-locked mode */
@@ -228,12 +243,13 @@
     <a href="../demolab/index.html">Demos</a>
 </nav>
   <div class="top">
-    <div class="t">TWIST-J DEMO LAB</div>
+    <h1 class="t">TWIST-J DEMO LAB</h1>
     <div class="scope">ILLUSTRATION ONLY · NOT CANON EVIDENCE</div>
   </div>
 
+  <main>
   <div class="wrap">
-    <canvas id="c" tabindex="-1"></canvas>
+    <canvas id="c" tabindex="-1" role="img" aria-label="Particle simulation"></canvas>
 
     <div class="hud">
       <div>PARTICLES <span class="v" id="pc">0</span></div>
@@ -266,15 +282,15 @@
         </div>
       </div>
       <div class="row" id="rowRhoTarget" style="display:none">
-        <label>RHO TARGET</label>
+        <label for="rhoTarget">RHO TARGET</label>
         <input id="rhoTarget" type="range" min="0.00" max="1.00" step="0.01" value="0.30" />
       </div>
       <div class="row" id="rowViscosity" style="display:none">
-        <label>VISCOSITY</label>
+        <label for="viscosity">VISCOSITY</label>
         <input id="viscosity" type="range" min="0.00" max="30.00" step="0.1" value="15.0" />
       </div>
       <div class="row" id="rowSolidify" style="display:none">
-        <label>SOLIDIFY</label>
+        <label for="solidify">SOLIDIFY</label>
         <input id="solidify" type="range" min="0.001" max="0.200" step="0.001" value="0.040" />
       </div>
 
@@ -283,7 +299,7 @@
         <div class="tog">
           <label><input type="radio" name="mouseMode" id="mouseRepel">REPEL</label>
           <label><input type="radio" name="mouseMode" id="mouseAttract" checked>ATTRACT</label>
-          <label style="margin-left:6px;color:#555;font-size:10px;cursor:pointer" onclick="document.getElementById('helpOverlay').classList.toggle('show')">H HELP</label>
+          <button type="button" class="help-btn" id="helpBtn" onclick="document.getElementById('helpOverlay').classList.toggle('show')">H HELP</button>
         </div>
       </div>
 
@@ -300,97 +316,97 @@
 
       <div id="slidersWrap">
       <div class="row" id="rowParticles">
-        <label>PARTICLES <small>(P/N)</small></label>
+        <label for="particles">PARTICLES <small>(P/N)</small></label>
         <input id="particles" type="range" min="12" max="23" step="1" value="19" />
       </div>
 
       <div class="row" id="rowTempo">
-        <label>TEMPO <small>(J Y)</small></label>
+        <label for="tempo">TEMPO <small>(J Y)</small></label>
         <input id="tempo" type="range" min="0.05" max="3.00" step="0.01" value="1.00" />
       </div>
 
       <div class="row" id="rowDamping">
-        <label>DAMPING <small>([ ])</small></label>
+        <label for="damping">DAMPING <small>([ ])</small></label>
         <input id="damping" type="range" min="0.50" max="1.000" step="0.001" value="0.677" />
       </div>
 
       <div class="row" id="rowForce">
-        <label>IFS FORCE <small>(; ')</small></label>
+        <label for="force">IFS FORCE <small>(; ')</small></label>
         <input id="force" type="range" min="0.0000" max="2.000" step="0.0001" value="0.3" />
       </div>
 
       <div class="row" id="rowChaos">
-        <label>CHAOS <small>(Z X)</small></label>
+        <label for="chaos">CHAOS <small>(Z X)</small></label>
         <input id="chaos" type="range" min="0.0" max="5.0" step="0.01" value="1.86" />
       </div>
 
       <div class="row" id="rowFade">
-        <label>TRAIL <small>(I K)</small></label>
+        <label for="fade">TRAIL <small>(I K)</small></label>
         <input id="fade" type="range" min="0.50" max="1.000" step="0.001" value="0.69" />
       </div>
 
       <div class="row" id="rowScale">
-        <label>SCALE <small>(+ &minus;)</small></label>
+        <label for="scale">SCALE <small>(+ &minus;)</small></label>
         <input id="scale" type="range" min="0.05" max="5.00" step="0.01" value="0.65" />
       </div>
 
       <div class="row" id="rowSpin">
-        <label>SPIN <small>(&larr; &rarr;)</small></label>
+        <label for="spin">SPIN <small>(&larr; &rarr;)</small></label>
         <input id="spin" type="range" min="-0.050" max="0.050" step="0.001" value="0.000" />
       </div>
 
       <div class="row" id="rowPalette">
-        <label>PALETTE <small>(7 8)</small></label>
+        <label for="palette">PALETTE <small>(7 8)</small></label>
         <input id="palette" type="range" min="0" max="10" step="1" value="1" />
       </div>
 
       <div class="row" id="rowFieldFade">
-        <label>FIELD FADE <small>(O L)</small></label>
+        <label for="ffield">FIELD FADE <small>(O L)</small></label>
         <input id="ffield" type="range" min="0.00" max="1.005" step="0.0001" value="0.929" />
       </div>
 
       <div class="row" id="rowDeposit">
-        <label>DENSITY <small>(F V)</small></label>
+        <label for="deposit">DENSITY <small>(F V)</small></label>
         <input id="deposit" type="range" min="1" max="50" step="1" value="3" />
       </div>
 
       <div class="row" id="rowGrav">
-        <label>GRAVITY <small>(&uarr; &darr;)</small></label>
+        <label for="grav">GRAVITY <small>(&uarr; &darr;)</small></label>
         <input id="grav" type="range" min="0.000" max="2.000" step="0.001" value="1" />
       </div>
 
       <div class="row" id="rowPressure">
-        <label>PRESSURE <small>(, .)</small></label>
+        <label for="pressure">PRESSURE <small>(, .)</small></label>
         <input id="pressure" type="range" min="0.000" max="2.000" step="0.001" value="1.93" />
       </div>
 
       <div class="row" id="rowTimeK">
-        <label>TIME K <small>(W S)</small></label>
+        <label for="timeK">TIME K <small>(W S)</small></label>
         <input id="timeK" type="range" min="0" max="200" step="0.1" value="38" />
       </div>
 
       <div class="row" id="rowTimeMin">
-        <label>TIME MIN <small>(E D)</small></label>
+        <label for="timeMin">TIME MIN <small>(E D)</small></label>
         <input id="timeMin" type="range" min="0.0001" max="1.00" step="0.0001" value="0.07" />
       </div>
 
       <div class="row" id="rowCharge">
-        <label>CHARGE <small>(Q A)</small></label>
+        <label for="charge">CHARGE <small>(Q A)</small></label>
         <input id="charge" type="range" min="0.000" max="10.00" step="0.01" value="5" />
       </div>
 
       <div class="row" id="rowVortex">
-        <label>VORTEX <small>(&lt; &gt;)</small></label>
+        <label for="vortex">VORTEX <small>(&lt; &gt;)</small></label>
         <input id="vortex" type="range" min="0.00" max="1.00" step="0.01" value="0.00" />
       </div>
 
       <div class="row" id="rowPump">
-        <label>PUMP <small>(T G)</small></label>
+        <label for="pump">PUMP <small>(T G)</small></label>
         <input id="pump" type="range" min="0.000" max="0.200" step="0.001" value="0.099" />
       </div>
 
       <div class="row" id="rowReact">
-        <label>REACT <small>(9 0)</small></label>
+        <label for="react">REACT <small>(9 0)</small></label>
         <input id="react" type="range" min="0.00" max="3.00" step="0.01" value="1.00" />
       </div>
 
@@ -412,27 +428,27 @@
         </div>
       </div>
       <div class="row" id="rowGameX">
-        <label>ZONE X</label>
+        <label for="gameX">ZONE X</label>
         <input id="gameX" type="range" min="-0.90" max="0.90" step="0.01" value="0.00" />
       </div>
       <div class="row" id="rowGameY">
-        <label>ZONE Y</label>
+        <label for="gameY">ZONE Y</label>
         <input id="gameY" type="range" min="-0.90" max="0.90" step="0.01" value="0.00" />
       </div>
       <div class="row" id="rowGameSize">
-        <label>ZONE SIZE</label>
+        <label for="gameSize">ZONE SIZE</label>
         <input id="gameSize" type="range" min="0.05" max="0.60" step="0.01" value="0.18" />
       </div>
       <div class="row" id="rowGameThresh">
-        <label>THRESHOLD</label>
+        <label for="gameThresh">THRESHOLD</label>
         <input id="gameThresh" type="range" min="0.001" max="0.200" step="0.001" value="0.030" />
       </div>
       <div class="row" id="rowGameCoverage">
-        <label>COVERAGE</label>
+        <label for="gameCoverage">COVERAGE</label>
         <input id="gameCoverage" type="range" min="0.001" max="0.800" step="0.005" value="0.100" />
       </div>
       <div class="row" id="rowGameGrace">
-        <label>GRACE <small>(s)</small></label>
+        <label for="gameGrace">GRACE <small>(s)</small></label>
         <input id="gameGrace" type="range" min="0.1" max="5.0" step="0.1" value="0.7" />
       </div>
       
@@ -442,14 +458,14 @@
         <label>WIN: AREA</label>
         <div class="tog">
           <label><input type="checkbox" id="gameWinArea" checked>ON</label>
-          <span style="color:#555;font-size:10px">EMPTY: keep enemy area &lt; COVERAGE · FULL: keep friendly area &gt; COVERAGE</span>
+          <span style="color:#9a9a9a;font-size:10px">EMPTY: keep enemy area &lt; COVERAGE · FULL: keep friendly area &gt; COVERAGE</span>
         </div>
       </div>
       <div class="row" id="rowGameWinPresence">
         <label>WIN: PRESENCE</label>
         <div class="tog">
           <label><input type="checkbox" id="gameWinPresence">ON</label>
-          <span style="color:#555;font-size:10px">EMPTY: no enemy pixels · FULL: at least one friendly pixel</span>
+          <span style="color:#9a9a9a;font-size:10px">EMPTY: no enemy pixels · FULL: at least one friendly pixel</span>
         </div>
       </div>
       <div class="row" id="rowGameDuality">
@@ -459,32 +475,32 @@
         </div>
       </div>
       <div class="row stack" id="rowGameColors">
-        <label>COLORS <small id="colorLabel">BLUE / PINK</small></label>
+        <label for="gameColors">COLORS <small id="colorLabel">BLUE / PINK</small></label>
         <input id="gameColors" type="range" min="0" max="4" step="1" value="0" />
       </div>
       <div class="row stack" id="rowGameInitBalance">
-        <label>INIT BALANCE <small>friendly:enemy</small></label>
+        <label for="gameInitBalance">INIT BALANCE <small>friendly:enemy</small></label>
         <input id="gameInitBalance" type="range" min="0.10" max="0.90" step="0.01" value="0.50" />
       </div>
       <div class="row stack" id="rowGameDualRate">
-        <label>EAT RATE</label>
+        <label for="gameDualRate">EAT RATE</label>
         <input id="gameDualRate" type="range" min="0.00" max="10.00" step="0.1" value="2.00" />
       </div>
       <div class="row" id="rowGamePowerEats">
         <label><input id="gamePowerEats" type="checkbox" /> POWER EATS</label>
-        <span style="color:#555;font-size:10px">REINF multipliers also boost eating strength per side</span>
+        <span style="color:#9a9a9a;font-size:10px">REINF multipliers also boost eating strength per side</span>
       </div>
       <div class="row" id="rowGameEnergyTransfer">
         <label><input id="gameEnergyTransfer" type="checkbox" checked /> ENERGY TRANSFER</label>
-        <span style="color:#555;font-size:10px">Eating converts enemy into your own (snowball)</span>
+        <span style="color:#9a9a9a;font-size:10px">Eating converts enemy into your own (snowball)</span>
       </div>
       <div class="row" id="rowGameDualEq">
-        <label>BALANCE <small>(reinforcements)</small></label>
+        <label for="gameDualEq">BALANCE <small>(reinforcements)</small></label>
         <input id="gameDualEq" type="range" min="0.00" max="1.00" step="0.01" value="0.00" />
       </div>
 
       <div class="row stack" id="rowGameReinfFlow">
-        <label>REINF FLOW</label>
+        <label for="gameReinfFlow">REINF FLOW</label>
         <input id="gameReinfFlow" type="range" min="0.00" max="5.00" step="0.01" value="0.00" />
       </div>
       <div class="row" id="rowGameReinfWaves">
@@ -492,15 +508,15 @@
       </div>
 
       <div class="row stack" id="rowGameReinfBlue">
-        <label>REINF FRIENDLY</label>
+        <label for="gameReinfBlue">REINF FRIENDLY</label>
         <input id="gameReinfBlue" type="range" min="0.00" max="3.00" step="0.01" value="1.00" />
       </div>
       <div class="row stack" id="rowGameReinfPink">
-        <label>REINF ENEMY</label>
+        <label for="gameReinfPink">REINF ENEMY</label>
         <input id="gameReinfPink" type="range" min="0.00" max="3.00" step="0.01" value="1.00" />
       </div>
       <div class="row stack" id="rowGameDualCoh">
-        <label>CLUSTER</label>
+        <label for="gameDualCoh">CLUSTER</label>
         <input id="gameDualCoh" type="range" min="0.00" max="200.00" step="0.05" value="1.20" />
       </div>
       <div class="btn-bar">
@@ -509,17 +525,17 @@
         <button id="gameBack">&larr; BACK</button>
         <button id="gameLock">LOCK &amp; SHARE</button>
       </div>
-      <div id="gameHud" style="text-align:center;padding:6px;font-size:11px;color:#666">
+      <div id="gameHud" style="text-align:center;padding:6px;font-size:11px;color:#9a9a9a">
         <div>
           <span id="gameStatus">SETUP</span> &nbsp;
           <span style="color:#00d2ff" id="gameTimer">0.0s</span> &nbsp;
-          <span id="gameFill" style="color:#666">0%</span>
+          <span id="gameFill" style="color:#9a9a9a">0%</span>
         </div>
-        <div style="margin-top:4px;color:#555;font-size:10px;letter-spacing:1px">
+        <div style="margin-top:4px;color:#9a9a9a;font-size:10px;letter-spacing:1px">
           <span id="gameAreaStat">AREA: -</span> &nbsp; | &nbsp;
           <span id="gamePresenceStat">PRES: -</span>
         </div>
-        <div style="margin-top:4px;color:#555;font-size:10px;letter-spacing:1px">
+        <div style="margin-top:4px;color:#9a9a9a;font-size:10px;letter-spacing:1px">
           <span id="gameReinfStat">REINF: off</span>
         </div>
       </div>
@@ -530,9 +546,9 @@
     <div class="help-overlay" id="helpOverlay">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <h3 style="margin:0">TWIST-J</h3>
-        <button onclick="document.getElementById('helpOverlay').classList.remove('show')" style="background:none;border:1px solid #2a2a36;color:#666;padding:2px 8px;border-radius:4px;cursor:pointer;font-size:11px">&times; CLOSE</button>
+        <button onclick="document.getElementById('helpOverlay').classList.remove('show')" style="background:none;border:1px solid #2a2a36;color:#9a9a9a;padding:2px 8px;border-radius:4px;cursor:pointer;font-size:11px">&times; CLOSE</button>
       </div>
-      <div style="color:#777;margin-bottom:8px;line-height:1.5">
+      <div style="color:#9a9a9a;margin-bottom:8px;line-height:1.5">
         <strong style="color:#aaa">Scope:</strong> the F<sub>5</sub><sup>6</sup>
         checkpoint update is exact at its finite scope. This browser uses a 32-bit
         counter; projected IFS coordinates, fields, forces, and rendering use GPU
@@ -592,12 +608,12 @@
       <div class="krow"><span class="kk">M</span><span>toggle audio (Schumann riff engine)</span></div>
       <div class="krow"><span class="kk">TAB</span><span>hide / show controls while the canvas has focus</span></div>
       <h3>SHARE</h3>
-      <div style="color:#777;margin-bottom:8px;line-height:1.5">
+      <div style="color:#9a9a9a;margin-bottom:8px;line-height:1.5">
         Press <span style="color:#00d2ff">C</span> or the SHARE button to copy a URL encoding all current settings. Anyone opening the link starts with the same configuration. Explore, then share what you find.
       </div>
       <h3>LINKS</h3>
       <div style="margin:4px 0"><a href="https://twistj.com" target="_blank" style="color:#00d2ff;text-decoration:none">twistj.com</a></div>
-      <div style="margin-top:16px;text-align:center;color:#555;font-size:10px;letter-spacing:2px;line-height:1.8">
+      <div style="margin-top:16px;text-align:center;color:#9a9a9a;font-size:10px;letter-spacing:2px;line-height:1.8">
         ALWAYS THE SAME. FOREVER NEW.<br>
         <span style="color:#00d2ff;letter-spacing:3px">SIMPLIZIS.</span>
       </div>
@@ -607,18 +623,18 @@
       <div style="background:rgba(6,6,10,0.92);border:1px solid #1e1e28;border-radius:8px;padding:28px 40px;min-width:220px">
         <!-- Start screen -->
         <div id="gameStartScreen" style="display:none">
-          <div style="color:#555;font-size:10px;letter-spacing:3px;margin-bottom:12px">LET US TWIST AGAIN</div>
+          <div style="color:#9a9a9a;font-size:10px;letter-spacing:3px;margin-bottom:12px">LET US TWIST AGAIN</div>
           <button id="gamePlayBtn" style="font-size:13px;padding:10px 24px;letter-spacing:2px;color:#00d2ff;border-color:#00d2ff">DEFEND THE ZONE</button>
         </div>
         <!-- Game over screen -->
         <div id="gameEndScreen" style="display:none">
           <div style="color:#f44;font-size:14px;letter-spacing:3px;margin-bottom:8px" id="gameOverTitle">GAME OVER</div>
           <div style="color:#8a8a8a;font-size:22px;letter-spacing:2px;margin-bottom:16px" id="gameOverTime">12.3s</div>
-          <div id="gameOverStats" style="color:#666;font-size:10px;line-height:1.6;letter-spacing:1px;margin:-6px 0 16px 0;white-space:pre-line"></div>
+          <div id="gameOverStats" style="color:#9a9a9a;font-size:10px;line-height:1.6;letter-spacing:1px;margin:-6px 0 16px 0;white-space:pre-line"></div>
           <button id="gameRetry" style="font-size:13px;padding:10px 24px;letter-spacing:2px;margin-bottom:14px">TRY AGAIN</button>
           <div style="display:flex;gap:12px;justify-content:center">
-            <a href="https://twistj.com" target="_blank" style="color:#444;font-size:9px;letter-spacing:2px;text-decoration:none;padding:4px 10px;border:1px solid #1e1e28;border-radius:4px">TWIST-J</a>
-            <a href="https://orcid.org/0009-0008-5463-278X" target="_blank" style="color:#444;font-size:9px;letter-spacing:2px;text-decoration:none;padding:4px 10px;border:1px solid #1e1e28;border-radius:4px">A. M. Thorn</a>
+            <a href="https://twistj.com" target="_blank" style="color:#9a9a9a;font-size:11px;letter-spacing:2px;text-decoration:none;padding:4px 10px;border:1px solid #1e1e28;border-radius:4px">TWIST-J</a>
+            <a href="https://orcid.org/0009-0008-5463-278X" target="_blank" style="color:#9a9a9a;font-size:11px;letter-spacing:2px;text-decoration:none;padding:4px 10px;border:1px solid #1e1e28;border-radius:4px">A. M. Thorn</a>
           </div>
         </div>
       </div>
@@ -634,9 +650,9 @@
 
     <a class="credit twistj-link" href="../index.html" style="right:120px">twistj.com</a>
     <a class="credit" href="https://orcid.org/0009-0008-5463-278X" target="_blank">A. M. Thorn</a>
-    <div class="audio-btn" id="audioBtn" title="Toggle audio">🔇</div>
-    <div class="audio-btn" id="fullscreenBtn" title="Fullscreen" style="left:52px">⛶</div>
-  </div>
+    <button type="button" class="audio-btn" id="audioBtn" title="Toggle audio" aria-label="Toggle audio">🔇</button>
+    <button type="button" class="audio-btn" id="fullscreenBtn" title="Fullscreen" aria-label="Fullscreen" style="left:52px">⛶</button>
+  </main>
 
 <script>
 // ============================================================
@@ -842,7 +858,7 @@ return TwistJC;
 
   function setRowEnabled(rowEl, enabled){
     rowEl.classList.toggle('disabled', !enabled);
-    rowEl.querySelectorAll('input,select,button').forEach(el => {
+    rowEl.querySelectorAll('input,select,button:not(#helpBtn)').forEach(el => {
       el.disabled = !enabled;
     });
   }
@@ -3469,10 +3485,10 @@ float accLen = length(acc);
     paused = false;
     gameLockUI(false);
     gameUI.status.textContent = game.over ? 'GAME OVER' : 'STOPPED';
-    gameUI.status.style.color = game.over ? '#f44' : '#666';
+    gameUI.status.style.color = game.over ? '#f44' : '#9a9a9a';
     if(game.locked){
       glStatus.textContent = game.over ? 'GAME OVER' : 'STOPPED';
-      glStatus.style.color = game.over ? '#f44' : '#666';
+      glStatus.style.color = game.over ? '#f44' : '#9a9a9a';
     }
   }
 
@@ -3817,7 +3833,7 @@ function gameOver(){
         gameUI.status.style.color = '#f44';
       } else {
         gameUI.status.textContent = ok ? `CLEARING ${(prog*100).toFixed(0)}%` : 'CLEAR ENEMY';
-        gameUI.status.style.color = ok ? '#0a0' : '#666';
+        gameUI.status.style.color = ok ? '#0a0' : '#9a9a9a';
       }
       if(game.locked){
         glStatus.textContent = gameUI.status.textContent;
@@ -3879,8 +3895,8 @@ function gameOver(){
       }
     } else {
       game.tDanger = Math.max(0, game.tDanger - 2/15);
-      gameUI.fill.style.color = '#666';
-      if(game.locked) glFill.style.color = '#666';
+      gameUI.fill.style.color = '#9a9a9a';
+      if(game.locked) glFill.style.color = '#9a9a9a';
     }
   }
 
@@ -4058,6 +4074,12 @@ function gameOver(){
     slider.value = v.toFixed(dec);
   }
 
+  // Space inverts the mouse, except on a button reached with the keyboard.
+  let buttonFocusFromKeyboard = false;
+  document.addEventListener('focusin', (e) => { buttonFocusFromKeyboard = e.target.matches('button:focus-visible'); });
+  document.addEventListener('focusout', () => { buttonFocusFromKeyboard = false; });
+  document.addEventListener('pointerdown', () => { buttonFocusFromKeyboard = false; }, true);
+
   window.addEventListener('keydown', (e) => {
     if(e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
 
@@ -4096,6 +4118,7 @@ function gameOver(){
         shareURL();
         break;
       case ' ':
+        if (buttonFocusFromKeyboard) break; // let Space press the button
         e.preventDefault();
         setInvert(true);
         break;
@@ -4667,6 +4690,7 @@ function gameOver(){
       document.body.classList.add('demo-mode');
       fullscreenBtn.textContent = '✕';
       fullscreenBtn.title = 'Exit fullscreen';
+      fullscreenBtn.setAttribute('aria-label', fullscreenBtn.title);
     }
   }
   fullscreenBtn.addEventListener('click', () => {
@@ -4678,6 +4702,7 @@ function gameOver(){
       document.body.classList.remove('demo-mode');
       fullscreenBtn.textContent = '⛶';
       fullscreenBtn.title = 'Fullscreen';
+      fullscreenBtn.setAttribute('aria-label', fullscreenBtn.title);
       if(document.fullscreenElement) document.exitFullscreen().catch(()=>{});
     } else {
       toggleFullscreen();
@@ -4972,6 +4997,7 @@ function gameOver(){
 
     fullscreenBtn.textContent = '✕';
     fullscreenBtn.title = 'Exit demo';
+    fullscreenBtn.setAttribute('aria-label', fullscreenBtn.title);
   }
 
   function demoOnSection(){
@@ -4999,6 +5025,7 @@ function gameOver(){
 
     fullscreenBtn.textContent = '⛶';
     fullscreenBtn.title = 'Fullscreen';
+    fullscreenBtn.setAttribute('aria-label', fullscreenBtn.title);
   }
 
   document.getElementById('demoBtn').addEventListener('click', demoStart);
@@ -5012,6 +5039,7 @@ function gameOver(){
         document.body.classList.remove('demo-mode');
         fullscreenBtn.textContent = '⛶';
         fullscreenBtn.title = 'Fullscreen';
+        fullscreenBtn.setAttribute('aria-label', fullscreenBtn.title);
       }
     }
   });
@@ -6833,6 +6861,13 @@ while (true) {
   }
 
   requestAnimationFrame(loop);
+
+  // Reduced motion: draw the opening frames, then wait for RESUME.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setTimeout(() => {
+      if (!paused && !isLiveOnline && !game.running && !demoActive) document.getElementById('pause').click();
+    }, 800);
+  }
 })();
 </script>
 </body>

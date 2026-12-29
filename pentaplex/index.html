@@ -2,9 +2,20 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Penrose · Pentaplex Explorer — twistj.com</title>
 <meta name="description" content="TWIST-J Demos: a floating-point, finite-patch Pentaplex illustration of Penrose tilings as a Galois projection of ζ ↦ ζ². Not Canon evidence.">
+<link rel="canonical" href="https://twistj.com/pentaplex/">
+<meta property="og:title" content="Penrose · Pentaplex Explorer | TWIST-J">
+<meta property="og:description" content="TWIST-J Demos: a floating-point, finite-patch Pentaplex illustration of Penrose tilings as a Galois projection of ζ ↦ ζ². Not Canon evidence.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://twistj.com/pentaplex/">
+<meta property="og:site_name" content="TWIST-J">
+<meta property="og:image" content="https://twistj.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TWIST-J, J = 1 + j squared">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -469,7 +480,7 @@
   }
 })();
 </script>
-<div class="app">
+<main class="app">
   <header>
     <div>
       <h1>Penrose · Pentaplex</h1>
@@ -484,7 +495,7 @@
   </header>
   <div class="canvas-wrap" id="wrap">
     <div class="loading" id="loading">Generating the Penrose patch…</div>
-    <canvas id="cv"></canvas>
+    <canvas id="cv" role="img" aria-label="Finite Penrose tiling patch"></canvas>
     <div class="controls">
       <button id="zin"  title="Zoom in">+</button>
       <button id="zout" title="Zoom out">−</button>
@@ -503,7 +514,7 @@
     <span>drag · pan &nbsp;·&nbsp; scroll · zoom &nbsp;·&nbsp; <kbd>,</kbd> <kbd>.</kbd> · star size &nbsp;·&nbsp; <kbd>C</kbd> · colors &nbsp;·&nbsp; <kbd>D</kbd> · demo &nbsp;·&nbsp; <kbd>S</kbd> · showcase &nbsp;·&nbsp; <kbd>H</kbd> · UI</span>
     <span class="count" id="cnt">…</span>
   </footer>
-</div>
+</main>
 
 <!-- Demo identity overlay (visible only during demo mode) -->
 <div class="demo-overlay" id="demoOverlay" aria-hidden="true">

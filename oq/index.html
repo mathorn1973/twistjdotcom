@@ -10,6 +10,13 @@
 <meta property="og:description" content="Compare two quantum circuits and test what their relative phases change. Explore exact amplitudes, probabilities and unitary equivalence.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://twistj.com/oq/">
+<link rel="canonical" href="https://twistj.com/oq/">
+<meta property="og:site_name" content="TWIST-J">
+<meta property="og:image" content="https://twistj.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TWIST-J, J = 1 + j squared">
+<meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
@@ -32,11 +39,11 @@
     --text-bright: #1a1714;
     --accent: #8b4513;
     --accent-rgb: 139, 69, 19;
-    --muted: #7a7570;
-    --dim: #a09890;
+    --muted: #625d58;
+    --dim: #6b655f;
     --rule: #ddd8d0;
     --field: #faf8f5;
-    --ok: #4a7c3f;
+    --ok: #427038;
     --err: #a03c22;
 }
 [data-theme="dark"] {
@@ -46,8 +53,8 @@
     --text-bright: #d4cfc6;
     --accent: #b08050;
     --accent-rgb: 176, 128, 80;
-    --muted: #7a7268;
-    --dim: #605850;
+    --muted: #9a9287;
+    --dim: #8c8478;
     --rule: #322d26;
     --field: #16130f;
     --ok: #7ba05b;
@@ -61,8 +68,8 @@
         --text-bright: #d4cfc6;
         --accent: #b08050;
         --accent-rgb: 176, 128, 80;
-        --muted: #7a7268;
-        --dim: #605850;
+        --muted: #9a9287;
+        --dim: #8c8478;
         --rule: #322d26;
         --field: #16130f;
         --ok: #7ba05b;
@@ -139,6 +146,7 @@ h1 {
 .lesson-run { cursor: pointer; }
 .lesson-run:disabled { opacity: .55; cursor: default; }
 .lesson-source, .lesson-instructions { color: var(--muted); font-size: .9rem; }
+.lesson-instructions a, .mode-note a { color: var(--text-bright); }
 .lesson-source a { color: var(--text-bright); text-underline-offset: .15em; }
 .lesson-expect { color: var(--text-bright); }
 .lessons :focus-visible, #out:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -264,7 +272,7 @@ button.stop:disabled { opacity: 1; }
 </button>
 </div>
 
-<div class="wrap">
+<main class="wrap">
 
 <header class="oq-header">
     <h1>Ordinary Quantum</h1>
@@ -511,9 +519,9 @@ button.stop:disabled { opacity: 1; }
         <button class="alt" id="benchBtn">Benchmark</button>
         <button class="alt" id="workBtn">Workloads</button>
         <button class="alt stop" id="stopBtn" style="display:none">Stop</button>
-        <span class="lbl">shots</span><input type="number" id="shots" value="1024" min="1" max="100000" step="256">
-        <span class="lbl">seed</span><input type="number" id="seed" value="20260605" min="0" step="1">
-        <span class="lbl"><label><input type="checkbox" id="synth"> approximate</label></span><span class="lbl">ε</span><select id="synthEps"><option value="1e-2">1e-2</option><option value="1e-3" selected>1e-3</option><option value="1e-4">1e-4</option></select>
+        <span class="lbl">shots</span><input type="number" id="shots" aria-label="Shots" value="1024" min="1" max="100000" step="256">
+        <span class="lbl">seed</span><input type="number" id="seed" aria-label="Seed" value="20260605" min="0" step="1">
+        <span class="lbl"><label><input type="checkbox" id="synth"> approximate</label></span><span class="lbl">ε</span><select id="synthEps" aria-label="Approximation error"><option value="1e-2">1e-2</option><option value="1e-3" selected>1e-3</option><option value="1e-4">1e-4</option></select>
         <span class="spacer"></span>
         <span class="lbl">ctrl + enter runs</span>
     </div>
@@ -533,7 +541,7 @@ button.stop:disabled { opacity: 1; }
     <a href="../index.html">twistj.com</a>
 </div>
 
-</div>
+</main>
 
 <script src="oq.js?v=qasm3-2"></script>
 <script src="oq16.js"></script>
