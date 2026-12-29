@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>TWIST-J | A Falsifiable Integer-Physics Research Program</title>
-  <meta name="description" content="TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.">
+  <meta name="description" content="TWIST-J is a research program testing whether physics can be described by exact integer rules. Every claim carries a status, and failed claims stay on record.">
   <meta name="keywords" content="cyclotomic field, Q(zeta_5), algebraic number theory, cyclotomic unit, hyperbolic toral automorphism, integer arithmetic, aperiodic dynamics, Thue-Morse, icosahedral symmetry, TWIST-J, J-Operator, twist unit, plenum">
   <meta name="author" content="A. M. Thorn">
   <meta property="og:title" content="TWIST-J">
-  <meta property="og:description" content="TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.">
+  <meta property="og:description" content="TWIST-J is a research program testing whether physics can be described by exact integer rules. Every claim carries a status, and failed claims stay on record.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://twistj.com/">
   <meta property="og:site_name" content="TWIST-J">
@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://twistj.com/og.png">
   <meta name="twitter:site" content="@amthorn73">
   <meta name="twitter:title" content="TWIST-J | A Falsifiable Integer-Physics Research Program">
-  <meta name="twitter:description" content="TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.">
+  <meta name="twitter:description" content="TWIST-J is a research program testing whether physics can be described by exact integer rules. Every claim carries a status, and failed claims stay on record.">
   <link rel="canonical" href="https://twistj.com/">
   <link rel="describedby" href="llms.txt">
   <link rel="alternate" type="text/markdown" href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md" title="TWIST-J Public Canon, current Markdown source">
@@ -36,7 +36,7 @@
   "@type": "ResearchProject",
   "name": "TWIST-J",
   "url": "https://twistj.com/",
-  "description": "TWIST-J is a falsifiable integer-physics research programme with the algebraic axiom J = 1 + j², a separately declared architecture and a typed partial physical decoder.",
+  "description": "TWIST-J is a research program testing whether physics can be described by exact integer rules. Every claim carries a status, and failed claims stay on record.",
   "dateModified": "2026-12-29",
   "sameAs": [
     "https://orcid.org/0009-0008-5463-278X",
@@ -395,6 +395,7 @@
 }
   </script>
   <link rel="stylesheet" href="site-nav.css">
+  <style>.claim-labels th { white-space: nowrap; padding-inline-end: 1rem; }</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to text</a>
@@ -410,11 +411,21 @@
   <main id="main" tabindex="-1">
     <h1>TWIST-J</h1>
     <p class="lead">How much of physics can be read from an exact rule on integers?</p>
-    <section aria-labelledby="frontier-lab" style="border-block:1px solid var(--line);padding:.5rem 0 1rem;margin:1.2rem 0">
-      <h2 id="frontier-lab" style="margin-top:.65rem"><a href="lab/index.html">Open Frontier Lab</a></h2>
-      <p>Choose an open question or look up any registered claim. Each record gives you the exact statement and evidence to take into your next research session.</p>
-      <p><a href="lab/index.html#frontier">Explore open questions</a> · <a href="lab/?view=registry">Search the full registry</a> · <a href="twistj-lab://open">Open installed lab</a> · <a href="#canon-v124">New in Canon v124</a></p>
-    </section>
+    <p>TWIST-J is a research program. It asks whether physical reality can be described by a closed, exact integer system, with geometry, the continuum, fields and probability as ways of reading that system. Its algebra starts from one number, <i>J</i>&nbsp;=&nbsp;1&nbsp;+&nbsp;<i>j</i>², where <i>j</i> is a fifth root of unity.</p>
+    <p>TWIST-J does not claim to be an experimentally confirmed theory. Each claim carries a label that says how far it goes.</p>
+    <h2 id="status">What is proved, open and falsified</h2>
+    <table class="claim-labels">
+      <caption>The 664 claims of <a href="canon/index.html">Public Canon v124</a>, by label</caption>
+      <tbody>
+        <tr><th scope="row"><strong>503 proved</strong> <br>[T]</th><td>Theorems about exactly defined integer systems. A theorem here is not by itself a statement about nature. Example: multiplying by <i>J</i> takes <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L105">four additions or subtractions</a> and can be <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L99">undone exactly</a>.</td></tr>
+        <tr><th scope="row"><strong>55 computed</strong> <br>[C]</th><td>Results checked by computation over a stated finite range. Example: <a href="questions/index.html#record">how long an exact record lasts</a> in six prepared histories.</td></tr>
+        <tr><th scope="row"><strong>62 dictionary <br>entries</strong> [D]</th><td>They connect the mathematics to physics. Example: the size of <i>J</i> is <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L101">read as gravity and scale</a>, its angle as electromagnetism and phase. No claim is made that this reading is the only one.</td></tr>
+        <tr><th scope="row"><strong>25 open</strong> <br>[O, H]</th><td>23 open obligations and 2 hypotheses, each with a condition that would settle it. The decisive bridges to full physics are not all closed.</td></tr>
+        <tr><th scope="row"><strong>19 falsified</strong> <br>[F]</th><td>Claims that failed and stay on the record. Example: a <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L363">constant dark-energy value</a>, <i>w</i> = −14/15, failed a fixed test against DESI DR2 and cosmic microwave background data.</td></tr>
+      </tbody>
+    </table>
+    <p><strong>What would count against the program?</strong> It loses if its physical readings cannot be pinned down tightly enough to make definite predictions, if preregistered predictions keep failing, or if independent code refutes its key finite theorems. The <a href="manifest/index.html">Manifest</a> sets out these conditions.</p>
+    <h2 id="rule">The rule in two steps</h2>
     <p>Start with a fifth root of unity, <i>j</i> = exp(2π<i>i</i>/5). Add one to its square.</p>
     <p class="equation">
       <math aria-label="Capital J equals one plus lowercase j squared"><mi>J</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mi>j</mi><mn>2</mn></msup></math>
@@ -429,52 +440,39 @@
         <mtext>(0, −1, 1, −1)</mtext>
       </math>
     </p>
-    <p>Each <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L105">step</a> uses four additions or subtractions and can be <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L99">undone exactly</a>. <a href="papers/twist-numbers/guide/index.html?example=inverse#experiment-title">Try the inverse</a> · <a href="core/index.html">Kernel, matrix and inverse</a> · <a href="verify/kernel_identities.py">Exact Python verifier</a>.</p>
-    <p>A physical model needs more. Which sites can interact? What survives the next interaction? What could an observer read twice? TWIST-J gives these questions separate mathematical statements, so each answer can be checked at its own scope.</p>
+    <p>Each step turns four integers into four integers, with nothing rounded. <a href="papers/twist-numbers/guide/index.html?example=inverse#experiment-title">Undo a step yourself</a> · <a href="core/index.html">Kernel, matrix and inverse</a> · <a href="verify/kernel_identities.py">Exact Python verifier</a></p>
+    <h2 id="architecture">From arithmetic to physics</h2>
+    <p>Multiplication by <i>J</i> is only the algebra. TWIST-J separately declares a state made of an unbounded counter and a finite part with 5<sup>6</sup> = 15,625 possible values. One exact map advances it. The declared architecture has no fitted dimensionless parameter. One measured quantity, the electron mass, is its single anchor to SI units.</p>
+    <p>A <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L1593-L1640">decoder</a> then reads the history of that state in a fixed order: matter, geometry, clock. What it reads never feeds back into the rule. The decoder is partial, and its <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L203">registered readings</a> are dictionary entries. A proposed family of readings must list its alternatives, explain where they overlap and fix how to choose between them independently of the result it is meant to explain.</p>
+    <h2 id="open">Three questions still open</h2>
+    <dl>
+      <dt><a href="questions/index.html#photon">Light</a></dt>
+      <dd>Does a mathematically massless phase follow from the specified five-component vector? <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L402">Open [O]</a>. An earlier <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L262">photon-window route</a> failed [F].</dd>
+      <dt><a href="questions/index.html#proton">The proton mass</a></dt>
+      <dd>The formula gives a proton-to-electron mass ratio about 1.074 parts per million below the <a href="https://physics.nist.gov/cuu/pdf/all.pdf#page=3">CODATA 2022 value</a>, far outside the measurement uncertainty. No decision threshold was assigned. Whether quantum chromodynamics can account for the formal residual is <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L242">open [O]</a>.</dd>
+      <dt><a href="questions/index.html#dark-energy">Dark energy</a></dt>
+      <dd>The constant reading failed. What selects the density exponent is <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L234">open [O]</a>.</dd>
+    </dl>
+    <p><a href="questions/index.html">All eight research questions</a> · <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Every open obligation</a></p>
     <h2 id="reading">Where to start</h2>
     <dl>
-      <dt><a href="lab/index.html">Open Frontier Lab</a></dt>
-      <dd>Browse the current public open obligations, decision conditions and evidence.</dd>
-      <dt><a href="questions/index.html">Research questions</a></dt>
-      <dd>Follow a question from its strongest result to the next open step. Each answer links to its evidence in the Canon.</dd>
+      <dt id="frontier-lab"><a href="lab/index.html">Open Frontier Lab</a></dt>
+      <dd>Work on an <a href="lab/index.html#frontier">open question</a> or look up any claim in the <a href="lab/?view=registry">full registry</a>. Each record gives the exact statement and its evidence.</dd>
       <dt><a href="reading/contact/index.html">When does a contact leave a record?</a></dt>
-      <dd>Try a two-site contact by hand, then follow a finite archive to the first tick where its two signed readings change.</dd>
-      <dt><a href="logos/index.html">Logos</a></dt>
-      <dd>A non-canonical reading of how the programme connects its exact constructions to physical questions.</dd>
+      <dd>Work through a two-site example by hand.</dd>
       <dt><a href="papers/index.html">Papers</a></dt>
-      <dd>Read the mathematical papers with their deposited editions, source and reproduction files. Begin with <a href="papers/twist-numbers/index.html"><cite>Twist Numbers</cite></a>.</dd>
-      <dt><a href="canon/index.html">The public Canon</a></dt>
-      <dd>Trace a claim to its statement, status and evidence. The <a href="https://github.com/mathorn1973/twist-j/blob/main/canon/FRONTIER.md">Frontier</a> records the questions that remain open.</dd>
+      <dd>Four mathematical papers with source and reproduction files. Begin with <a href="papers/twist-numbers/index.html"><cite>Twist Numbers</cite></a>.</dd>
+      <dt><a href="canon/index.html">Public Canon</a></dt>
+      <dd>The ledger of every claim, with its label, scope and evidence. <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">Current version</a> · <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md">full text in Markdown</a>.</dd>
+      <dt><a href="logos/index.html">Logos</a></dt>
+      <dd>A non-canonical reading of how the exact constructions connect to physical questions.</dd>
+      <dt><a href="demolab/index.html">Demos</a></dt>
+      <dd>Interactive illustrations, not evidence.</dd>
     </dl>
-    <h2 id="canon-v124">What changed in Public Canon v124?</h2>
-    <p><strong>Can the totals reveal a transfer?</strong> Two H3 fields start with the same cost at every site and agree on both linear sums and the quadratic total. In ten ticks one field has no scalar transfers. The other has twenty. <a href="canon/index.html#h3-exchange">Change the input and compare the first tick [T]</a>.</p>
-    <p><strong>What survives a change of scale?</strong> Multiplying all words by the golden ratio can change the total stock <i>Q</i>. Another integer, <i>M</i>, stays fixed. Its <a href="canon/index.html#h3-invariant">sharp minima [T]</a> are 64 for a nonzero transfer, 80 for a collision and 176 for both on one orbit. A third theorem gives the <a href="canon/index.html#h3-multipliers">exact test for two constant multipliers [T]</a>.</p>
-    <p><a href="canon/index.html#public-canon-v124">Read the three results</a> · <a href="logos/index.html#event-and-measurement-same-totals-different-events">Same totals, different events</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v124">v124 release and checksums</a></p>
-    <h2 id="canon-v123">What changed in Public Canon v123?</h2>
-    <p><strong>How much does a collision cost?</strong> In the H3 model, a single contact can transfer <a href="lab/?claim=H3-C-CONTACT-CURRENT-IMAGE">any multiple of five [T]</a>. A nonzero scalar transfer needs at least 8 units of stock across the grid. An active collision needs at least 10. For <a href="canon/index.html#h3-stock">both to occur on the same orbit&nbsp;[T]</a>, the minimum is 14, even if you allow arbitrarily many ticks between them.</p>
-    <p><strong>What fixes the clock rule?</strong> Ask which rule lets the shift and one beat of the clock preserve the same integral lattice. For a beat of one rung, <a href="canon/index.html#integral-lattice">only β₁ passes [T]</a>. For three rungs, β₁ and β₃ both pass. Whether the decoder itself <a href="questions/index.html#kernel">forces β₁ remains open [O]</a>.</p>
-    <p><a href="canon/index.html#public-canon-v123">Read the three theorems</a> · <a href="logos/index.html#event-and-measurement-why-fourteen">Why fourteen?</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v123">v123 release and checksums</a></p>
-    <h2 id="canon-v122">Two comparisons in Public Canon v122</h2>
-    <p>How far can a formula miss a measurement before a claim fails? Two examples show why the test has to be specified in advance. All 658 claims kept their status in that edition.</p>
-    <p><strong>The proton mass.</strong> The formula gives a proton-to-electron mass ratio about 1.074 parts per million below the <a href="https://physics.nist.gov/cuu/pdf/all.pdf#page=3">CODATA 2022 value</a>. The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/CANON.md?plain=1#L24627-L24658">comparison</a> has no decision threshold. Whether quantum chromodynamics can account for the formal residual <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L242">remains open [O]</a>.</p>
-    <p><strong>Dark energy.</strong> The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L182">register [D]</a> retains the form <i>w</i> = −14/15. Its <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L363">constant empirical reading [F]</a> failed the specified test. What selects the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v122/canon/REGISTRY.tsv?plain=1#L234">density exponent [O]</a> remains open.</p>
-    <p><a href="canon/index.html#public-canon-v122">Compare the two tests</a> · <a href="logos/index.html#comparisons-with-measurements-the-proton-mass-ratio">Read the argument in Logos</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v122">v122 release and checksums</a></p>
-    <h2 id="canon-v121">The four H3 results in Public Canon v121</h2>
-    <p>Can a complete history of interactions reveal the shape of the grid? In the H3 model, each site holds four words. A tick first transfers words between neighbours, then tests for a collision at each site. The grid and its pairing rule are supplied.</p>
-    <ul>
-      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L658">Two grids, one history</a> [T]. Join opposite sides of a 12 × 24 grid and of a 16 × 18 grid. Their graph diameters are 18 and 17. Start both with (16, 0, 8, 0) at the origin, zeros elsewhere and the same pairing bit. One fixed correspondence of sites preserves every word, pairing bit, nonzero transfer and active collision for all time. The observation excludes unused edges, dimensions and distances.</li>
-      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L656">The first collision</a> [C]. Start with (16<i>u</i>, 0, 8<i>v</i>, 0) at one site and zeros elsewhere. Take signed odd <i>u</i> and <i>v</i>. On a periodic grid with even sides and height at least six, a collision occurs exactly when |<i>u</i>| = |<i>v</i>|. Both words reach the paired neighbour at tick 1. For these matched inputs, the first collision occurs there at tick 11.</li>
-      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L657">A temporary record</a> [C]. In two specified runs of 3,131 ticks, the first balanced pair clears at tick 12. A different pair holds its values from ticks 917 to 925. The first transfer out of the starting column comes at tick 3,113.</li>
-      <li><a href="https://github.com/mathorn1973/twist-j/blob/canon-v121/canon/REGISTRY.tsv?plain=1#L659">What the sum leaves out</a> [T]. Two 2 × 2 preparations agree on the specified reading at every address, including a zero sum on two channels. One tick later, the words on the other two channels differ at a fixed address. The sum stays zero.</li>
-    </ul>
-    <p><a href="canon/index.html#metric">Compare the two grids</a> · <a href="logos/index.html#event-and-measurement-one-site-two-inputs">Read the argument in Logos</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v121">v121 release and checksums</a></p>
-    <p class="references">Earlier results · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v120">v120 currents and spectra</a> · <a id="canon-v119" href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">v119 observation and readout</a></p>
-    <h2 id="architecture">From arithmetic to a physical reading</h2>
-    <p>The programme separately declares an autonomous state with an unbounded counter and a finite checkpoint in F<sub>5</sub><sup>6</sup>. One exact map <i>U</i> advances the state. The declared architecture has no fitted dimensionless parameter and uses electron mass as its single SI calibration anchor.</p>
-    <p>The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/CANON.md?plain=1#L1593-L1640">decoder</a> starts with forward <i>U</i>-orbits and reads matter, then geometry, then clock. It is a typed partial interface whose outputs never feed back into the update. Its <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L203">registered readings</a> are dictionary entries. Any proposed family of readings must classify its alternatives, explain their overlaps and fix how to choose between them independently of the result it is meant to explain.</p>
-    <h2 id="open">How far does the argument go?</h2>
-    <p>In the specified weighted scalar model, two readings give exactly the same characteristic set across the periodic domain, including both frequency branches and their common apex [D]. It remains open whether a mathematically massless phase follows from the specified five-component vector [O]. <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L401-L402">The two registry entries</a>.</p>
-    <p>The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L262">photon-window route</a> failed at its <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L323">universal occupancy lemma [F]</a>. Roughening remains undecided. <a href="https://raw.githubusercontent.com/mathorn1973/twist-j/main/canon/CANON.md">Full Canon in Markdown</a> · <a href="https://github.com/mathorn1973/twist-j/blob/main/STATUS.md">Current Canon status</a>.</p>
+    <h2 id="canon-v124">New in Public Canon v124</h2>
+    <p><strong>Can the totals reveal a transfer?</strong> In H3, an integer model on a periodic grid, two starting fields have the same cost at every site and agree on both linear sums and the quadratic total. In ten ticks one makes no scalar transfer. The other makes twenty. <a href="canon/index.html#h3-exchange">Change the input and compare the first tick [T]</a>.</p>
+    <p><a href="canon/index.html#public-canon-v124">All three results</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v124">Release and checksums</a></p>
+    <p class="references">Earlier · <a id="canon-v123" href="canon/index.html#public-canon-v123">v123 the cost of a collision</a> · <a id="canon-v122" href="canon/index.html#public-canon-v122">v122 two comparisons with measurement</a> · <a id="canon-v121" href="canon/index.html#public-canon-v121">v121 two grids, one history</a> · <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v120">v120 currents and spectra</a> · <a id="canon-v119" href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v119">v119 observation and readout</a></p>
   </main>
   <footer>
     <nav aria-label="Elsewhere in TWIST-J">

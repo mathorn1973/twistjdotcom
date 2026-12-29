@@ -58,7 +58,7 @@ These four results concern the supplied H3 model at L1. The [release](https://gi
 
 ## Main Documentation & Theory
 
-- [Program Overview](https://twistj.com/): The algebraic axiom, discrete state space, exact update U and one-way observation decoder.
+- [Program Overview](https://twistj.com/): What the program asks, its claims counted by status, the algebraic axiom, the declared architecture and one-way decoder, and three open questions.
 - [The Kernel](https://twistj.com/core/): Exact identities, the 4 × 4 multiplication matrix M_J and the forward and inverse integer steps.
 - [Public Canon](https://twistj.com/canon/): Web reader for the active ledger and its sources.
 - [Research Questions](https://twistj.com/questions/) pairs results with open obligations, including the [proton residual](https://twistj.com/questions/#proton) and [dark energy](https://twistj.com/questions/#dark-energy).
