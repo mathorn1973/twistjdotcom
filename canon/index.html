@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TWIST-J Public Canon</title>
-    <meta name="description" content="Public Canon v124 gives sharp H3 bounds of 64, 80 and 176. Compare two fields with the same totals and zero or twenty transfers in ten ticks.">
+    <meta name="description" content="Public Canon v125. Choose a source sign in H3 and see how one word gives 16 or −4. Follow a second construction that selects a path through a tree.">
     <meta name="author" content="A. M. Thorn">
     <meta property="og:title" content="TWIST-J Public Canon">
-    <meta property="og:description" content="Public Canon v124. Same totals, different events. Change the H3 input and follow the first tick, then see why the joint minimum is 176.">
+    <meta property="og:description" content="Public Canon v125. Can one answer decide what gets read next? Try both source signs on one word, then follow a path through a tree.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://twistj.com/canon/">
     <link rel="canonical" href="https://twistj.com/canon/">
@@ -24,6 +24,37 @@
     <link rel="stylesheet" href="../site-nav.css">
     <link rel="stylesheet" href="../core/reader.css">
     <style>
+        #h3-choice { margin: 1.25rem 0; padding: 0 0 .75rem; min-width: 0; border: 0; border-block: 1px solid var(--line); }
+        #h3-choice legend { padding: 0 .5rem 0 0; }
+        #h3-choice label { display: inline-block; padding: .6rem .5rem .6rem .15rem; color: var(--link); cursor: pointer; }
+        #h3-choice input { margin-inline: 0; width: 1.05rem; height: 1.05rem; vertical-align: middle; accent-color: var(--link); cursor: pointer; }
+        #h3-choice input:checked + label { font-weight: bold; }
+        #h3-source-plus:checked ~ * .minus, #h3-source-minus:checked ~ * .plus { display: none; }
+        #h3-answer p { margin: .25rem 0 .5rem; }
+        #h3-answer .sample { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+        #h3-source-plus:checked ~ * .first, #h3-source-minus:checked ~ * .third { color: var(--link); font-weight: bold; text-decoration: underline; text-underline-offset: .15em; }
+        #h3-window { display: grid; grid-template-columns: repeat(17, 1fr); font-size: clamp(.85rem, 3vw, 1rem); text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; }
+        #h3-window span { padding-block: .2rem; border-block: 1px solid var(--line); }
+        @media (max-width: 26rem) {
+            #h3-window { font: .8rem/1.65 Arial, sans-serif; column-gap: 1px; }
+        }
+        #h3-source-plus:checked ~ #h3-window span:nth-child(n+3):nth-child(-n+11),
+        #h3-source-minus:checked ~ #h3-window span:nth-child(n+8):nth-child(-n+16) { background: var(--link); color: var(--paper); border-block-color: var(--link); font-weight: bold; }
+        @media (forced-colors: active) {
+            #h3-source-plus:checked ~ #h3-window span:nth-child(n+3):nth-child(-n+11),
+            #h3-source-minus:checked ~ #h3-window span:nth-child(n+8):nth-child(-n+16) { background: Highlight; color: HighlightText; text-decoration: underline; }
+        }
+        #h3-choice .references { margin: .45rem 0 0; }
+        #h3-samples { margin-block: 1rem; border-inline-start: 1px solid var(--line); padding-inline-start: 1rem; }
+        #h3-samples summary { color: var(--link); cursor: pointer; }
+        #h3-samples td, #h3-samples thead th:not(:first-child), #h3-paths :is(td, th):last-child { text-align: right; }
+        #h3-paths :is(td, th):not(:first-child, :last-child) { text-align: center; }
+        @media print {
+            #h3-choice { break-inside: avoid; }
+            #h3-choice legend, #h3-choice input, #h3-choice label, #h3-choice #h3-window { display: none; }
+            #h3-choice #h3-answer .plus, #h3-choice #h3-answer .minus { display: block; }
+            #h3-choice #h3-answer .sample span { font-weight: normal; text-decoration: none; }
+        }
         #h3-pair { margin: 1.25rem 0; padding-block: .65rem 1rem; border-block: 1px solid var(--line); }
         #h3-pair label { display: inline-block; padding: .5rem .15rem; color: var(--link); cursor: pointer; }
         #h3-swap { width: 1.05rem; height: 1.05rem; vertical-align: middle; accent-color: var(--link); cursor: pointer; }
@@ -73,8 +104,8 @@
       "@context": "https://schema.org",
       "@type": "CreativeWork",
       "name": "TWIST-J Public Canon",
-      "version": "124",
-      "dateModified": "2026-12-29",
+      "version": "125",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Person",
         "name": "A. M. Thorn",
@@ -105,8 +136,63 @@
         includes the activation manifest and checksums for download.
     </div>
 
+    <h2 id="public-canon-v125">Public Canon v125</h2>
+    <p>Can a first answer decide what gets read next? In H3, an <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L18578-L18611">integer rule on a periodic grid</a>, it can select <a href="#h3-one-word">a question about one word</a> or <a href="#h3-tree">a site on a tree</a>. The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v125">31 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/REGISTRY.tsv?plain=1#L666-L667">two theorems [T]</a> at L1. The registry now holds 666 claims, including 505 theorems. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/FRONTIER.md">25 live questions</a> remain open.</p>
+
+    <h3 id="h3-one-word">One word, two questions</h3>
+    <p>Take the word (0, 2, 2, 4). Double the sum of its four coefficients to get 16. Now subtract ten times one coefficient. Which one? A source writes its sign at tick 1. Plus selects the first coefficient and minus the third. The word waits unchanged until the chosen test reaches it.</p>
+    <fieldset id="h3-choice">
+        <legend>Choose the source sign</legend>
+        <input type="radio" name="h3-source" id="h3-source-plus" aria-controls="h3-answer h3-window" checked>
+        <label for="h3-source-plus">Plus (+)</label>
+        <input type="radio" name="h3-source" id="h3-source-minus" aria-controls="h3-answer h3-window">
+        <label for="h3-source-minus">Minus (−)</label>
+        <div id="h3-answer" role="status" aria-atomic="true">
+            <p class="sample">(<span class="first">0</span>, 2, <span class="third">2</span>, 4)</p>
+            <p class="plus"><strong>Plus · tick 3.</strong> The first coefficient gives 16 − 10 × 0 = <strong>16</strong>. Branch B2 writes a positive answer.</p>
+            <p class="plus">Read both records in states <strong>3 to 11</strong>. The field and pairing bit first return at tick 26.</p>
+            <p class="minus"><strong>Minus · tick 8.</strong> The third coefficient gives 16 − 10 × 2 = <strong>−4</strong>. Branch B1 writes a negative answer.</p>
+            <p class="minus">Read both records in states <strong>8 to 16</strong>. The field and pairing bit first return at tick 60.</p>
+        </div>
+        <div id="h3-window" aria-hidden="true">
+            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span>
+        </div>
+        <p class="references">For nine consecutive states the source sign and the selected answer coexist. Each run evaluates one of the two forms.</p>
+    </fieldset>
+    <p>Could the answer depend only on when the test arrives? Keep tick 3 and the sample fixed. In the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L19627-L19647">relay test</a>, changing one word just before that tick sends the other reference. The answer changes from positive to negative. This edit can change the conserved totals.</p>
+    <details id="h3-samples">
+        <summary>How do the two tests work on all four samples?</summary>
+        <p>Write the word <i>b</i> in the basis (1, <i>j</i>, <i>j</i>², <i>j</i>³), with <i>j</i> a primitive fifth root of unity. The arriving reference is −2 for plus and −2<i>j</i>² for minus. Substituting it into the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L19553-L19573">integer form Π</a> gives the two rules above.</p>
+        <table>
+            <caption>Each column describes a separate source choice.</caption>
+            <thead><tr><th scope="col">Word <i>b</i></th><th scope="col">Plus</th><th scope="col">Minus</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">(−2, 2, −2, 0)</th><td>16</td><td>16</td></tr>
+                <tr><th scope="row">(0, 2, 2, 4)</th><td>16</td><td>−4</td></tr>
+                <tr><th scope="row">(−2, −2, −4, −4)</th><td>−4</td><td>16</td></tr>
+                <tr><th scope="row">(2, 4, 2, 0)</th><td>−4</td><td>−4</td></tr>
+            </tbody>
+        </table>
+        <p>For a right half-gap of 1 − <i>j</i>², exactly six words allow an active collision for both choices of reference. These four are the only ones of cost 28. The others cost 8 and 48. <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L19649-L19662">Finite enumeration [T]</a>.</p>
+    </details>
+    <p>The <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L19575-L19625">48 preparations [T]</a> use a 4 × 8 grid, initial pairing bit zero and total stock 374. They cover both source signs, all four samples and all six orders of the three unused samples. With initial bit one and a positive source, all 24 corresponding fields return in two ticks without writing at the sample.</p>
+
+    <h3 id="h3-tree">Which site gets the next write?</h3>
+    <p>Prepare three signs on a different grid, one at the root and one at each child. The root writes at tick 1. Its sign determines which child will write. The other child stays fixed.</p>
+    <table id="h3-paths">
+        <caption>Ticks at depth one · initial bit zero</caption>
+        <thead><tr><th scope="col">Root sign</th><th scope="col">Child writes</th><th scope="col">Read both</th><th scope="col">First return</th></tr></thead>
+        <tbody>
+            <tr><th scope="row">Plus</th><td>6</td><td>6 to 14</td><td>50</td></tr>
+            <tr><th scope="row">Minus</th><td>13</td><td>13 to 21</td><td>100</td></tr>
+        </tbody>
+    </table>
+    <p>For each finite depth <i>D</i>, the <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CANON.md?plain=1#L19401-L19551">construction [T]</a> uses a separately prepared periodic grid with even sides and initial bit zero. Give each of its 2<sup><i>D</i>+1</sup> − 1 nodes any sign. The same rule visits just <i>D</i> + 1 nodes, with one write and one release at each. From the last write through the next eight states all the signs on that path are readable together.</p>
+    <p>These are results about integer records. The <a href="../questions/index.html#measurement">physical measurement question</a> remains open. See what would falsify the <a href="../lab/?claim=H3-ADAPTIVE-TREE">tree result</a> or the <a href="../lab/?claim=H3-ONE-WORD-TWO-QUESTIONS">one-word result</a>.</p>
+    <p class="references"><a href="../logos/index.html#event-and-measurement-what-can-a-record-select">Read the argument in Logos</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/canon/CHANGELOG.md?plain=1#L3-L19">v125 changes</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/probes/P-H3-ADAPTIVE-TREE-1/RESULT.md">Tree proof review</a> · <a href="https://github.com/mathorn1973/twist-j/blob/canon-v125/probes/P-H3-ONE-WORD-TWO-QUESTIONS-1/RESULT.md">One-word proof and replay</a></p>
+
     <h2 id="public-canon-v124">Public Canon v124</h2>
-    <p>Can two fields agree on the two linear sums and the quadratic total and still differ on whether a scalar transfer ever occurs? In H3 they can. The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v124">29 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L663-L665">three theorems [T]</a> about this integer model at L1. The registry now holds 664 claims, including 503 theorems. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/FRONTIER.md">25 live questions</a> remain open.</p>
+    <p>Can two fields agree on the two linear sums and the quadratic total and still differ on whether a scalar transfer ever occurs? In H3 they can. The <a href="https://github.com/mathorn1973/twist-j/releases/tag/canon-v124">29 December 2026 release</a> adds <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/REGISTRY.tsv?plain=1#L663-L665">three theorems [T]</a> about this integer model at L1. The registry then held 664 claims, including 503 theorems. All <a href="https://github.com/mathorn1973/twist-j/blob/canon-v124/canon/FRONTIER.md">25 live questions</a> remain open.</p>
 
     <h3 id="h3-exchange">Same totals, zero transfers or twenty</h3>
     <p>Take a periodic grid with two columns and four rows. Use only the first column of the r₀ channel. The initial pairing bit is zero, so rows 0 and 1 meet, as do rows 2 and 3. Each pair has a tail and a head. We count a transfer when the head’s integer cost changes during contact C, before the collision rule B runs.</p>
